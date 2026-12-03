@@ -2,23 +2,23 @@
   "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058723-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.051979-05:00",
     "last_status": "ok",
-    "last_collected": 159
+    "last_collected": 119
   },
   "OVR PCA Social Events (ICS)": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058764-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052033-05:00",
     "last_status": "ok",
     "last_collected": 92
   },
   "iCloud Published Calendar (ICS)": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058786-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052051-05:00",
     "last_status": "ok",
-    "last_collected": 106
+    "last_collected": 104
   },
   "Google Sheet Events Import": {
     "ever_productive": true,
@@ -30,126 +30,126 @@
   "Manually Verified Events": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058803-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052067-05:00",
     "last_status": "ok",
     "last_collected": 13
   },
   "Facebook Page Events (Graph API sheet/env IDs)": {
     "ever_productive": false,
-    "consecutive_zero_runs": 39,
-    "last_run_iso": "2026-11-26T06:29:55.058819-05:00",
+    "consecutive_zero_runs": 40,
+    "last_run_iso": "2026-12-03T06:30:35.052082-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "Facebook Feed Scroll": {
     "ever_productive": false,
-    "consecutive_zero_runs": 39,
-    "last_run_iso": "2026-11-26T06:29:55.058834-05:00",
+    "consecutive_zero_runs": 40,
+    "last_run_iso": "2026-12-03T06:30:35.052098-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "Google Events (SerpAPI) [serpapi_google_events]": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058849-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052113-05:00",
     "last_status": "ok",
-    "last_collected": 1
+    "last_collected": 2
   },
   "Google Events - Dayton": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058866-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052130-05:00",
     "last_status": "ok",
     "last_collected": 2
   },
   "Google Events - Columbus": {
     "ever_productive": true,
-    "consecutive_zero_runs": 2,
-    "last_run_iso": "2026-11-26T06:29:55.058886-05:00",
+    "consecutive_zero_runs": 0,
+    "last_run_iso": "2026-12-03T06:30:35.052146-05:00",
     "last_status": "ok",
-    "last_collected": 0
+    "last_collected": 1
   },
   "Google Events - Louisville": {
     "ever_productive": true,
-    "consecutive_zero_runs": 3,
-    "last_run_iso": "2026-11-26T06:29:55.058903-05:00",
+    "consecutive_zero_runs": 4,
+    "last_run_iso": "2026-12-03T06:30:35.052163-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "Google Events - Lexington": {
     "ever_productive": true,
-    "consecutive_zero_runs": 4,
-    "last_run_iso": "2026-11-26T06:29:55.058919-05:00",
+    "consecutive_zero_runs": 0,
+    "last_run_iso": "2026-12-03T06:30:35.052178-05:00",
     "last_status": "ok",
-    "last_collected": 0
+    "last_collected": 2
   },
   "Google Events - Indianapolis": {
     "ever_productive": true,
-    "consecutive_zero_runs": 2,
-    "last_run_iso": "2026-11-26T06:29:55.058934-05:00",
+    "consecutive_zero_runs": 0,
+    "last_run_iso": "2026-12-03T06:30:35.052193-05:00",
     "last_status": "ok",
-    "last_collected": 0
+    "last_collected": 1
   },
   "Eventbrite Cincy": {
     "ever_productive": false,
-    "consecutive_zero_runs": 39,
-    "last_run_iso": "2026-11-26T06:29:55.058949-05:00",
+    "consecutive_zero_runs": 40,
+    "last_run_iso": "2026-12-03T06:30:35.052208-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "Meetup Cincy Cars": {
     "ever_productive": true,
     "consecutive_zero_runs": 0,
-    "last_run_iso": "2026-11-26T06:29:55.058963-05:00",
+    "last_run_iso": "2026-12-03T06:30:35.052222-05:00",
     "last_status": "ok",
-    "last_collected": 45
+    "last_collected": 61
   },
   "Regional rallies": {
     "ever_productive": true,
-    "consecutive_zero_runs": 1,
-    "last_run_iso": "2026-11-26T06:29:55.058978-05:00",
+    "consecutive_zero_runs": 2,
+    "last_run_iso": "2026-12-03T06:30:35.052237-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "SCCA RoadRally + RallyCross": {
     "ever_productive": true,
-    "consecutive_zero_runs": 5,
-    "last_run_iso": "2026-11-26T06:29:55.058992-05:00",
+    "consecutive_zero_runs": 6,
+    "last_run_iso": "2026-12-03T06:30:35.052252-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "American Rally Association (SOFR + regional)": {
     "ever_productive": true,
-    "consecutive_zero_runs": 1,
-    "last_run_iso": "2026-11-26T06:29:55.059007-05:00",
+    "consecutive_zero_runs": 2,
+    "last_run_iso": "2026-12-03T06:30:35.052267-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "Touring rally organizers (Corsa/Dynasty/Recharge/RNA/Gridlife/Gravity)": {
     "ever_productive": true,
-    "consecutive_zero_runs": 2,
-    "last_run_iso": "2026-11-26T06:29:55.059022-05:00",
+    "consecutive_zero_runs": 0,
+    "last_run_iso": "2026-12-03T06:30:35.052281-05:00",
     "last_status": "ok",
-    "last_collected": 0
+    "last_collected": 1
   },
   "Eventbrite regional autos (SerpAPI)": {
     "ever_productive": true,
-    "consecutive_zero_runs": 25,
-    "last_run_iso": "2026-11-26T06:29:55.059037-05:00",
+    "consecutive_zero_runs": 26,
+    "last_run_iso": "2026-12-03T06:30:35.052296-05:00",
     "last_status": "ok",
     "last_collected": 0
   },
   "MotorsportReg regional autos": {
     "ever_productive": true,
-    "consecutive_zero_runs": 5,
-    "last_run_iso": "2026-11-26T06:29:55.059052-05:00",
+    "consecutive_zero_runs": 0,
+    "last_run_iso": "2026-12-03T06:30:35.052309-05:00",
     "last_status": "ok",
-    "last_collected": 0
+    "last_collected": 2
   },
   "TrackRabbit + SCCA calendar discovery": {
     "ever_productive": true,
-    "consecutive_zero_runs": 4,
-    "last_run_iso": "2026-11-26T06:29:55.059068-05:00",
+    "consecutive_zero_runs": 5,
+    "last_run_iso": "2026-12-03T06:30:35.052324-05:00",
     "last_status": "ok",
     "last_collected": 0
   }

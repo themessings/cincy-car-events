@@ -6119,5 +6119,53 @@
   "1000 Carillon Blvd, Dayton, OH 45409": {
     "lat": "39.7288581",
     "lon": "-84.1981936"
+  },
+  "North Olmsted, OH": {
+    "lat": "41.4156025",
+    "lon": "-81.9234726"
+  },
+  "43537, USA": {
+    "lat": "41.5742372",
+    "lon": "-83.6874500"
+  },
+  "44857, USA": {
+    "lat": "41.2248906",
+    "lon": "-82.5867931"
+  },
+  "41046, USA": {
+    "lat": "38.7266843",
+    "lon": "-84.8032531"
+  },
+  "41042, USA": {
+    "lat": "38.9861142",
+    "lon": "-84.6506327"
+  },
+  "addr::indiana convention center 100 s capitol ave indianapolis in, indianapolis, in": {
+    "formatted": "100 South Capitol Avenue, Indianapolis, IN 46225",
+    "latlon": [
+      39.7636517,
+      -86.1640106
+    ]
+  },
+  "addr::first financial center 525 elm st cincinnati oh, cincinnati, oh": null,
+  "addr::kyana region aaca 3821 hunsinger ln louisville ky, louisville, ky": null,
+  "120 Fairground Rd, Xenia, OH 45385": {
+    "lat": "39.6993516",
+    "lon": "-83.9388437"
+  },
+  "112 Main Street, Glencoe, KY 41046": {
+    "lat": "38.7168770",
+    "lon": "-84.8233406"
+  },
+  "6749 Gilmore Rd, Fairfield Township, OH 45011": {
+    "lat": "39.3871706",
+    "lon": "-84.5166899"
+  },
+  "11 and road, Columbus, IN 47201": null,
+  "431 E Main St 431 E Main St, Russells Point, OH 43348": null,
+  "6964 Township Line Rd, Waynesville, OH 45068": null,
+  "7373 Turfway Rd, Florence, KY 41042": {
+    "lat": "39.0133945",
+    "lon": "-84.6331327"
   }
 }

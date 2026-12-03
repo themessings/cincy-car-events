@@ -1,10 +1,10 @@
 {
   "https://www.eventbrite.com/d/oh--cincinnati/car-show/": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/e/concours-devou-classic-car-show-in-greater-cincinnati-tickets-1352192045809": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/b/oh--colerain/auto-boat-and-air/": {
@@ -15,12 +15,8 @@
     "fetched_at_iso": "2026-10-23T09:04:48.846329-04:00",
     "events": []
   },
-  "https://www.sandhillsmotoringexpo.com/": {
-    "fetched_at_iso": "2026-05-31T08:11:55.896957-04:00",
-    "events": []
-  },
   "https://rallynorthamerica.com/drives-events/": {
-    "fetched_at_iso": "2026-11-26T06:28:15.689677-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://www.facebook.com/groups/ncrallycross/posts/24327648043598609/": {
@@ -32,7 +28,7 @@
     "events": []
   },
   "https://www.americanrallyassociation.org/": {
-    "fetched_at_iso": "2026-11-26T06:28:15.689677-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://www.facebook.com/indyhoodrats/posts/road-rally-to-the-famous-11-mile-long-tail-of-the-dragon-located-in-vonore-tenne/867730542516222/": {
@@ -40,20 +36,8 @@
     "events": []
   },
   "https://www.greatrace.com/": {
-    "fetched_at_iso": "2026-11-26T06:28:15.689677-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
-  },
-  "https://www.scca.com/events/2008957-ohio-valley-summer-sprints-regional-road-race-2026-mid-ohio-sports-car-course": {
-    "fetched_at_iso": "2026-05-31T08:12:32.192843-04:00",
-    "events": [
-      {
-        "title": "Ohio Valley Summer Sprints Regional Road Race 2026 @ Mid-Ohio Sports Car Course",
-        "start_iso": "2026-08-08T01:00:00-04:00",
-        "end_iso": "2026-08-10T00:59:59-04:00",
-        "location": "",
-        "url": "https://www.scca.com/events/2008957-ohio-valley-summer-sprints-regional-road-race-2026-mid-ohio-sports-car-course"
-      }
-    ]
   },
   "https://www.scca.com/pages/road-rally-national-championship": {
     "fetched_at_iso": "2026-10-23T09:04:29.864304-04:00",
@@ -71,10 +55,6 @@
       }
     ]
   },
-  "https://cincyscca.com/category/road-rally/": {
-    "fetched_at_iso": "2026-05-31T08:12:32.192843-04:00",
-    "events": []
-  },
   "https://cincyscca.com/road-rally/": {
     "fetched_at_iso": "2026-10-23T09:04:29.864304-04:00",
     "events": []
@@ -84,7 +64,7 @@
     "events": []
   },
   "https://www.americanrallyassociation.org/sofr": {
-    "fetched_at_iso": "2026-11-19T06:28:25.450777-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:03.575133-05:00",
     "events": []
   },
   "https://www.americanrallyassociation.org/post/american-rally-association-announces-2026-schedule": {
@@ -165,7 +145,7 @@
     ]
   },
   "https://nasarallysport.com/": {
-    "fetched_at_iso": "2026-07-09T08:23:39.394340-04:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://www.scca.com/pages/road-rally": {
@@ -193,7 +173,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/classic-car-show/": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ky--louisville/car-show/": {
@@ -217,7 +197,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/ohio-valley": {
-    "fetched_at_iso": "2026-10-23T09:05:00.381258-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?loc=Louisville&country=US&lat=38.20&lng=-85.74&radius=180": {
@@ -225,11 +205,11 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/indianapolis": {
-    "fetched_at_iso": "2026-10-23T09:05:00.381258-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/central-kentucky": {
-    "fetched_at_iso": "2026-10-23T09:05:00.381258-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?country=US&radius=180&lat=39.25&lng=-84.38&loc=Cincinnati&page=2": {
@@ -241,11 +221,11 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/western-ohio": {
-    "fetched_at_iso": "2026-10-23T09:05:00.381258-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/venues/mid-ohio-sports-car-course-lexington-oh": {
-    "fetched_at_iso": "2026-09-24T10:22:45.342432-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.scca.com/events/2005350-kentucky-region-autocross-test-and-tune-points-event-1-ncm-motorsports-park": {
@@ -344,14 +324,6 @@
     "fetched_at_iso": "2026-06-21T09:04:40.337262-04:00",
     "events": []
   },
-  "https://www.meetup.com/sw_groups_2.xml.gz": {
-    "fetched_at_iso": "2026-05-31T08:11:39.826612-04:00",
-    "events": []
-  },
-  "https://www.meetup.com/sw_groups_9.xml.gz": {
-    "fetched_at_iso": "2026-05-31T08:11:39.826612-04:00",
-    "events": []
-  },
   "https://www.instagram.com/reel/DU_0rq_DBhC/": {
     "fetched_at_iso": "2026-10-23T09:04:12.162973-04:00",
     "events": []
@@ -373,7 +345,7 @@
     ]
   },
   "https://www.motorsportreg.com/orgs/scca/cincinnati": {
-    "fetched_at_iso": "2026-09-04T06:24:31.276332-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/kentucky": {
@@ -568,10 +540,6 @@
       }
     ]
   },
-  "https://www.meetup.com/sw_groups_5.xml.gz": {
-    "fetched_at_iso": "2026-05-31T08:11:39.826612-04:00",
-    "events": []
-  },
   "https://www.scca.com/locations/1982472-mid-ohio-sports-car-course": {
     "fetched_at_iso": "2026-08-11T07:48:42.633358-04:00",
     "events": []
@@ -586,10 +554,6 @@
   },
   "https://www.meetup.com/sw_polls_static_sitemap4.xml.gz": {
     "fetched_at_iso": "2026-08-18T07:26:27.633448-04:00",
-    "events": []
-  },
-  "https://www.meetup.com/sw_groups_3.xml.gz": {
-    "fetched_at_iso": "2026-05-31T08:11:39.826612-04:00",
     "events": []
   },
   "https://sneakattackrally.com/ARACombinerThing/schedule.html?ara": {
@@ -641,10 +605,6 @@
       }
     ]
   },
-  "https://highlandsmotoringfestival.com/2026-events": {
-    "fetched_at_iso": "2026-05-31T08:11:55.896957-04:00",
-    "events": []
-  },
   "https://www.motorsportreg.com/events/buckeye-bmw-cca-mid-ohio-hpde-2025-sports-car-course-driving-events-732866": {
     "fetched_at_iso": "2026-09-04T12:20:55.179237-04:00",
     "events": []
@@ -662,7 +622,7 @@
     ]
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-events/": {
-    "fetched_at_iso": "2026-09-17T15:56:49.131016-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://sneakattackrally.com/ARA/entryList.html?rally=olympus": {
@@ -699,18 +659,6 @@
       }
     ]
   },
-  "https://www.visitnc.com/events/19th-annual-highlands-motoring-festival": {
-    "fetched_at_iso": "2026-05-31T08:11:55.896957-04:00",
-    "events": [
-      {
-        "title": "19th Annual Highlands Motoring Festival",
-        "start_iso": "2026-06-11T00:00:00-04:00",
-        "end_iso": "2026-06-14T00:00:00-04:00",
-        "location": "411-499 Pine St. Highlands NC 28741",
-        "url": "https://www.visitnc.com/events/19th-annual-highlands-motoring-festival"
-      }
-    ]
-  },
   "https://www.instagram.com/reel/DWJ2u_ogJ3r/": {
     "fetched_at_iso": "2026-07-17T08:10:53.809028-04:00",
     "events": []
@@ -722,174 +670,6 @@
   "https://www.americanrallyassociation.org/event-results": {
     "fetched_at_iso": "2026-10-23T09:04:48.846329-04:00",
     "events": []
-  },
-  "https://www.eventbrite.com/d/united-states--kentucky/cincinnati-ohio/": {
-    "fetched_at_iso": "2026-05-31T08:11:34.962189-04:00",
-    "events": []
-  },
-  "https://www.meetup.com/topics/coffee/us/": {
-    "fetched_at_iso": "2026-06-02T10:53:45.707917-04:00",
-    "events": [
-      {
-        "title": "Medium(-) Level: The Koffee Klatch Ride: Frame in Vienna",
-        "start_iso": "2026-06-02T10:00:00-04:00",
-        "end_iso": "2026-06-02T13:00:00-04:00",
-        "location": "Bluemont Park South Shelter 325 N. Manchester St. Arlington, VA, Arlington, VA 22203 Arlington VA 22203",
-        "url": "https://www.meetup.com/novacbg/events/315018966/"
-      },
-      {
-        "title": "Live Music - Every Tuesday",
-        "start_iso": "2026-06-02T18:00:00-04:00",
-        "end_iso": "2026-06-02T20:00:00-04:00",
-        "location": "Divino Ristorante 2505 Wisconsin Ave NW, Washington, DC 20007 Washington DC 20007",
-        "url": "https://www.meetup.com/italian-foodie-wine-tasting-lovers/events/314774771/"
-      },
-      {
-        "title": "Tabletop Tuesdays",
-        "start_iso": "2026-06-02T17:00:00-04:00",
-        "end_iso": "2026-06-02T19:00:00-04:00",
-        "location": "Weird Brothers Coffee 321 Sunset Park Drive, Herndon, VA 20170 Herndon VA 20170",
-        "url": "https://www.meetup.com/weird-brothers-coffee-events/events/314219853/"
-      },
-      {
-        "title": "SOLD OUT-Profs & Pints DC: Inside the World Cup",
-        "start_iso": "2026-06-02T18:00:00-04:00",
-        "end_iso": "2026-06-02T20:00:00-04:00",
-        "location": "Penn Social 801 E St NW, Washington, DC 20004 Washington DC 20004",
-        "url": "https://www.meetup.com/profs-and-pints-meetup/events/314757153/"
-      },
-      {
-        "title": "TIME CHANGED Monthly Coffee Meetup at Panera",
-        "start_iso": "2026-06-02T10:00:00-04:00",
-        "end_iso": "2026-06-02T12:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ellicott-city-womens-meetup-45/events/311922749/"
-      },
-      {
-        "title": "French conversation happy hour!",
-        "start_iso": "2026-06-02T19:15:00-04:00",
-        "end_iso": "2026-06-02T22:00:00-04:00",
-        "location": "Tony and Joe's Seafood Place 3000 K St NW, Washington, DC 20007 Washington DC 20007",
-        "url": "https://www.meetup.com/dc-french-conversation/events/314356587/"
-      },
-      {
-        "title": "SRF is offering ONLINE MEDITATIONS in today's climate",
-        "start_iso": "2026-06-02T19:00:00-04:00",
-        "end_iso": "2026-06-02T21:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/college-park-meditation-meetup-group/events/314775699/"
-      },
-      {
-        "title": "Cats and Coffee ☕️",
-        "start_iso": "2026-06-06T10:00:00-04:00",
-        "end_iso": "2026-06-06T12:00:00-04:00",
-        "location": "Coffee Republic at King Farm Village Center 801 Pleastant Dr # 100, Rockville, md 20850 Rockville md 20850",
-        "url": "https://www.meetup.com/dmv-cats/events/314598232/"
-      },
-      {
-        "title": "Shaghf Cafe - Fairfax",
-        "start_iso": "2026-06-06T09:00:00-04:00",
-        "end_iso": "2026-06-06T10:00:00-04:00",
-        "location": "Shaghf Coffee 2727A Merrilee Dr,, Fairfax, VA 22031 Fairfax VA 22031",
-        "url": "https://www.meetup.com/nova-cafe-hoppers/events/314934642/"
-      },
-      {
-        "title": "NOVA Watches & Coffee",
-        "start_iso": "2026-06-07T10:30:00-04:00",
-        "end_iso": "2026-06-07T12:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/nova-watches-coffee/events/315059784/"
-      },
-      {
-        "title": "Medium: The Koffee Klatch Ride: Off the Beaten Track (OBT) - Haraz Coffee House",
-        "start_iso": "2026-06-04T10:00:00-04:00",
-        "end_iso": "2026-06-04T13:00:00-04:00",
-        "location": "Eakin Park 8601 Tobin Rd, Annandale, VA 22003 Annandale VA 22003",
-        "url": "https://www.meetup.com/novacbg/events/315017704/"
-      },
-      {
-        "title": "Did you hear about Kitty Karr by Crystal Smith Paul",
-        "start_iso": "2026-06-06T11:30:00-04:00",
-        "end_iso": "2026-06-06T13:30:00-04:00",
-        "location": "Haraz Coffehouse 11015 Lee Highway, Fairfax, VA 22030 Fairfax VA 22030",
-        "url": "https://www.meetup.com/book-list-book-club/events/312409570/"
-      },
-      {
-        "title": "Saturday Morning Walk and Coffee",
-        "start_iso": "2026-06-06T09:30:00-04:00",
-        "end_iso": "2026-06-06T11:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/nova-women-friends/events/314829316/"
-      },
-      {
-        "title": "Coffee, Art & Conversations☕️",
-        "start_iso": "2026-06-07T12:00:00-04:00",
-        "end_iso": "2026-06-07T14:00:00-04:00",
-        "location": "Dolphin Cafe 1510 H St NW suite 100, Washington, DC 20005, Washington, DC 20005 Washington DC 20005",
-        "url": "https://www.meetup.com/dmv-coffee-collective/events/314989294/"
-      },
-      {
-        "title": "Evening Turkish Tea ☕🌙",
-        "start_iso": "2026-06-11T22:00:00-04:00",
-        "end_iso": "2026-06-12T00:00:00-04:00",
-        "location": "Castro The exact location will be disclosed once ticket is comfirmed, San Francisco, CA San Francisco CA",
-        "url": "https://www.meetup.com/have-fun-make-friends-sf/events/314524292/"
-      },
-      {
-        "title": "Morning 5K & Coffee: Golden Gate Promenade (Presidio)",
-        "start_iso": "2026-06-28T12:30:00-04:00",
-        "end_iso": "2026-06-28T14:30:00-04:00",
-        "location": "Crissy Field Center Mason St & Halleck St, San Francisco, CA 94129 San Francisco CA 94129",
-        "url": "https://www.meetup.com/have-fun-make-friends-sf/events/314524459/"
-      },
-      {
-        "title": "Breakfast Hang at SOHN",
-        "start_iso": "2026-07-12T12:00:00-04:00",
-        "end_iso": "2026-07-12T14:00:00-04:00",
-        "location": "SOHN 2535 3rd street, San Francisco, CA 94107 San Francisco CA 94107",
-        "url": "https://www.meetup.com/have-fun-make-friends-sf/events/314972537/"
-      },
-      {
-        "title": "Coffee, creative writing, and chat",
-        "start_iso": "2026-06-27T18:00:00-04:00",
-        "end_iso": "2026-06-27T20:00:00-04:00",
-        "location": "The Yard Coffee 1018 Main St. ,, Redwood City, CA 94063 Redwood City CA 94063",
-        "url": "https://www.meetup.com/san-carlos-friendly-meetup-group/events/313905545/"
-      },
-      {
-        "title": "Coffee, creative writing, and chat",
-        "start_iso": "2026-06-13T18:00:00-04:00",
-        "end_iso": "2026-06-13T20:00:00-04:00",
-        "location": "The Yard Coffee 1018 Main St. ,, Redwood City, CA 94063 Redwood City CA 94063",
-        "url": "https://www.meetup.com/san-carlos-friendly-meetup-group/events/313905544/"
-      },
-      {
-        "title": "Morning Coffee at Thorough Bread & Pastry ☕🥐",
-        "start_iso": "2026-06-21T11:00:00-04:00",
-        "end_iso": "2026-06-21T13:00:00-04:00",
-        "location": "Thorough Bread & Pastry 248 Church Street, San Francisco, CA 94114 San Francisco CA 94114",
-        "url": "https://www.meetup.com/have-fun-make-friends-sf/events/314524429/"
-      },
-      {
-        "title": "Wednesday Evening Walk & Chat",
-        "start_iso": "2026-06-03T21:00:00-04:00",
-        "end_iso": "2026-06-03T22:30:00-04:00",
-        "location": "Pulgas Ridge Parking Lot 167 Edmonds Road, Redwood City, CA 94062 Redwood City CA 94062",
-        "url": "https://www.meetup.com/peninsula-women-in-their-30s-ish-coffee-walks/events/314870824/"
-      }
-    ]
-  },
-  "https://www.scca.com/events/1992082-central-kentucky-regional-autocross-school": {
-    "fetched_at_iso": "2026-06-05T09:54:54.507110-04:00",
-    "events": [
-      {
-        "title": "Central Kentucky Regional Autocross School",
-        "start_iso": "2018-06-30T01:00:00-04:00",
-        "end_iso": "2018-07-01T00:59:59-04:00",
-        "location": "",
-        "url": "https://www.scca.com/events/1992082-central-kentucky-regional-autocross-school"
-      }
-    ]
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show/?page=12": {
     "fetched_at_iso": "2026-06-21T09:04:40.337262-04:00",
@@ -1065,12 +845,8 @@
     "fetched_at_iso": "2026-07-12T08:00:39.614612-04:00",
     "events": []
   },
-  "https://cincyscca.com/events/locations/": {
-    "fetched_at_iso": "2026-05-31T08:12:32.192843-04:00",
-    "events": []
-  },
   "https://www.eventbrite.com/e/concours-devou-classic-car-show-in-greater-cincinnati-tickets-1987276963895": {
-    "fetched_at_iso": "2026-11-19T06:28:40.738562-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.meetup.com/techlife-cincinnati/events/lrjgqtyjcgblc/": {
@@ -1094,7 +870,7 @@
     "events": []
   },
   "https://www.thscc.com/programs/rallycross": {
-    "fetched_at_iso": "2026-10-23T09:04:12.162973-04:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?country=US&radius=180&lat=39.89&lng=-82.94&loc=Columbus&page=4": {
@@ -1118,7 +894,7 @@
     ]
   },
   "https://www.eventbrite.com/d/ky--florence/car-shows/": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/b/ky--florence/government/": {
@@ -1126,7 +902,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/neohio": {
-    "fetched_at_iso": "2026-10-23T09:05:00.381258-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--powell/classic-car-show-this-weekend/": {
@@ -1136,18 +912,6 @@
   "https://www.scca.com/events": {
     "fetched_at_iso": "2026-09-17T11:14:13.548593-04:00",
     "events": []
-  },
-  "https://www.meetup.com/cincinnati-cyber-security-for-control-systems/events/314514159/": {
-    "fetched_at_iso": "2026-06-05T09:52:38.051000-04:00",
-    "events": [
-      {
-        "title": "(CS)²AI Online™ Replay: Cybersecurity of Electric Vehicles & Automations",
-        "start_iso": "2026-04-29T13:00:00-04:00",
-        "end_iso": "2026-04-29T14:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/cincinnati-cyber-security-for-control-systems/events/314514159/"
-      }
-    ]
   },
   "https://www.scca.com/events/1998958-ohio-valley-region-scca-autocross-2021-points-event-2-fortress": {
     "fetched_at_iso": "2026-06-19T10:18:50.010345-04:00",
@@ -1160,10 +924,6 @@
         "url": "https://www.scca.com/events/1998958-ohio-valley-region-scca-autocross-2021-points-event-2-fortress"
       }
     ]
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/rallies/": {
-    "fetched_at_iso": "2026-06-02T10:53:42.530534-04:00",
-    "events": []
   },
   "https://en.wikipedia.org/wiki/Cincinnati": {
     "fetched_at_iso": "2026-07-02T08:59:08.537519-04:00",
@@ -1257,10 +1017,6 @@
     "fetched_at_iso": "2026-06-26T09:11:52.973968-04:00",
     "events": []
   },
-  "https://www.britannica.com/technology/road": {
-    "fetched_at_iso": "2026-06-02T10:54:21.499735-04:00",
-    "events": []
-  },
   "https://www.scca.com/pages/what-is-autocross": {
     "fetched_at_iso": "2026-10-15T09:47:19.126192-04:00",
     "events": []
@@ -1279,14 +1035,6 @@
   },
   "https://www.scca.com/pages/i-want-to-autocross": {
     "fetched_at_iso": "2026-10-15T09:47:19.126192-04:00",
-    "events": []
-  },
-  "https://www.outmotorsports.com/2022/02/autocross-101-motorsports-minimal-risk/": {
-    "fetched_at_iso": "2026-05-31T08:14:14.143351-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/b/ky--florence/auto-boat-and-air/": {
-    "fetched_at_iso": "2026-06-05T09:54:28.877927-04:00",
     "events": []
   },
   "https://en.wikipedia.org/wiki/Southern_United_States": {
@@ -1313,10 +1061,6 @@
     "fetched_at_iso": "2026-07-02T08:59:45.289723-04:00",
     "events": []
   },
-  "https://www.reddit.com/r/AskAnAmerican/comments/ero1hq/do_you_consider_cincinnati_a_southern_city/": {
-    "fetched_at_iso": "2026-05-31T08:12:47.792418-04:00",
-    "events": []
-  },
   "https://www.espn.com/mens-college-basketball/team/_/id/2582/southern-jaguars": {
     "fetched_at_iso": "2026-06-12T10:11:52.910139-04:00",
     "events": []
@@ -1324,18 +1068,6 @@
   "https://cincyscca.com/autocross/getting-started/": {
     "fetched_at_iso": "2026-07-02T09:00:44.001039-04:00",
     "events": []
-  },
-  "https://www.scca.com/events/2003364-neohio-region-autocross-test-tune-1-city-of-eastlake-muncipal-parking-lot": {
-    "fetched_at_iso": "2026-06-05T09:54:54.507110-04:00",
-    "events": [
-      {
-        "title": "NE Ohio Region Autocross Test & Tune #1 @ City of Eastlake Muncipal Parking Lot",
-        "start_iso": "2023-04-29T01:00:00-04:00",
-        "end_iso": "2023-04-30T00:59:59-04:00",
-        "location": "",
-        "url": "https://www.scca.com/events/2003364-neohio-region-autocross-test-tune-1-city-of-eastlake-muncipal-parking-lot"
-      }
-    ]
   },
   "https://www.cincinnatimagazine.com/": {
     "fetched_at_iso": "2026-07-02T08:59:08.537519-04:00",
@@ -1359,10 +1091,6 @@
   },
   "https://www.cars.com/shopping/cincinnati-oh/": {
     "fetched_at_iso": "2026-07-02T09:00:03.883099-04:00",
-    "events": []
-  },
-  "https://www.cincyautomall.com/": {
-    "fetched_at_iso": "2026-05-31T08:13:09.624636-04:00",
     "events": []
   },
   "https://www.kbb.com/car-finder/": {
@@ -1397,18 +1125,6 @@
     "fetched_at_iso": "2026-09-24T10:18:36.054942-04:00",
     "events": []
   },
-  "https://en.wikipedia.org/wiki/Southern_American_English": {
-    "fetched_at_iso": "2026-05-31T08:12:47.792418-04:00",
-    "events": [
-      {
-        "title": "Southern American English - Wikipedia",
-        "start_iso": "2007-07-03T00:00:00-04:00",
-        "end_iso": "2007-07-03T02:00:00-04:00",
-        "location": "Louisville",
-        "url": "https://en.wikipedia.org/wiki/Southern_American_English"
-      }
-    ]
-  },
   "https://www.cincyautos.com/": {
     "fetched_at_iso": "2026-06-21T09:06:22.127852-04:00",
     "events": []
@@ -1422,7 +1138,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/events/buckeye-bmw-cca-mid-ohio-hpde-2026-sports-car-course-driving-events-090599": {
-    "fetched_at_iso": "2026-10-22T22:37:42.196701-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": [
       {
         "title": "Buckeye BMW CCA Mid Ohio HPDE 2026",
@@ -1446,7 +1162,7 @@
     "events": []
   },
   "https://www.dynastyautoevents.com/event-details/dynasty-rally-2026": {
-    "fetched_at_iso": "2026-11-12T07:13:06.108314-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:05.859103-05:00",
     "events": [
       {
         "title": "Dynasty Rally 2026",
@@ -1486,7 +1202,7 @@
     "events": []
   },
   "https://cincyscca.com/rallycross/2026-rallycross-schedule-and-results/": {
-    "fetched_at_iso": "2026-11-26T06:28:35.620844-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:43.826089-05:00",
     "events": []
   },
   "https://www.scca.com/events/2009926-2026-appalachian-triangle-rallycross-event-2-appalachian-overland-triangle": {
@@ -1510,7 +1226,7 @@
     "events": []
   },
   "https://www.facebook.com/groups/ncrallycross/": {
-    "fetched_at_iso": "2026-10-23T09:04:12.162973-04:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://24hoursoflemons.com/lemons-rally/": {
@@ -1542,18 +1258,6 @@
         "end_iso": "2025-05-27T00:00:00-04:00",
         "location": "Mid-Ohio Sports Car Course",
         "url": "https://www.motorsportreg.com/events/chin-track-days-mid-ohio-sports-car-course-hpde-175998"
-      }
-    ]
-  },
-  "https://www.meetup.com/cincinnati-cyber-security-for-control-systems/events/314629239/": {
-    "fetched_at_iso": "2026-06-02T10:53:45.707917-04:00",
-    "events": [
-      {
-        "title": "(CS)²AI Online™ Replay: Demystifying Patching in OT Cybersecurity",
-        "start_iso": "2026-05-06T13:00:00-04:00",
-        "end_iso": "2026-05-06T14:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/cincinnati-cyber-security-for-control-systems/events/314629239/"
       }
     ]
   },
@@ -1601,162 +1305,6 @@
       }
     ]
   },
-  "https://www.meetup.com/topics/off-camera-flash/us/": {
-    "fetched_at_iso": "2026-06-02T10:53:45.707917-04:00",
-    "events": [
-      {
-        "title": "Level 2 Salsa Group Class.",
-        "start_iso": "2026-06-02T19:00:00-04:00",
-        "end_iso": "2026-06-02T20:30:00-04:00",
-        "location": "Crown Dance Studio 2820 Dorr Ave, Fairfax, VA 22031 Fairfax VA 22031",
-        "url": "https://www.meetup.com/dance-classes-at-crown-dance-studio/events/314776303/"
-      },
-      {
-        "title": "· Hot Mess in a Wedding Dress · by Stefanie Davis ☼ online event",
-        "start_iso": "2026-06-02T19:00:00-04:00",
-        "end_iso": "2026-06-02T21:00:00-04:00",
-        "location": "Nowhere King Street, Alexandria, VA 22301 Alexandria VA 22301",
-        "url": "https://www.meetup.com/oddball-cinema/events/312386210/"
-      },
-      {
-        "title": "American Mahjongg — Open Play & Free Lessons",
-        "start_iso": "2026-06-02T18:00:00-04:00",
-        "end_iso": "2026-06-02T20:00:00-04:00",
-        "location": "Martin L King Library 901 G Street Northwest, Washington D.C., DC 20001 Washington D.C. DC 20001",
-        "url": "https://www.meetup.com/dcmahjongg/events/314774761/"
-      },
-      {
-        "title": "Olney Big Band at Brookside Gardens",
-        "start_iso": "2026-06-02T18:30:00-04:00",
-        "end_iso": "2026-06-02T20:00:00-04:00",
-        "location": "Brookside Gardens 1800 Glenallen Ave,, Wheaton, MD 20902 Wheaton MD 20902",
-        "url": "https://www.meetup.com/50s-60s-and-70s-of-the-red-line-and-beyond/events/314420899/"
-      },
-      {
-        "title": "Alexandria Sportrock Tuesday (Unhosted) Climbing",
-        "start_iso": "2026-06-02T19:00:00-04:00",
-        "end_iso": "2026-06-02T21:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/dmvrockclimbing/events/314776135/"
-      },
-      {
-        "title": "Medium(-) Level: The Koffee Klatch Ride: Frame in Vienna",
-        "start_iso": "2026-06-02T10:00:00-04:00",
-        "end_iso": "2026-06-02T13:00:00-04:00",
-        "location": "Bluemont Park South Shelter 325 N. Manchester St. Arlington, VA, Arlington, VA 22203 Arlington VA 22203",
-        "url": "https://www.meetup.com/novacbg/events/315018966/"
-      },
-      {
-        "title": "Amharic Conversation Class",
-        "start_iso": "2026-06-02T18:00:00-04:00",
-        "end_iso": "2026-06-02T20:00:00-04:00",
-        "location": "Refer Eventbrite Ticket Link Refer Eventbrite Ticket Link, Washington, dc 20001 Washington dc 20001",
-        "url": "https://www.meetup.com/language-lovers-dc/events/314775067/"
-      },
-      {
-        "title": "Coffee, Art & Conversations☕️",
-        "start_iso": "2026-06-07T12:00:00-04:00",
-        "end_iso": "2026-06-07T14:00:00-04:00",
-        "location": "Dolphin Cafe 1510 H St NW suite 100, Washington, DC 20005, Washington, DC 20005 Washington DC 20005",
-        "url": "https://www.meetup.com/dmv-coffee-collective/events/314989294/"
-      },
-      {
-        "title": "Photo Class: iPhone Photography - Getting Started at the National Gallery of Art",
-        "start_iso": "2026-06-07T10:30:00-04:00",
-        "end_iso": "2026-06-07T14:30:00-04:00",
-        "location": "Washington USA Washington, DC Washington USA Washington, DC, Washington, DC Washington DC",
-        "url": "https://www.meetup.com/capital-photography-center/events/314390594/"
-      },
-      {
-        "title": "American Smooth & Rhythm Classes (Saturday)",
-        "start_iso": "2026-06-06T10:30:00-04:00",
-        "end_iso": "2026-06-06T12:00:00-04:00",
-        "location": "Crown Dance Studio 2820 Dorr Ave, Fairfax, VA 22031 Fairfax VA 22031",
-        "url": "https://www.meetup.com/dance-classes-at-crown-dance-studio/events/314830934/"
-      },
-      {
-        "title": "Photography Isn’t Dead",
-        "start_iso": "2026-06-07T14:00:00-04:00",
-        "end_iso": "2026-06-07T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/6449oldalexanderferryroad/events/314871468/"
-      },
-      {
-        "title": "The Washington Pug Meetup Group Monthly Meetup",
-        "start_iso": "2026-06-06T10:00:00-04:00",
-        "end_iso": "2026-06-06T13:00:00-04:00",
-        "location": "Shirlington Park 2601 South Arlington Mill Drive, Arlington, VA 22206 Arlington VA 22206",
-        "url": "https://www.meetup.com/pug-dc-arlington-chrissiebrodigan/events/314830446/"
-      },
-      {
-        "title": "Shut Up & Write!® in Washington DC",
-        "start_iso": "2026-06-03T19:00:00-04:00",
-        "end_iso": "2026-06-03T20:30:00-04:00",
-        "location": "Sonny's Pizza 3120 Georgia Ave NW, washington, DC 20010 washington DC 20010",
-        "url": "https://www.meetup.com/shutupandwritedc/events/313635982/"
-      },
-      {
-        "title": "DC Code & Coffee - Southwest Library - Free Coffee!",
-        "start_iso": "2026-06-07T13:30:00-04:00",
-        "end_iso": "2026-06-07T16:30:00-04:00",
-        "location": "Southwest Library 900 Wesley Place, SW, Washington, DC Washington DC",
-        "url": "https://www.meetup.com/dc-code-coffee/events/314939258/"
-      },
-      {
-        "title": "Foundation Scaffolding",
-        "start_iso": "2026-06-07T17:00:00-04:00",
-        "end_iso": "2026-06-07T19:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/bay-flash-mob-meetup-group/events/314709961/"
-      },
-      {
-        "title": "(SOLD OUT) Adobe Create Now - Design Week Event",
-        "start_iso": "2026-06-03T20:00:00-04:00",
-        "end_iso": "2026-06-03T23:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/california_camera_club/events/314789798/"
-      },
-      {
-        "title": "Mini Masterclass San Francisco, CA- Photography, Lighting & Portfolio Review",
-        "start_iso": "2026-06-26T19:00:00-04:00",
-        "end_iso": "2026-06-27T00:00:00-04:00",
-        "location": "AC Hotel San Francisco Airport/Oyster Point Waterfront 1333 Veterans Boulevard, South San Francisco, California, USA, 94080, San Francisco, CA 94080 San Francisco CA 94080",
-        "url": "https://www.meetup.com/photographytraining/events/314423328/"
-      },
-      {
-        "title": "Photographer Talk - SF Leica Gallery",
-        "start_iso": "2026-06-18T20:30:00-04:00",
-        "end_iso": "2026-06-18T23:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/california_camera_club/events/314748267/"
-      },
-      {
-        "title": "🌈 Distance Makes the Disco Grow Stronger",
-        "start_iso": "2026-06-08T22:00:00-04:00",
-        "end_iso": "2026-06-09T00:00:00-04:00",
-        "location": "Noisebridge 272 Capp St, Noisebridge, San Francisco, CA 94110 San Francisco CA 94110",
-        "url": "https://www.meetup.com/noisebridge/events/314870763/"
-      },
-      {
-        "title": "Flag Day Gaming!",
-        "start_iso": "2026-06-14T17:00:00-04:00",
-        "end_iso": "2026-06-14T22:00:00-04:00",
-        "location": "9927 Stanley Ave 9927 Stanley Ave, Oakland, CA 94605 Oakland CA 94605",
-        "url": "https://www.meetup.com/eastbay-gay-board-gamers/events/314943595/"
-      },
-      {
-        "title": "Tanzania Safari",
-        "start_iso": "2026-06-15T22:00:00-04:00",
-        "end_iso": "2026-06-25T00:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/sfphotolovers/events/311855081/"
-      }
-    ]
-  },
-  "https://www.youtube.com/@wrc/videos": {
-    "fetched_at_iso": "2026-06-02T10:55:08.895963-04:00",
-    "events": []
-  },
   "https://www.scca.com/events/2005128-southern-indiana-region-autocross-5-mid-american-air-center": {
     "fetched_at_iso": "2026-07-14T08:15:55.584963-04:00",
     "events": [
@@ -1769,26 +1317,6 @@
       }
     ]
   },
-  "https://www.thextremexperience.com/open-road?srsltid=AfmBOorFyxI1HEWeWXh8GZLJasoa-BwVxeyeX098hb5mDf0baIVExSLe": {
-    "fetched_at_iso": "2026-05-31T08:11:55.896957-04:00",
-    "events": []
-  },
-  "https://www.facebook.com/CrownRallyOfficial/posts/wed-like-to-welcome-bill-to-crown-rally-north-2026hell-be-joining-us-for-his-fir/1389807879850483/": {
-    "fetched_at_iso": "2026-05-31T08:11:55.896957-04:00",
-    "events": []
-  },
-  "https://www.ohio.edu/southern": {
-    "fetched_at_iso": "2026-06-02T10:54:53.164581-04:00",
-    "events": []
-  },
-  "https://www.rallyhouse.com/?srsltid=AfmBOopHRyt1cFeCkhppzwHbCCKGF049oYbVukGtj1zk51zsxc9ZsTcL": {
-    "fetched_at_iso": "2026-05-31T08:13:00.731703-04:00",
-    "events": []
-  },
-  "https://rally.co/?srsltid=AfmBOopm6u_trFFjL7ceR1NbnqrF3GRHh_V20hKu9OcdR0iajlmwzkWT": {
-    "fetched_at_iso": "2026-05-31T08:13:00.731703-04:00",
-    "events": []
-  },
   "https://www.car.com/": {
     "fetched_at_iso": "2026-07-02T09:00:03.883099-04:00",
     "events": []
@@ -1800,162 +1328,6 @@
   "https://www.eventbrite.com/d/ky--florence/northern-ky-speed-dating/": {
     "fetched_at_iso": "2026-09-17T11:13:48.381397-04:00",
     "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/job-fairs/": {
-    "fetched_at_iso": "2026-06-02T10:53:42.530534-04:00",
-    "events": []
-  },
-  "https://www.meetup.com/topics/car-enthusiasts/": {
-    "fetched_at_iso": "2026-06-02T10:53:45.707917-04:00",
-    "events": [
-      {
-        "title": "Castro to Mt Sutro Loop",
-        "start_iso": "2026-06-02T17:00:00-04:00",
-        "end_iso": "2026-06-02T19:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/boomer-women-with-time-sense-of-humor-pandemic-style/events/314758794/"
-      },
-      {
-        "title": "Oakland Warehouse Toastmasters - Zoom & In Person - Improve Public Speaking",
-        "start_iso": "2026-06-02T10:00:00-04:00",
-        "end_iso": "2026-06-02T11:00:00-04:00",
-        "location": "Warehouse 416 416 26th St, Oakland, CA Oakland CA",
-        "url": "https://www.meetup.com/d57_toastmasters_clubs_meetup_group/events/314768307/"
-      },
-      {
-        "title": "Presidio loop over hills and along the coast",
-        "start_iso": "2026-06-02T14:10:00-04:00",
-        "end_iso": "2026-06-02T18:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/boomer-women-with-time-sense-of-humor-pandemic-style/events/314620434/"
-      },
-      {
-        "title": "Palo Alto Early Risers Toastmasters",
-        "start_iso": "2026-06-02T09:30:00-04:00",
-        "end_iso": "2026-06-02T11:00:00-04:00",
-        "location": "3391 Middlefield Rd 3391 Middlefield Rd, Palo Alto, CA 94306 Palo Alto CA 94306",
-        "url": "https://www.meetup.com/district4toastmasters/events/314768194/"
-      },
-      {
-        "title": "Microsoft Build 2026 - In-person and Online event",
-        "start_iso": "2026-06-02T11:00:00-04:00",
-        "end_iso": "2026-06-03T21:00:00-04:00",
-        "location": "Fort Mason Center 2 Marina Blvd, San Francisco, CA San Francisco CA",
-        "url": "https://www.meetup.com/northtorontoug/events/314321693/"
-      },
-      {
-        "title": "LeTip of Fremont - Business to Business Networking Since 2007",
-        "start_iso": "2026-06-02T10:00:00-04:00",
-        "end_iso": "2026-06-02T11:30:00-04:00",
-        "location": "Sunrise Chiropractic 39210 State St Ste 120, Fremont, CA Fremont CA",
-        "url": "https://www.meetup.com/letip-of-fremont/events/313506839/"
-      },
-      {
-        "title": "Brickyard Cove to end of Bay Bridge via Bay Trail",
-        "start_iso": "2026-06-02T13:00:00-04:00",
-        "end_iso": "2026-06-02T16:00:00-04:00",
-        "location": "Brickyard Cove 599 University Ave, Berkeley, ca 94710 Berkeley ca 94710",
-        "url": "https://www.meetup.com/slow-spokes/events/315043674/"
-      },
-      {
-        "title": "Bollywood Nights at Salesforce Park - Free",
-        "start_iso": "2026-06-05T20:30:00-04:00",
-        "end_iso": "2026-06-05T22:00:00-04:00",
-        "location": "salesforce park 425 mission street, san francisco, CA 94105 san francisco CA 94105",
-        "url": "https://www.meetup.com/iwanttodothatsf/events/314580787/"
-      },
-      {
-        "title": "Master the Art Communication with San Carlos-Belmont Toastmasters",
-        "start_iso": "2026-06-02T21:15:00-04:00",
-        "end_iso": "2026-06-02T22:45:00-04:00",
-        "location": "San Carlos Library 610 Elm St, San Carlos, CA 94070 San Carlos CA 94070",
-        "url": "https://www.meetup.com/san-carlos-belmont-toastmasters-meetup-group/events/314957889/"
-      },
-      {
-        "title": "R&B Night w/ Childfree by Choice SF",
-        "start_iso": "2026-06-03T21:00:00-04:00",
-        "end_iso": "2026-06-03T23:00:00-04:00",
-        "location": "Rise over Run Rooftop Bar and Restaurant 33 turk st,, San Francisco, CA 94102 San Francisco CA 94102",
-        "url": "https://www.meetup.com/childfree-by-choice-san-francisco/events/314802823/"
-      },
-      {
-        "title": "Let’s do Board Games for a change, Anyone? (Burlingame)",
-        "start_iso": "2026-06-05T21:30:00-04:00",
-        "end_iso": "2026-06-05T23:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/asianamericanadventurers-explorers/events/314612428/"
-      },
-      {
-        "title": "Costa Rica Eco Adventure: Waterfalls, Snorkeling, Zip lines, Rafting, Volcanoes!",
-        "start_iso": "2026-06-05T22:00:00-04:00",
-        "end_iso": "2026-06-15T00:00:00-04:00",
-        "location": "International Terminal - San Francisco International Airport (SFO) San Francisco, California 94128 SFO, San Francisco, CA San Francisco CA",
-        "url": "https://www.meetup.com/iwanttodothatsf/events/310894060/"
-      },
-      {
-        "title": "Rhino Business Toastmasters Weekly Meeting",
-        "start_iso": "2026-06-02T21:15:00-04:00",
-        "end_iso": "2026-06-02T22:45:00-04:00",
-        "location": "Arup 560 Mission St Ste 700, San Francisco, CA San Francisco CA",
-        "url": "https://www.meetup.com/rhino-business-club-toastmasters-meetup-group/events/314778493/"
-      },
-      {
-        "title": "MLK Shoreline + Ferry, ˜20 miles (Ride #120)",
-        "start_iso": "2026-06-07T12:30:00-04:00",
-        "end_iso": "2026-06-07T16:00:00-04:00",
-        "location": "Lake Merritt 800 Oak St, Oakland, CA 94607 Oakland CA 94607",
-        "url": "https://www.meetup.com/eastbay-bike-and-music/events/314950539/"
-      },
-      {
-        "title": "Childfree Drinks, Snacks, and Games at the Detour",
-        "start_iso": "2026-06-14T17:30:00-04:00",
-        "end_iso": "2026-06-14T20:00:00-04:00",
-        "location": "The Detour 2200 Market St, San Francisco, CA 94114 San Francisco CA 94114",
-        "url": "https://www.meetup.com/childfree-by-choice-san-francisco/events/314926754/"
-      },
-      {
-        "title": "Master the Art of Communication & Leadership: Hybrid Toastmasters Open House",
-        "start_iso": "2026-06-16T21:15:00-04:00",
-        "end_iso": "2026-06-16T22:45:00-04:00",
-        "location": "Belmont Public Library 1110 Alameda de las Pulgas, Belmont, CA 94002 Belmont CA 94002",
-        "url": "https://www.meetup.com/san-carlos-belmont-toastmasters-meetup-group/events/314957928/"
-      },
-      {
-        "title": "SF Speed Dating for 30s/40s",
-        "start_iso": "2026-06-14T17:30:00-04:00",
-        "end_iso": "2026-06-14T19:30:00-04:00",
-        "location": "DACHA Kitchen & Bar 1085 Sutter St, San Francisco, CA 94109 San Francisco CA 94109",
-        "url": "https://www.meetup.com/iwanttodothatsf/events/314790052/"
-      },
-      {
-        "title": "Real Estate Networking: Unleash Your Potential",
-        "start_iso": "2026-06-11T21:30:00-04:00",
-        "end_iso": "2026-06-11T23:30:00-04:00",
-        "location": "140 E 4th Ave 140 E 4th Ave, San Mateo, CA 94401 San Mateo CA 94401",
-        "url": "https://www.meetup.com/exclusive-bay-area-real-estate-group/events/314481074/"
-      },
-      {
-        "title": "Doc Wong Street Riding Clinic!",
-        "start_iso": "2026-06-14T12:00:00-04:00",
-        "end_iso": "2026-06-14T17:30:00-04:00",
-        "location": "Full Motion Chiropractic 1021 Alameda de las Pulgas, Belmont, CA 94002 Belmont CA 94002",
-        "url": "https://www.meetup.com/docwong/events/314833840/"
-      },
-      {
-        "title": "SF Speed Dating Party for 30s/40s",
-        "start_iso": "2026-06-14T17:30:00-04:00",
-        "end_iso": "2026-06-14T19:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/southbayadventure/events/314775192/"
-      },
-      {
-        "title": "Exploratorium After Dark: Unplug and Play",
-        "start_iso": "2026-06-18T21:00:00-04:00",
-        "end_iso": "2026-06-19T01:00:00-04:00",
-        "location": "Exploratorium Pier 15 on the Embarcadero, San Francisco, CA San Francisco CA",
-        "url": "https://www.meetup.com/bay-area-millennials-and-gen-z-meetup-group/events/313894744/"
-      }
-    ]
   },
   "https://www.meetup.com/movingwater/": {
     "fetched_at_iso": "2026-08-02T08:02:53.990297-04:00",
@@ -1990,10 +1362,6 @@
       }
     ]
   },
-  "https://www.rallyhouse.com/?srsltid=AfmBOopeg56H-3D6de7Jw71kLyUYJ3qwXEHhHEW563LgSF39znwGqo1e": {
-    "fetched_at_iso": "2026-06-02T10:54:13.560531-04:00",
-    "events": []
-  },
   "https://rallycu.com/": {
     "fetched_at_iso": "2026-09-24T10:18:36.054942-04:00",
     "events": [
@@ -2006,22 +1374,6 @@
       }
     ]
   },
-  "https://rally.co/?srsltid=AfmBOoplFqA6m7evYauWje1ZhPr0yDZWHBfaxH9My_U6drpzAMAUnDw5": {
-    "fetched_at_iso": "2026-06-02T10:54:13.560531-04:00",
-    "events": []
-  },
-  "https://www.reddit.com/r/cincinnati/comments/1tq5ira/roads_closed_in_rookwood/": {
-    "fetched_at_iso": "2026-06-02T10:54:21.499735-04:00",
-    "events": []
-  },
-  "https://www.dictionary.com/browse/southern": {
-    "fetched_at_iso": "2026-06-02T10:54:53.164581-04:00",
-    "events": []
-  },
-  "https://checkersandrallys.com/location/rally-s-7312-reading-rd-97757": {
-    "fetched_at_iso": "2026-06-02T10:55:08.895963-04:00",
-    "events": []
-  },
   "https://cincyscca.com/category/solo/": {
     "fetched_at_iso": "2026-06-26T09:13:16.376605-04:00",
     "events": []
@@ -2030,317 +1382,9 @@
     "fetched_at_iso": "2026-06-12T10:12:42.565437-04:00",
     "events": []
   },
-  "https://www.sfrautox.com/?page_id=884": {
-    "fetched_at_iso": "2026-06-02T10:56:01.350082-04:00",
-    "events": []
-  },
   "https://www.meetup.com/gohio-adventures-around-columbus/events/312065005/": {
     "fetched_at_iso": "2026-08-02T08:02:53.990297-04:00",
     "events": []
-  },
-  "https://www.meetup.com/topics/electricscooter/": {
-    "fetched_at_iso": "2026-06-05T09:52:38.051000-04:00",
-    "events": [
-      {
-        "title": "Coffee & Journalling",
-        "start_iso": "2026-06-05T13:30:00-04:00",
-        "end_iso": "2026-06-05T15:00:00-04:00",
-        "location": "Orchard Valley Coffee 349 E Campbell Ave, Campbell, CA 95008, Campbell, CA 95008 Campbell CA 95008",
-        "url": "https://www.meetup.com/holistic-living-healing-human-connection/events/314446652/"
-      },
-      {
-        "title": "The Monday/Friday Coworking Collective @ The Neighborhood",
-        "start_iso": "2026-06-05T16:00:00-04:00",
-        "end_iso": "2026-06-05T20:00:00-04:00",
-        "location": "6191 Bollinger Rd 6191 Bollinger Rd, Cupertino, CA 95014 Cupertino CA 95014",
-        "url": "https://www.meetup.com/the-neighborhood-cupertinos-co-working-collective/events/314821598/"
-      },
-      {
-        "title": "Free Coworking Friday in Campbell",
-        "start_iso": "2026-06-05T12:00:00-04:00",
-        "end_iso": "2026-06-05T20:00:00-04:00",
-        "location": "Satellite Workplaces Campbell 1875 S Bascom Ave Suite 2400, Campbell, CA 95008 Campbell CA 95008",
-        "url": "https://www.meetup.com/silicon-valley-coworking/events/308558317/"
-      },
-      {
-        "title": "2️⃣6️⃣2️⃣nd Doubles Volleyball Potluck 3PM-10PM",
-        "start_iso": "2026-06-05T18:00:00-04:00",
-        "end_iso": "2026-06-06T01:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/volleyball-group/events/314988882/"
-      },
-      {
-        "title": "San Jose Co-work @San Pedro's Square",
-        "start_iso": "2026-06-05T16:00:00-04:00",
-        "end_iso": "2026-06-05T19:00:00-04:00",
-        "location": "Playback Coffee 87 N San Pedro St, San Jose, CA 95110, San Jose, CA 95110 San Jose CA 95110",
-        "url": "https://www.meetup.com/ux-wizards/events/315062652/"
-      },
-      {
-        "title": "Gilroy: Royal-T Ranch Tour and Barn Picnic",
-        "start_iso": "2026-06-05T13:00:00-04:00",
-        "end_iso": "2026-06-05T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/vintage-women-of-the-south-bay/events/314776893/"
-      },
-      {
-        "title": "FRESH START",
-        "start_iso": "2026-06-05T12:30:00-04:00",
-        "end_iso": "2026-06-05T14:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/girlfriends-circle/events/314840119/"
-      },
-      {
-        "title": "Friday Night Live Music & Dancing in Los Gatos with Electric X Dance Band",
-        "start_iso": "2026-06-05T23:30:00-04:00",
-        "end_iso": "2026-06-06T02:30:00-04:00",
-        "location": "Number 1 Broadway 102 S. Santa Cruz Blvd #B, Los Gatos, CA 95030 Los Gatos CA 95030",
-        "url": "https://www.meetup.com/meetup-group-fktyczou/events/311874374/"
-      },
-      {
-        "title": "Pickleball social",
-        "start_iso": "2026-06-06T15:00:00-04:00",
-        "end_iso": "2026-06-06T18:00:00-04:00",
-        "location": "San Jose Greater San Jose Area, San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/twenties-thirties-social-club/events/315099019/"
-      },
-      {
-        "title": "*Summer time* San Jose Ultimate Frisbee Sunday @ Trace Elementary",
-        "start_iso": "2026-06-07T19:00:00-04:00",
-        "end_iso": "2026-06-07T21:30:00-04:00",
-        "location": "Trace Elementary Gate 631 Dana Ave,, san jose, CA 95126 san jose CA 95126",
-        "url": "https://www.meetup.com/sanjoseultimatefrisbee/events/314853735/"
-      },
-      {
-        "title": "Soccer Game at Leland High School",
-        "start_iso": "2026-06-07T19:30:00-04:00",
-        "end_iso": "2026-06-07T21:30:00-04:00",
-        "location": "Leland High School 6677 Camden Ave, San Jose, CA 95120 San Jose CA 95120",
-        "url": "https://www.meetup.com/futbol/events/315056092/"
-      },
-      {
-        "title": "LLM and Enterprise RAG Bootcamp: Day 1",
-        "start_iso": "2026-06-06T14:00:00-04:00",
-        "end_iso": "2026-06-06T20:00:00-04:00",
-        "location": "SupportVectors 46540 Fremont Blvd, Suite 506, Fremont, CA Fremont CA",
-        "url": "https://www.meetup.com/supportvectors/events/314846134/"
-      },
-      {
-        "title": "QUICK BUT GOOD WORKOUT @ Santa Teresa County Park",
-        "start_iso": "2026-06-06T12:30:00-04:00",
-        "end_iso": "2026-06-06T14:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/bay-area-genx-boomers-social-meetup/events/315058809/"
-      },
-      {
-        "title": "Joseph D. Grant CP: Dutch Flat Loop 8.1 Mi Moderate",
-        "start_iso": "2026-06-06T16:00:00-04:00",
-        "end_iso": "2026-06-06T20:30:00-04:00",
-        "location": "Joseph D Grant County Park 4900 Quimby Road, San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/sleeplateandhike/events/314620576/"
-      },
-      {
-        "title": "Triumph Roadster Event",
-        "start_iso": "2026-06-19T13:00:00-04:00",
-        "end_iso": "2026-06-20T19:00:00-04:00",
-        "location": "Spirit Motorcycles San Jose 460 Meridian Ave, San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/spirit-motorcycles-san-jose-group-riding-meetup/events/313208044/"
-      },
-      {
-        "title": "Viva CalleSJ - June 14",
-        "start_iso": "2026-06-14T12:45:00-04:00",
-        "end_iso": "2026-06-14T15:45:00-04:00",
-        "location": "Kazoo Japanese Sushi Boat Restaurant 250 Jackson St, San Jose, CA 95112 San Jose CA 95112",
-        "url": "https://www.meetup.com/silicon-valley-unicycle-group/events/312542592/"
-      },
-      {
-        "title": "WARM WATER COVE DRONE MEETUP in San Francisco!",
-        "start_iso": "2026-06-13T13:00:00-04:00",
-        "end_iso": "2026-06-13T15:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/flying-drones-for-fun/events/314955091/"
-      },
-      {
-        "title": "cooperative projects, intentional communities, and collectives",
-        "start_iso": "2026-06-21T17:00:00-04:00",
-        "end_iso": "2026-06-21T18:00:00-04:00",
-        "location": "Roy's Station Coffee & Tea 197 Jackson St, San Jose, CA 95112 San Jose CA 95112",
-        "url": "https://www.meetup.com/southbaycohousing/events/313480680/"
-      },
-      {
-        "title": "Zumba with Sheila at Dance Boulevard (Hillsdale & Camden)",
-        "start_iso": "2026-06-18T13:00:00-04:00",
-        "end_iso": "2026-06-18T14:00:00-04:00",
-        "location": "Dance Boulevard 1824 Hillsdale Ave, San Jose, CA 95124 San Jose CA 95124",
-        "url": "https://www.meetup.com/zumba-classes-zoom/events/315013354/"
-      },
-      {
-        "title": "Disc Golf",
-        "start_iso": "2026-06-20T13:30:00-04:00",
-        "end_iso": "2026-06-20T15:00:00-04:00",
-        "location": "Hellyer Park Disc Golf Course 4751 Hellyer Ave, San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/sporty-girls/events/313442228/"
-      },
-      {
-        "title": "Lazy Dog",
-        "start_iso": "2026-06-16T14:30:00-04:00",
-        "end_iso": "2026-06-16T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/the-south-bayladies-lunch-club/events/314395281/"
-      }
-    ]
-  },
-  "https://www.meetup.com/ja/topics/bikers/": {
-    "fetched_at_iso": "2026-06-05T09:52:38.051000-04:00",
-    "events": [
-      {
-        "title": "FRESH START",
-        "start_iso": "2026-06-05T12:30:00-04:00",
-        "end_iso": "2026-06-05T14:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/girlfriends-circle/events/314840119/"
-      },
-      {
-        "title": "Free Coworking Friday in Campbell",
-        "start_iso": "2026-06-05T12:00:00-04:00",
-        "end_iso": "2026-06-05T20:00:00-04:00",
-        "location": "Satellite Workplaces Campbell 1875 S Bascom Ave Suite 2400, Campbell, CA 95008 Campbell CA 95008",
-        "url": "https://www.meetup.com/ja-JP/silicon-valley-coworking/events/308558317/"
-      },
-      {
-        "title": "San Jose Co-work @San Pedro's Square",
-        "start_iso": "2026-06-05T16:00:00-04:00",
-        "end_iso": "2026-06-05T19:00:00-04:00",
-        "location": "Playback Coffee 87 N San Pedro St, San Jose, CA 95110, San Jose, CA 95110 San Jose CA 95110",
-        "url": "https://www.meetup.com/ja-JP/ux-wizards/events/315062652/"
-      },
-      {
-        "title": "Panera",
-        "start_iso": "2026-06-05T13:30:00-04:00",
-        "end_iso": "2026-06-05T15:00:00-04:00",
-        "location": "Panera Bread - Coleman / San Jose 503 Coleman Ave, San Jose, CA 95110 San Jose CA 95110",
-        "url": "https://www.meetup.com/ja-JP/santa-clara-crochet-club/events/314808552/"
-      },
-      {
-        "title": "Coffee & Journalling",
-        "start_iso": "2026-06-05T13:30:00-04:00",
-        "end_iso": "2026-06-05T15:00:00-04:00",
-        "location": "Orchard Valley Coffee 349 E Campbell Ave, Campbell, CA 95008, Campbell, CA 95008 Campbell CA 95008",
-        "url": "https://www.meetup.com/ja-JP/holistic-living-healing-human-connection/events/314446652/"
-      },
-      {
-        "title": "Gilroy: Royal-T Ranch Tour and Barn Picnic",
-        "start_iso": "2026-06-05T13:00:00-04:00",
-        "end_iso": "2026-06-05T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/vintage-women-of-the-south-bay/events/314776893/"
-      },
-      {
-        "title": "2️⃣6️⃣2️⃣nd Doubles Volleyball Potluck 3PM-10PM",
-        "start_iso": "2026-06-05T18:00:00-04:00",
-        "end_iso": "2026-06-06T01:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/volleyball-group/events/314988882/"
-      },
-      {
-        "title": "پات لاک در وسونا پارک",
-        "start_iso": "2026-06-07T14:00:00-04:00",
-        "end_iso": "2026-06-07T20:00:00-04:00",
-        "location": "Vasona Lake County Park 333 Blossom Hill Road, Los Gatos, CA 95032 Los Gatos CA 95032",
-        "url": "https://www.meetup.com/ja-JP/iraniansanjose/events/314883929/"
-      },
-      {
-        "title": "Tea & Meditation to reduce stress – Saturday Mornings in San Jose",
-        "start_iso": "2026-06-06T13:00:00-04:00",
-        "end_iso": "2026-06-06T14:30:00-04:00",
-        "location": "Gold Forest Chan Meditation Center 796 Delmas Avenue, San Jose, CA 95125 San Jose CA 95125",
-        "url": "https://www.meetup.com/ja-JP/bay-area-meditation-group/events/314832472/"
-      },
-      {
-        "title": "🧈A Butter-y Garden Affair 💐📖",
-        "start_iso": "2026-06-07T15:00:00-04:00",
-        "end_iso": "2026-06-07T17:00:00-04:00",
-        "location": "Rose Garden 1649 Naglee Ave, San Jose, CA 95126, United States, San Jose, CA 95126 San Jose CA 95126",
-        "url": "https://www.meetup.com/ja-JP/glow-girl-social-club/events/314854714/"
-      },
-      {
-        "title": "Aloha Bunco Party 🌺",
-        "start_iso": "2026-06-06T20:00:00-04:00",
-        "end_iso": "2026-06-06T23:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/vintage-women-of-the-south-bay/events/314615806/"
-      },
-      {
-        "title": "Meditation Program 2026 - Day 23 (Four Noble Truths - 02)",
-        "start_iso": "2026-06-05T23:00:00-04:00",
-        "end_iso": "2026-06-06T00:30:00-04:00",
-        "location": "Buddhi Vihara 402 Knowles Ave., San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/ja-JP/santa-clara-meditation-meetup/events/314825706/"
-      },
-      {
-        "title": "🎨🖼️ DTSJ ART WALK 🥁🎶",
-        "start_iso": "2026-06-05T21:30:00-04:00",
-        "end_iso": "2026-06-06T00:30:00-04:00",
-        "location": "MACLA 510 S 1st St, San Jose, CA San Jose CA",
-        "url": "https://www.meetup.com/ja-JP/bay-area-active-social-20s-30s/events/315066006/"
-      },
-      {
-        "title": "Open Mic at Music Village (Open to the Public)",
-        "start_iso": "2026-06-05T21:00:00-04:00",
-        "end_iso": "2026-06-06T01:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/the-san-jose-pop-up-choir/events/314989237/"
-      },
-      {
-        "title": "Buca di Beppo-$10 Lunch Combos!",
-        "start_iso": "2026-06-16T14:30:00-04:00",
-        "end_iso": "2026-06-16T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/women-over-50-social-group/events/314773238/"
-      },
-      {
-        "title": "POTLUCK at Vasona Park 🌄🏞",
-        "start_iso": "2026-06-21T16:00:00-04:00",
-        "end_iso": "2026-06-21T18:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/hiking-and-more/events/315060111/"
-      },
-      {
-        "title": "Weekly Karaoke at Kyoto Palace",
-        "start_iso": "2026-06-17T22:00:00-04:00",
-        "end_iso": "2026-06-18T01:00:00-04:00",
-        "location": "Kyoto Palace 1875 S Bascom Ave, Campbell, CA 95008 Campbell CA 95008",
-        "url": "https://www.meetup.com/ja-JP/southbaykaraoke/events/315029685/"
-      },
-      {
-        "title": "دورهمی دوستانه",
-        "start_iso": "2026-06-18T21:30:00-04:00",
-        "end_iso": "2026-06-19T00:30:00-04:00",
-        "location": "Augustine 377 Santana Row #1000, San Jose, CA 95128 San Jose CA 95128",
-        "url": "https://www.meetup.com/ja-JP/iraniansanjose/events/315020673/"
-      },
-      {
-        "title": "Beads & Bobbles",
-        "start_iso": "2026-06-13T16:00:00-04:00",
-        "end_iso": "2026-06-13T18:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/meetup-group-ahealingplace/events/314372290/"
-      },
-      {
-        "title": "Save the planet, Save your clothes, Save some money.",
-        "start_iso": "2026-06-20T16:00:00-04:00",
-        "end_iso": "2026-06-20T19:00:00-04:00",
-        "location": "Joy's Home 3209 Brigadoon Way, San Jose, CA 95121 San Jose CA 95121",
-        "url": "https://www.meetup.com/ja-JP/theveg/events/315043589/"
-      },
-      {
-        "title": "Lazy Dog",
-        "start_iso": "2026-06-16T14:30:00-04:00",
-        "end_iso": "2026-06-16T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/ja-JP/the-south-bayladies-lunch-club/events/314395281/"
-      }
-    ]
   },
   "https://www.meetup.com/sw_groups_12.xml.gz": {
     "fetched_at_iso": "2026-08-20T08:55:55.743007-04:00",
@@ -2352,14 +1396,6 @@
   },
   "https://roads.maryland.gov/pages/home.aspx": {
     "fetched_at_iso": "2026-06-09T09:45:54.386022-04:00",
-    "events": []
-  },
-  "https://www.americanrallyassociation.org/stpr": {
-    "fetched_at_iso": "2026-06-05T09:53:38.055665-04:00",
-    "events": []
-  },
-  "https://app.rallyrd.com/login": {
-    "fetched_at_iso": "2026-06-05T09:53:46.084362-04:00",
     "events": []
   },
   "https://drscca.org/solo/": {
@@ -2610,7 +1646,7 @@
     ]
   },
   "https://goldrushrally.com/": {
-    "fetched_at_iso": "2026-10-23T09:04:12.162973-04:00",
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
   },
   "https://www.scca.com/articles/2019245-the-2025-usrrc-will-be-an-unforgettable-shore-to-shore-buckeye-adventure": {
@@ -3211,7 +2247,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-in-middletown-ohio/?page=3": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-in-downtown-hamilton/?page=4": {
@@ -4865,7 +3901,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-in-middletown-ohio/?page=2": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/drive-rally/?page=10": {
@@ -5173,7 +4209,7 @@
     }
   },
   "verify::https://kingoftheroads.events/": {
-    "checked_at_iso": "2026-11-26T06:29:57.756417-05:00",
+    "checked_at_iso": "2026-12-03T06:32:35.820694-05:00",
     "result": null
   },
   "verify::https://facebook.com/events/s/renegades-up-car-truck-bike-cr/2869461123391324/": {
@@ -5300,7 +4336,7 @@
     }
   },
   "verify::https://p147-caldav.icloud.com/published/2/MjAyOTg3MDYzMDYyMDI5OBf9ajX0FwLfmy7tt5VOuuB3qsUCkmTmEXtFYEkUfJhPbL01ZnaiaS-7j1aRwxpLpv3Uusg0k-ywiw3A3H9vbBk": {
-    "checked_at_iso": "2026-11-26T06:29:55.156607-05:00",
+    "checked_at_iso": "2026-12-03T06:30:35.152982-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/cincinnati-cars-and-coffee-3/2026-07-04/": {
@@ -5752,7 +4788,7 @@
     "result": null
   },
   "verify::https://rallynorthamerica.com/rally-events/": {
-    "checked_at_iso": "2026-11-26T06:29:57.854149-05:00",
+    "checked_at_iso": "2026-12-03T06:32:35.984562-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/destination-cars-and-coffee/2026-07-11/": {
@@ -5800,7 +4836,7 @@
     "result": null
   },
   "verify::https://same as above": {
-    "checked_at_iso": "2026-11-26T06:29:57.755870-05:00",
+    "checked_at_iso": "2026-12-03T06:32:35.820126-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/acky-cars-and-coffee/2026-07-12/": {
@@ -6169,7 +5205,7 @@
     "result": null
   },
   "verify::https://—": {
-    "checked_at_iso": "2026-11-26T06:29:58.093928-05:00",
+    "checked_at_iso": "2026-12-03T06:32:39.578296-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/columbus-cars-coffee-fridays/2026-07-24/": {
@@ -6415,7 +5451,7 @@
     "result": null
   },
   "verify::https://www.therechargerally.com/": {
-    "checked_at_iso": "2026-11-26T06:29:58.094252-05:00",
+    "checked_at_iso": "2026-12-03T06:32:39.578673-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/wheels-whoppers-2/2026-07-31/": {
@@ -7923,7 +6959,7 @@
     }
   },
   "verify::https://cincyscca.com/rally-cross/": {
-    "checked_at_iso": "2026-11-26T06:29:57.345619-05:00",
+    "checked_at_iso": "2026-12-03T06:32:15.854692-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/tommy-and-da-fam-cruise-in/2026-09-01/": {
@@ -10769,15 +9805,15 @@
     "result": null
   },
   "verify::https://www.scca.com/pages/road-rally": {
-    "checked_at_iso": "2026-11-26T06:29:56.213066-05:00",
+    "checked_at_iso": "2026-12-03T06:31:15.553588-05:00",
     "result": null
   },
   "verify::https://corsarally.com/": {
-    "checked_at_iso": "2026-11-26T06:29:57.025514-05:00",
+    "checked_at_iso": "2026-12-03T06:31:55.689137-05:00",
     "result": null
   },
   "verify::https://www.americanrallyassociation.org/sofr": {
-    "checked_at_iso": "2026-11-26T06:29:57.423958-05:00",
+    "checked_at_iso": "2026-12-03T06:32:19.442030-05:00",
     "result": null
   },
   "https://www.subaru.com/motorsports.html": {
@@ -10801,7 +9837,7 @@
     "events": []
   },
   "https://www.therechargerally.com/rechargerallynine": {
-    "fetched_at_iso": "2026-11-12T07:13:06.108314-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:05.859103-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=18": {
@@ -11535,7 +10571,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/columbus-sports-car-club": {
-    "fetched_at_iso": "2026-09-17T15:57:22.900044-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/rally/": {
@@ -11648,7 +10684,7 @@
     }
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=11": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=5": {
@@ -11766,7 +10802,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-in-middletown-ohio/?page=4": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/festival-ohio/?page=30": {
@@ -14265,17 +13301,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mcdonalds-sellersburg-2026-summer-car-show-schedule": {
-    "checked_at_iso": "2026-11-26T06:29:56.230671-05:00",
-    "result": {
-      "title": "McDonald’s Sellersburg 2026 Summer Car Shows",
-      "start_iso": "2027-04-02T18:00:00-04:00",
-      "end_iso": "2027-04-02T18:00:00-04:00",
-      "location": "McDonald’s Sellersburg IN 47172",
-      "address": "",
-      "description": "The McDonald’s in Sellersburg will host a summer car show on the first Friday of each month from April to October. The events will begin at 6 p.m. each evening. Attendance is free. Participants can expect music, food, door prizes, and the opportunity to connect with friends.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:15.561919-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/southern-indiana-cars-coffee": {
     "checked_at_iso": "2026-09-03T23:42:06.426700-04:00",
@@ -14425,17 +13452,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/muncie-cars-coffee-2026-season-10": {
-    "checked_at_iso": "2026-11-26T06:29:55.935729-05:00",
-    "result": {
-      "title": "Muncie Cars & Coffee 2026 - Season 10",
-      "start_iso": "2027-03-06T09:00:00-05:00",
-      "end_iso": "2027-03-06T12:00:00-05:00",
-      "location": "The corner of Charles Street and Walnut Street Muncie 100 E Charles St Muncie IN 47305",
-      "address": "100 E Charles St, Muncie, IN 47305",
-      "description": "A gathering of octane and caffeine lovers. All makes, models and years welcome. We love anything on wheels! No vehicle? No problem! Just come out and enjoy the cars.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:55.530620-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/kettering-saturday-night-cruise-in-2026-09-05": {
     "checked_at_iso": "2026-09-03T23:42:07.716814-04:00",
@@ -14576,17 +13594,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indiana-cruisers-monthly-cruise-the-square": {
-    "checked_at_iso": "2026-11-26T06:29:56.267777-05:00",
-    "result": {
-      "title": "Indiana Cruisers Monthly Cruise The Square",
-      "start_iso": "2027-04-09T17:00:00-04:00",
-      "end_iso": "2027-04-09T17:00:00-04:00",
-      "location": "Historical Charlestown City Square Charlestown IN 47111",
-      "address": "",
-      "description": "The Indiana Cruisers Monthly Cruise will take place on the second Friday of each month from April through October. The event is open to all vehicles and will feature food trucks and live music on July 10 and August 7. The cruise will start at 5:00 PM in Charlestown, Indiana.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:15.569998-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/jackson-county-gear-grinders-muscle-hustle": {
     "checked_at_iso": "2026-09-03T23:42:08.579888-04:00",
@@ -14615,17 +13624,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/fly-in-drive-in-breakfast": {
-    "checked_at_iso": "2026-11-26T06:29:57.095838-05:00",
-    "result": {
-      "title": "Fly-In / Drive-In Breakfast",
-      "start_iso": "2027-05-08T08:30:00-04:00",
-      "end_iso": "2027-05-08T10:30:00-04:00",
-      "location": "Bardstown Nelson County Airport Bardstown KY 40004",
-      "address": "",
-      "description": "The Fly-In / Drive-In Breakfast takes place on the second Saturday of each month from May through October at Bardstown Nelson County Airport. The event features a Spot Landing Contest, where pilots can land between designated lines. Pilots who successfully complete the landing challenge will eat for free, contingent on staffing availability. The breakfast runs from 8:30 AM to 10:30 AM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:55.732184-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/dallara-cars-coffee-2026-09-12": {
     "checked_at_iso": "2026-09-03T23:42:09.045084-04:00",
@@ -14727,30 +13727,12 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/shepherdsville-cruise-in-2": {
-    "checked_at_iso": "2026-11-26T06:29:57.160154-05:00",
-    "result": {
-      "title": "Shepherdsville Cruise-In",
-      "start_iso": "2027-05-21T17:00:00-04:00",
-      "end_iso": "2027-05-21T21:00:00-04:00",
-      "location": "170 W. Joe B Hall Ave 170 W. Joe B Hall Ave Shepherdsville KY 40165",
-      "address": "170 W. Joe B Hall Ave, Shepherdsville, KY 40165",
-      "description": "The Shepherdsville Cruise-In takes place on the 3rd Friday of every month from May to October. The event is scheduled from 5 PM to 9 PM at 170 W. Joe B Hall Ave.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:15.362406-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/austin-dairy-queen-cruise-in": {
-    "checked_at_iso": "2026-11-26T06:29:56.548609-05:00",
-    "result": {
-      "title": "Austin Dairy Queen Cruise In",
-      "start_iso": "2027-04-16T17:00:00-04:00",
-      "end_iso": "2027-04-16T17:00:00-04:00",
-      "location": "305 N Highway 31 305 N Highway 31 Austin IN 47102",
-      "address": "305 N Highway 31, Austin, IN 47102",
-      "description": "The Austin Dairy Queen will host a Cruise In event on the 3rd Friday of every month from 5 PM until close. The event is scheduled for April to October 2026. Location: Austin Dairy Queen.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:35.332319-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/lawrenceburg-cars-coffee-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:37:54.266160-04:00",
@@ -14781,17 +13763,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/pharaohs-of-kentucky-and-hooters-hooters-car-show": {
-    "checked_at_iso": "2026-11-26T06:29:56.581644-05:00",
-    "result": {
-      "title": "Pharaohs of Kentucky Hooter’s Car Show",
-      "start_iso": "2027-04-18T16:00:00-04:00",
-      "end_iso": "2027-04-18T19:00:00-04:00",
-      "location": "3101 Richmond Road 3101 Richmond Road Lexington KY 40502",
-      "address": "3101 Richmond Road, Lexington, KY 40502",
-      "description": "The Pharaohs of Kentucky Hooter’s Car Show is a monthly event running from April to October. It takes place on the third Sunday of each month from 4:00 PM to 7:00 PM. Participants must pay a $10 entry fee per vehicle. The event features a 50/50 drawing and a variety of door prizes. Five trophies will be awarded. The car show will be held at Hooter’s.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:35.673714-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/bluegrass-outlawz-car-meet-2026-10-03": {
     "checked_at_iso": "2026-10-01T11:22:49.021302-04:00",
@@ -14975,17 +13948,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/four-bridges-cruise-in": {
-    "checked_at_iso": "2026-11-26T06:29:56.593322-05:00",
-    "result": {
-      "title": "Four Bridges Cruise-In",
-      "start_iso": "2027-04-21T17:00:00-04:00",
-      "end_iso": "2027-04-21T19:00:00-04:00",
-      "location": "Four Bridges Country Club 8300 Four Bridges Dr. Liberty Township OH 45044",
-      "address": "8300 Four Bridges Dr., Liberty Township, OH 45044",
-      "description": "The Four Bridges Cruise-In takes place on the third Wednesday of every month from April to October. The event welcomes all cars, trucks, and motorcycles, regardless of year, make, or model. There are no fees, registration, or prizes required. Participants can simply show up. The event is held at the Four Bridges Country Club from 5:00 PM to 7:00 PM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:35.823932-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/luvd-ones-ohio-pony-wagon-day-car-show": {
     "checked_at_iso": "2026-09-04T00:05:30.930886-04:00",
@@ -15013,51 +13977,24 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cincy-cars-coffee-at-liberty-center": {
-    "checked_at_iso": "2026-11-26T06:29:57.132802-05:00",
-    "result": {
-      "title": "Cincy Cars & Coffee @ Liberty Center",
-      "start_iso": "2027-05-15T08:00:00-04:00",
-      "end_iso": "2027-05-15T12:00:00-04:00",
-      "location": "Taylor Parking Garage 7160 Taylor St Liberty Township OH 45069",
-      "address": "7160 Taylor St, Liberty Township, OH 45069",
-      "description": "Join us for our next Cincy Cars & Coffee @ Liberty Center (brought to you by Tri-State Mustang / Ford Club) from 8 am to noon. Just TWO MORE this season! Don’t miss your chance! Hope to see you there! Remaining 2026 Cars & Coffee Dates (Third Saturdays)• September 19, 2026• October 17, 2026",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:55.839315-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/liberty-center-cars-and-coffee-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:14.325666-04:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cars-coffee-in-circleville": {
-    "checked_at_iso": "2026-11-26T06:29:56.580352-05:00",
-    "result": {
-      "title": "Cars & Coffee in Circleville",
-      "start_iso": "2027-04-17T09:00:00-04:00",
-      "end_iso": "2027-04-17T11:00:00-04:00",
-      "location": "209 Lancaster Pike Lancaster Pike Circleville OH 43113",
-      "address": "Lancaster Pike, Circleville, OH 43113",
-      "description": "Cars & Coffee will return for its 2026 season, taking place every third Saturday from April to September. The event invites participants with all makes and models of vehicles. Local coffee vendors will be featured at the gatherings. The events will be held at 209 Lancaster Pike, starting on April 18, 2026. Each event will run from 9:00 AM to 11:00 AM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:35.632197-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/9lincolns-car-show-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:14.328302-04:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/winchester-cars-coffee": {
-    "checked_at_iso": "2026-11-26T06:29:57.159690-05:00",
-    "result": {
-      "title": "Winchester Cars & Coffee",
-      "start_iso": "2027-05-15T09:00:00-04:00",
-      "end_iso": "2027-05-15T11:00:00-04:00",
-      "location": "NorthBlock Coffee Co 225 W North St Winchester IN 47394",
-      "address": "225 W North St, Winchester, IN 47394",
-      "description": "Join us on the West side of NorthBlock Coffee Co for awesome rides and delicious coffee. Do you have a sweet ride, do you love coffee? Even if you don't, join us anyway!3rd Sat 9 to 11 May through October",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:15.355348-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/caesar-ford-ranger-classic-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:34.423196-04:00",
@@ -15068,17 +14005,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mid-ohio-cruisers-2026-car-show": {
-    "checked_at_iso": "2026-11-26T06:29:55.795779-05:00",
-    "result": {
-      "title": "Mid Ohio Cruisers 2026 Car Show",
-      "start_iso": "2027-01-16T17:00:00-05:00",
-      "end_iso": "2027-01-16T19:30:00-05:00",
-      "location": "1575 Cobblestone Way Cobblestone Way Marysville OH 43040",
-      "address": "Cobblestone Way, Marysville, OH 43040",
-      "description": "The MID OHIO CRUISERS will host a car show on the third Saturday of each month from April through October in 2026. Events will take place from 5:00 PM to 7:30 PM, with free registration available from 5:00 PM to 7:30 PM. Awards will be presented after 8:30 PM. Top 15 awards will be given each month, along with a 50/50 raffle, door prizes, dash plaques, and oldies music. The event is located at 1575 Cobblestone Way. The specific dates for the car show are April 18, May 16, June 20, July 18, Aug...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:55.241571-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/fifth-speak-for-the-unspoken-car-show-2026-09-20": {
     "checked_at_iso": "2026-09-17T09:38:54.517299-04:00",
@@ -15097,17 +14025,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/roundtown-cruisers-free-for-cruisers-and-spectators": {
-    "checked_at_iso": "2026-11-26T06:29:56.663784-05:00",
-    "result": {
-      "title": "Roundtown Cruisers Free For Cruisers And Spectators!",
-      "start_iso": "2027-04-30T17:00:00-04:00",
-      "end_iso": "2027-04-30T20:00:00-04:00",
-      "location": "9511 Tarlton Road Tarlton Road Circleville OH 43113",
-      "address": "Tarlton Road, Circleville, OH 43113",
-      "description": "Roundtown Cruisers will hold a series of events from April to September, running every last Friday of the month. The events take place from 5:00 PM to 8:00 PM at 818 Tarlton Road. Activities include a 50/50 raffle, dash plaques for the first 50 cars at each event, along with food and entertainment.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:55.346715-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/historic-cammack-station-charity-cruise-in-2026-09-25": {
     "checked_at_iso": "2026-09-24T10:22:59.389170-04:00",
@@ -15234,17 +14153,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/rpm-performance-cruise-in": {
-    "checked_at_iso": "2026-11-26T06:29:56.968040-05:00",
-    "result": {
-      "title": "RPM Performance Cruise-In",
-      "start_iso": "2027-05-05T18:00:00-04:00",
-      "end_iso": "2027-05-05T18:00:00-04:00",
-      "location": "RPM Performance 3202 S East Street Indianapolis IN 46201",
-      "address": "3202 S East Street, Indianapolis, IN 46201",
-      "description": "The RPM Performance Cruise-In takes place on the first Wednesday of each month from May to October. Events begin at 6:00 PM. Upcoming dates include June 3rd, July 1st, August 5th, September 2nd, and October 7th. The location for the event is 3202 S East Street.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:55.728825-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/richmond-ky-cars-coffee-2026-10-10": {
     "checked_at_iso": "2026-10-01T11:23:28.842652-04:00",
@@ -15421,147 +14331,48 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-n-coffee-meetup-saturdays-2026-12-05": {
-    "checked_at_iso": "2026-11-26T06:29:55.157880-05:00",
-    "result": {
-      "title": "Columbus Cars n Coffee Meetup – 1st Saturdays",
-      "start_iso": "2026-12-05T08:30:00-05:00",
-      "end_iso": "2026-12-05T12:00:00-05:00",
-      "location": "3650 Olentangy River Rd 3650 Olentangy River Rd Columbus OH 43085",
-      "address": "3650 Olentangy River Rd, Columbus, OH 43085",
-      "description": "The Buckeye Lambda Cars & Coffee Meetup will take place on the first Saturday of each month alongside the established Columbus Cars & Coffee event. Participants will gather on the northwest side of the parking area in Columbus, Ohio, with Buckeye Lambda members using this as their regular meeting spot. The event runs from 8:30 AM to 12:00 PM. Scott Harris will serve as the point person for this ongoing meetup.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:35.147046-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2026-12-09": {
-    "checked_at_iso": "2026-11-26T06:29:55.449443-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2026-12-09T11:00:00-05:00",
-      "end_iso": "2026-12-09T13:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:35.149758-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/car-cruise-in-and-kit-haymond-concert-2026-12-10": {
-    "checked_at_iso": "2026-11-26T06:29:55.621322-05:00",
-    "result": {
-      "title": "Car Cruise-In and Kit Haymond Concert",
-      "start_iso": "2026-12-10T19:00:00-05:00",
-      "end_iso": "2026-12-10T19:00:00-05:00",
-      "location": "237 W Monroe St 237 W Monroe St Franklin IN 46131",
-      "address": "237 W Monroe St, Franklin, IN 46131",
-      "description": "The Car Cruise-In and Kit Haymond Concert will take place on July 31, 2026, from 4:00 PM to 9:00 PM in Franklin, Indiana. This event is part of the Arts @ the Amp summer series, supported by the Branigin Foundation, and is free to the public.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:35.151881-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-n-coffee-meetup-saturdays-2027-01-02": {
-    "checked_at_iso": "2026-11-26T06:29:55.763543-05:00",
-    "result": {
-      "title": "Columbus Cars n Coffee Meetup – 1st Saturdays",
-      "start_iso": "2027-01-02T08:30:00-05:00",
-      "end_iso": "2027-01-02T12:00:00-05:00",
-      "location": "3650 Olentangy River Rd 3650 Olentangy River Rd Columbus OH 43085",
-      "address": "3650 Olentangy River Rd, Columbus, OH 43085",
-      "description": "The Buckeye Lambda Cars & Coffee Meetup will take place on the first Saturday of each month alongside the established Columbus Cars & Coffee event. Participants will gather on the northwest side of the parking area in Columbus, Ohio, with Buckeye Lambda members using this as their regular meeting spot. The event runs from 8:30 AM to 12:00 PM. Scott Harris will serve as the point person for this ongoing meetup.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:35.358629-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-01-13": {
-    "checked_at_iso": "2026-11-26T06:29:55.784777-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-01-13T11:00:00-05:00",
-      "end_iso": "2027-01-13T13:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:55.240280-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-02-10": {
-    "checked_at_iso": "2026-11-26T06:29:55.907604-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-02-10T11:00:00-05:00",
-      "end_iso": "2027-02-10T13:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:55.242828-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-03-10": {
-    "checked_at_iso": "2026-11-26T06:29:56.185169-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-03-10T11:00:00-05:00",
-      "end_iso": "2027-03-10T13:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:15.306262-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-04-14": {
-    "checked_at_iso": "2026-11-26T06:29:56.462396-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-04-14T11:00:00-04:00",
-      "end_iso": "2027-04-14T13:00:00-04:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:35.331064-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-05-12": {
-    "checked_at_iso": "2026-11-26T06:29:57.128548-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-05-12T11:00:00-04:00",
-      "end_iso": "2027-05-12T13:00:00-04:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:55.765451-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-06-09": {
-    "checked_at_iso": "2026-11-26T06:29:57.382062-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-06-09T11:00:00-04:00",
-      "end_iso": "2027-06-09T13:00:00-04:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:19.422997-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2027-07-14": {
-    "checked_at_iso": "2026-11-26T06:29:57.951403-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-07-14T11:00:00-04:00",
-      "end_iso": "2027-07-14T13:00:00-04:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:36.104700-05:00",
+    "result": null
   },
   "https://www.southernohioforestrally.com/": {
     "fetched_at_iso": "2026-09-04T06:21:43.372178-04:00",
@@ -15658,7 +14469,7 @@
     "events": []
   },
   "verify::https://www.kyanaswapmeet.com/": {
-    "checked_at_iso": "2026-11-26T06:29:56.567102-05:00",
+    "checked_at_iso": "2026-12-03T06:31:35.333527-05:00",
     "result": {
       "title": "KYANA Swap Meet",
       "start_iso": "2027-04-17T08:00:00-04:00",
@@ -15692,7 +14503,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/united-states--ohio/cincinnati-speed-dating/?page=6": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.meetup.com/cincinnatibackpackers/events/316338334/": {
@@ -15929,7 +14740,7 @@
     ]
   },
   "https://www.eventbrite.com/e/corsaview-car-show-tickets-1998445064986": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ga--columbus/car-shows/": {
@@ -16710,7 +15521,7 @@
     ]
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=20": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/things-to-do-in-cincinnati-in-july/?page=2": {
@@ -16766,7 +15577,7 @@
     "events": []
   },
   "https://arpca.motorsportreg.com/events/arpca-mid-ohio-fall-2026-sports-car-course-pca-allegheny-588581": {
-    "fetched_at_iso": "2026-10-15T09:47:11.635315-04:00",
+    "fetched_at_iso": "2026-12-03T06:30:13.183886-05:00",
     "events": [
       {
         "title": "ARPCA Mid-Ohio - Fall 2026",
@@ -16778,7 +15589,7 @@
     ]
   },
   "https://www.meetup.com/find/us--ky--waddy/meet-new-friends/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
         "title": "Christmas Market at Wildside Winery",
@@ -16786,6 +15597,13 @@
         "end_iso": "2026-12-06T14:00:00-05:00",
         "location": "",
         "url": "https://www.meetup.com/lexington-womens-social-group-30s/events/316940475/"
+      },
+      {
+        "title": "Blue Wave Christmas Party, hohohaha",
+        "start_iso": "2026-12-05T14:00:00-05:00",
+        "end_iso": "2026-12-05T17:00:00-05:00",
+        "location": "",
+        "url": "https://www.meetup.com/liberals-over-50/events/317526248/"
       },
       {
         "title": "Friendship Spinners Guild Meeting",
@@ -16803,10 +15621,10 @@
       },
       {
         "title": "Let's play games, and socialize",
-        "start_iso": "2026-12-02T18:00:00-05:00",
-        "end_iso": "2026-12-02T21:00:00-05:00",
+        "start_iso": "2026-12-09T18:00:00-05:00",
+        "end_iso": "2026-12-09T21:00:00-05:00",
         "location": "The Rusty Scabbard 820 Lane Allen Rd, Garden Springs Shopping Center, Lexington, KY Lexington KY",
-        "url": "https://www.meetup.com/lexingtongames/events/317403128/"
+        "url": "https://www.meetup.com/lexingtongames/events/317505874/"
       },
       {
         "title": "Beer and Boardgames at West Sixth Brewing",
@@ -16816,6 +15634,13 @@
         "url": "https://www.meetup.com/lexingtongames/events/317474493/"
       },
       {
+        "title": "Tigerrific Play Date",
+        "start_iso": "2026-12-04T10:00:00-05:00",
+        "end_iso": "2026-12-04T11:30:00-05:00",
+        "location": "",
+        "url": "https://www.meetup.com/northeast-louisville-mama-me-group/events/317509405/"
+      },
+      {
         "title": "Louisville Speed Dating for Kentucky Singles Ages 40s/50s",
         "start_iso": "2026-12-08T19:00:00-05:00",
         "end_iso": "2026-12-08T21:00:00-05:00",
@@ -16823,25 +15648,11 @@
         "url": "https://www.meetup.com/cincinnati-speed-dating-singles-meet-up/events/316728149/"
       },
       {
-        "title": "Kentucky Speed Dating for Louisville Singles Ages 50s/60s",
-        "start_iso": "2026-12-14T19:00:00-05:00",
-        "end_iso": "2026-12-14T21:00:00-05:00",
-        "location": "Trellis Brewing 827 Logan St, Louisville, KY 40204, USA, Louisville, KY Louisville KY",
-        "url": "https://www.meetup.com/cincinnati-speed-dating-singles-meet-up/events/316728154/"
-      },
-      {
         "title": "Let's speak Spanish- At Joseph Beth Booksellers Cafe",
-        "start_iso": "2026-11-26T19:00:00-05:00",
-        "end_iso": "2026-11-26T20:00:00-05:00",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T20:00:00-05:00",
         "location": "Joseph-Beth Booksellers 161 Lexington Green Cir # B, Lexington, KY Lexington KY",
-        "url": "https://www.meetup.com/lexington-spanish-language-meetup-group/events/317320566/"
-      },
-      {
-        "title": "WordPress Security in the Age of AI: What Small Site Owners Actually Need to Do",
-        "start_iso": "2026-12-02T19:00:00-05:00",
-        "end_iso": "2026-12-02T21:00:00-05:00",
-        "location": "Knoxville Entrepreneur Center 17 Market Square SUITE 101, Knoxville, TN Knoxville TN",
-        "url": "https://www.meetup.com/wordpressknoxville/events/317165528/"
+        "url": "https://www.meetup.com/lexington-spanish-language-meetup-group/events/317422474/"
       }
     ]
   },
@@ -16854,7 +15665,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--columbus/car-show-columbus-ohio/?page=49": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/events/arpca-mid-ohio-fall-2026-sports-car-course-pca-allegheny-588581": {
@@ -17380,7 +16191,7 @@
     "events": []
   },
   "https://www.scca.com/motorsports/roadrally/": {
-    "fetched_at_iso": "2026-11-26T06:28:35.620844-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:43.826089-05:00",
     "events": []
   },
   "https://www.scca.com/events/2010733-southern-indiana-region-roadrally-6-the-world-famous-ice-cream-rally-lic-s-deli-ice-cream": {
@@ -17396,7 +16207,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/free--events/car-show/": {
-    "fetched_at_iso": "2026-11-26T06:29:12.905982-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ky--louisville/louisville-car-show/?page=2": {
@@ -17437,14 +16248,14 @@
     ]
   },
   "https://www.meetup.com/nl/sierraoutings/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
-        "title": "Annual Hike Before the Bird at Sharon Woods",
-        "start_iso": "2026-11-26T09:00:00-05:00",
-        "end_iso": "2026-11-26T12:00:00-05:00",
-        "location": "Sharon Woods Park Visitor's Center Entrance 3700 Park 42 Dr, Sharonville, OH 45241, USA, Sharonville, OH Sharonville OH",
-        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/317153231/"
+        "title": "Gear Sale Drop-off",
+        "start_iso": "2026-12-05T10:00:00-05:00",
+        "end_iso": "2026-12-05T12:00:00-05:00",
+        "location": "Jay Freeman 7291 Ridge Road, Cincinnati, OH Cincinnati OH",
+        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/317635177/"
       },
       {
         "title": "Monday evening, December 7th, (2026) 7:00 pm MGSC Educational Forum.",
@@ -17454,23 +16265,23 @@
         "url": "https://www.meetup.com/nl-NL/sierraoutings/events/317350845/"
       },
       {
-        "title": "Osa Adventure in Costa Rica",
-        "start_iso": "2027-01-08T07:00:00-05:00",
-        "end_iso": "2027-01-16T21:00:00-05:00",
-        "location": "Osa Peninsula Osa Peninsula, Puntarenas Province, Costa Rica, Puntarenas Province Puntarenas Province",
-        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/316784778/"
+        "title": "Gear Sale Drop-off",
+        "start_iso": "2026-12-09T15:00:00-05:00",
+        "end_iso": "2026-12-09T17:00:00-05:00",
+        "location": "Jay Freeman 7291 Ridge Road, Cincinnati, OH Cincinnati OH",
+        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/317635207/"
       },
       {
-        "title": "Corcovado National Park Wildlife Tour",
-        "start_iso": "2027-01-16T07:00:00-05:00",
-        "end_iso": "2027-01-26T21:00:00-05:00",
-        "location": "Corcovado National Park Osa Peninsula, Provincia de Puntarenas, Costa Rica, Provincia de Puntarenas Provincia de Puntarenas",
-        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/316785578/"
+        "title": "Backpack in the Big South Fork",
+        "start_iso": "2027-01-01T07:00:00-05:00",
+        "end_iso": "2027-01-03T19:00:00-05:00",
+        "location": "7291 Ridge Avenue 7291 Ridge Ave, Cincinnati, OH 45237, USA, Cincinnati, OH Cincinnati OH",
+        "url": "https://www.meetup.com/nl-NL/sierraoutings/events/317610528/"
       }
     ]
   },
   "https://www.meetup.com/it-it/cincinnatibackpackers/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
         "title": "Osa Adventure in Costa Rica",
@@ -17561,7 +16372,7 @@
     }
   },
   "verify::https://autolnk.autolnkusa.com/e/wrc-rally-us-2027": {
-    "checked_at_iso": "2026-11-26T06:29:58.207940-05:00",
+    "checked_at_iso": "2026-12-03T06:32:55.452227-05:00",
     "result": {
       "title": "WRC Rally US 2027",
       "start_iso": "2027-08-26T20:00:00-04:00",
@@ -17574,11 +16385,11 @@
     }
   },
   "https://www.eventbrite.com/d/united-states--ohio/car-show-near-45140/?page=3": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/events-in-cincinnati-ohio/": {
-    "fetched_at_iso": "2026-11-26T06:28:00.811644-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:04.400291-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/speed-dating-black-people/?page=3": {
@@ -17586,7 +16397,7 @@
     "events": []
   },
   "https://www.meetup.com/sierraoutings/events/317197451/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
         "title": "Five Day Backpack in the Big South Fork",
@@ -17598,7 +16409,7 @@
     ]
   },
   "https://www.meetup.com/women-travel-abroad-cincinnati/events/312063656/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
         "title": "6 Spots Left! | Cuba | February 8 - 13, 2027",
@@ -17610,14 +16421,14 @@
     ]
   },
   "https://www.meetup.com/find/us--ky--new-castle/meet-new-friends/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
-        "title": "Tot Time",
-        "start_iso": "2026-12-10T10:00:00-05:00",
-        "end_iso": "2026-12-10T12:00:00-05:00",
+        "title": "Tigerrific Play Date",
+        "start_iso": "2026-12-04T10:00:00-05:00",
+        "end_iso": "2026-12-04T11:30:00-05:00",
         "location": "",
-        "url": "https://www.meetup.com/northeast-louisville-mama-me-group/events/317509456/"
+        "url": "https://www.meetup.com/northeast-louisville-mama-me-group/events/317509405/"
       },
       {
         "title": "TRAIL MIX Nature/Outdoor Adventure Book Club and Swap Social",
@@ -17627,11 +16438,11 @@
         "url": "https://www.meetup.com/louisvillehikingmeetup/events/317490402/"
       },
       {
-        "title": "Tigerrific Play Date",
-        "start_iso": "2026-12-04T10:00:00-05:00",
-        "end_iso": "2026-12-04T11:30:00-05:00",
-        "location": "",
-        "url": "https://www.meetup.com/northeast-louisville-mama-me-group/events/317509405/"
+        "title": "Idempotency, Exactly-Once, and Other Lies We Tell Ourselves",
+        "start_iso": "2026-12-17T18:30:00-05:00",
+        "end_iso": "2026-12-17T20:30:00-05:00",
+        "location": "Slingshot 700 N Hurstbourne Pkwy #120, Louisville, KY Louisville KY",
+        "url": "https://www.meetup.com/louisville-dotnet/events/317546217/"
       },
       {
         "title": "Blue Wave Christmas Party, hohohaha",
@@ -17641,11 +16452,11 @@
         "url": "https://www.meetup.com/liberals-over-50/events/317526248/"
       },
       {
-        "title": "Games on Tap: Akasha",
-        "start_iso": "2026-12-02T18:30:00-05:00",
-        "end_iso": "2026-12-02T22:00:00-05:00",
-        "location": "Akasha Brewing Company 909 East Market Street, Louisville, KY Louisville KY",
-        "url": "https://www.meetup.com/games-on-tap/events/316778103/"
+        "title": "Games on Tap: Mile Wide Brewing",
+        "start_iso": "2026-12-16T18:30:00-05:00",
+        "end_iso": "2026-12-16T22:00:00-05:00",
+        "location": "Mile Wide Beer Co. 636 Barret Ave, Louisville, KY Louisville KY",
+        "url": "https://www.meetup.com/games-on-tap/events/316977184/"
       },
       {
         "title": "Games on Tap: Atrium @ Logan St.",
@@ -17669,132 +16480,230 @@
         "url": "https://www.meetup.com/cincinnati-speed-dating-singles-meet-up/events/316728154/"
       },
       {
-        "title": "Bible Reading: 2 Peter",
-        "start_iso": "2026-11-30T08:00:00-05:00",
-        "end_iso": "2026-11-30T09:00:00-05:00",
-        "location": "LaGrange Coffee Rosters 110 East Main Street, LaGrange, KY LaGrange KY",
-        "url": "https://www.meetup.com/oldham-county-bible-readers/events/317367910/"
+        "title": "Intercambio de idiomas",
+        "start_iso": "2026-12-04T18:00:00-05:00",
+        "end_iso": "2026-12-04T19:30:00-05:00",
+        "location": "Fante's Coffee 2501 Grinstead Drive, Louisville, KY Louisville KY",
+        "url": "https://www.meetup.com/the-louisville-spanish-language-group/events/317650810/"
       },
       {
-        "title": "Idempotency, Exactly-Once, and Other Lies We Tell Ourselves",
-        "start_iso": "2026-12-17T18:30:00-05:00",
-        "end_iso": "2026-12-17T20:30:00-05:00",
-        "location": "Slingshot 700 N Hurstbourne Pkwy #120, Louisville, KY Louisville KY",
-        "url": "https://www.meetup.com/louisville-dotnet/events/317546217/"
+        "title": "Bible Reading: Jude",
+        "start_iso": "2026-12-07T08:00:00-05:00",
+        "end_iso": "2026-12-07T09:00:00-05:00",
+        "location": "LaGrange Coffee Rosters 110 East Main Street, LaGrange, KY LaGrange KY",
+        "url": "https://www.meetup.com/oldham-county-bible-readers/events/317468278/"
       }
     ]
   },
   "https://www.meetup.com/it-IT/i-d-be-game-for-that/?eventOrigin=city_popular_groups": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": []
   },
   "https://www.meetup.com/lp/career-and-business/entrepreneur-groups-near-me/": {
-    "fetched_at_iso": "2026-11-26T06:28:01.865109-05:00",
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
     "events": [
       {
-        "title": "General Business Networking - Québec City",
-        "start_iso": "2026-12-09T18:00:00-05:00",
-        "end_iso": "2026-12-09T20:00:00-05:00",
-        "location": "'3 Brasseurs - Grande Allée' '3 Brasseurs - Grande Allée', 650 Grande Allée E, Québec, QC G1R 2K5, Canada Québec QC G1R 2K5",
-        "url": "https://www.meetup.com/strive-networking/events/316009415/"
+        "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
+        "start_iso": "2026-12-14T20:00:00-05:00",
+        "end_iso": "2026-12-14T23:00:00-05:00",
+        "location": "Franklin Tap 325 S Franklin St, Chicago, IL 60606, USA Chicago IL 60606",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317046378/"
       },
       {
-        "title": "Real Estate Investor Networking Quebec City | Investors, Developers & Agents",
-        "start_iso": "2026-11-26T19:00:00-05:00",
-        "end_iso": "2026-11-26T22:00:00-05:00",
-        "location": "3 Brasseurs - Grande Allée 650 Grande Allée Est, Québec, QC, G1R 2K5 Quebec City QC G1R 2K5",
-        "url": "https://www.meetup.com/propertydealnetwork/events/317107102/"
+        "title": "December – Chi Indie Hacker Happy Hour @ Kasey's Tavern",
+        "start_iso": "2026-12-09T19:00:00-05:00",
+        "end_iso": "2026-12-09T21:00:00-05:00",
+        "location": "Kasey's Tavern 701 S Dearborn St, Chicago, IL 60605, USA Chicago IL 60605",
+        "url": "https://www.meetup.com/chicago-indie-hackers/events/317509755/"
       },
       {
-        "title": "Rencontre d'échecs - Québec - Ninkasi",
-        "start_iso": "2026-12-06T08:00:00-05:00",
-        "end_iso": "2026-12-06T11:00:00-05:00",
-        "location": "Ninkasi 801 Rue Saint-Jean Québec QC G1R 1R2",
-        "url": "https://www.meetup.com/rencontre-dechecs/events/317553402/"
+        "title": "AI, ML, DeepTech: Business & Startups Networking Mixer with Elevator Pitch",
+        "start_iso": "2026-12-08T20:00:00-05:00",
+        "end_iso": "2026-12-08T23:00:00-05:00",
+        "location": "Ten Cat Tavern 3931 N Ashland Ave, Chicago, IL 60613, USA Chicago IL 60613",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317311387/"
       },
       {
-        "title": "LES COMMUNICATEURS DE QUÉBEC - Un cadeau pour soi",
-        "start_iso": "2026-12-01T18:45:00-05:00",
-        "end_iso": "2026-12-01T20:15:00-05:00",
-        "location": "Centre Montmartre 1669 chemin Saint-Louis Québec qc G1S 1G5",
-        "url": "https://www.meetup.com/toastmasters-international-ville-de-quebec/events/317587612/"
+        "title": "HealthTech Startups, Investors, Innovators Networking Event with Elevator Pitch",
+        "start_iso": "2027-01-25T20:00:00-05:00",
+        "end_iso": "2027-01-25T23:00:00-05:00",
+        "location": "Franklin Tap 325 S Franklin St, Chicago, IL 60606, USA Chicago IL 60606",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317300821/"
       },
       {
-        "title": "Quebec City Personality-Matched Dating for Locals",
-        "start_iso": "2026-11-29T16:00:00-05:00",
-        "end_iso": "2026-11-29T17:00:00-05:00",
-        "location": "358 Rue Champlain 358 Rue Champlain, Québec, QC G1K 4J2, Canada Québec QC G1K 4J2",
-        "url": "https://www.meetup.com/first-mic-podcasting-beginners-circle/events/317561657/"
+        "title": "Chicago Tech Mixer 2027",
+        "start_iso": "2027-01-28T19:00:00-05:00",
+        "end_iso": "2027-01-28T22:00:00-05:00",
+        "location": "Arlo Chicago (Formerly Hotel Julian) 168 N Michigan Ave Chicago IL 60601",
+        "url": "https://www.meetup.com/chicagomixer/events/316420441/"
       },
       {
-        "title": "Quebec City Relax at Home With Speed Dating",
-        "start_iso": "2026-11-26T16:00:00-05:00",
-        "end_iso": "2026-11-26T17:00:00-05:00",
-        "location": "24 Rue Sainte-Ursule 24 Rue Sainte-Ursule, Québec, QC G1R 4E4, Canada Québec QC G1R 4E4",
-        "url": "https://www.meetup.com/etsy-sellers-study-circle/events/317574685/"
+        "title": "General Business Networking - Chicago",
+        "start_iso": "2027-01-13T19:00:00-05:00",
+        "end_iso": "2027-01-13T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654 Chicago IL 60654",
+        "url": "https://www.meetup.com/strive-networking/events/317194304/"
       },
       {
-        "title": "GUM 365 et Communauté Microsoft Azure - Retour sur le Ignite 2026 (Québec)",
-        "start_iso": "2026-11-26T18:00:00-05:00",
-        "end_iso": "2026-11-26T20:00:00-05:00",
-        "location": "Microsoft Canada 2640 Bd Laurier Microsoft Québec QC G1V 5C2",
-        "url": "https://www.meetup.com/gum365/events/317315917/"
+        "title": "Chicago Networking Event for Entrepreneurs, Small Business and Startups",
+        "start_iso": "2026-12-09T19:30:00-05:00",
+        "end_iso": "2026-12-09T22:00:00-05:00",
+        "location": "Barcocina Lakeview 2901 N Sheffield Ave Chicago IL 60657",
+        "url": "https://www.meetup.com/socialnetwork-662/events/317384920/"
       },
       {
-        "title": "Retour sur le Ignite 2026 (Azure Québec + GUM 365)",
-        "start_iso": "2026-11-26T18:00:00-05:00",
-        "end_iso": "2026-11-26T20:00:00-05:00",
-        "location": "Microsoft Canada 2640 Boul Laurier Microsoft, Québec, QC G1V 5C2, Canada Québec QC G1V 5C2",
-        "url": "https://www.meetup.com/azureqc/events/317374949/"
+        "title": "Real Estate Cashflow Game Night: Learn and Grow!",
+        "start_iso": "2026-12-16T19:00:00-05:00",
+        "end_iso": "2026-12-16T22:00:00-05:00",
+        "location": "Oak Park Public Library - Main Library 834 Lake St Oak Park IL 60301",
+        "url": "https://www.meetup.com/oak-park-cashflow-101-game-night/events/317358008/"
       },
       {
-        "title": "Quebec City Your Living Room Speed Dating Party",
-        "start_iso": "2026-11-29T16:00:00-05:00",
-        "end_iso": "2026-11-29T17:00:00-05:00",
-        "location": "301 Bd Champlain 301 Bd Champlain, Québec, QC G1K 4J1, Canada Québec QC G1K 4J1",
-        "url": "https://www.meetup.com/tesserae-and-tea-mosaic-teachers-circle/events/317563131/"
+        "title": "Biz Connect Expo | Chicago",
+        "start_iso": "2026-12-05T09:30:00-05:00",
+        "end_iso": "2026-12-06T16:30:00-05:00",
+        "location": "Compass Arena 625 Joliet Rd, Willowbrook, IL 60527, USA Willowbrook IL 60527",
+        "url": "https://www.meetup.com/biz-connect-expo/events/317352398/"
       },
       {
-        "title": "Quebec City Five Minute Dates From Your Living Room",
-        "start_iso": "2026-11-29T16:00:00-05:00",
-        "end_iso": "2026-11-29T17:00:00-05:00",
-        "location": "1 Côte de la Fabrique 1 Côte de la Fabrique, Québec, QC G1R 3V6, Canada Québec QC G1R 3V6",
-        "url": "https://www.meetup.com/sunday-knights-chess-social-club/events/317570014/"
+        "title": "Women in Tech, Fintech, AI, Startups, Networking & Elevator Pitch",
+        "start_iso": "2026-12-14T20:00:00-05:00",
+        "end_iso": "2026-12-14T23:00:00-05:00",
+        "location": "Easy Bar 1944 W Division St, Chicago, IL 60622, USA Chicago IL 60622",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317311426/"
       },
       {
-        "title": "Our 14th Event | qc day trip: old quebec, petit champlain & christmas magic ❄️🏰",
-        "start_iso": "2026-12-13T07:30:00-05:00",
-        "end_iso": "2026-12-13T17:00:00-05:00",
-        "location": "Québec City Québec City, QC, Canada Québec City QC",
-        "url": "https://www.meetup.com/mtlownw/events/317541475/"
+        "title": "Health, Fitness, Beauty & Wellness: Business Networking event",
+        "start_iso": "2026-12-07T20:00:00-05:00",
+        "end_iso": "2026-12-07T23:00:00-05:00",
+        "location": "Ten Cat Tavern 3931 N Ashland Ave, Chicago, IL 60613, USA Chicago IL 60613",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317311372/"
       },
       {
-        "title": "Montreal & Quebec Christmas Markets---December 8-13, 2026",
-        "start_iso": "2026-12-08T08:00:00-05:00",
-        "end_iso": "2026-12-13T08:00:00-05:00",
-        "location": "Suitcase Gals Delmarva (travel group for Women over 40)",
-        "url": "https://www.meetup.com/suitcase-gals-oc-travel-group-for-women-over-50/events/313683310/"
+        "title": "How to Build a Side Hustle with AI in One Weekend",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T20:00:00-05:00",
+        "location": "Chicago Startup: Idea to IPO",
+        "url": "https://www.meetup.com/entrepreneurs-chicago/events/317638500/"
       },
       {
-        "title": "Quebec City Gay & Bi Men: Speed Dating Online",
-        "start_iso": "2026-12-13T17:00:00-05:00",
-        "end_iso": "2026-12-13T18:00:00-05:00",
-        "location": "3419 Rue des Sureaux 3419 Rue des Sureaux Quebec City QC G1G 1Z4",
-        "url": "https://www.meetup.com/german-language-support-and-conversation-circle/events/317584198/"
+        "title": "Chicago Business Owners, Founders & Entrepreneurs Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317557729/"
       },
       {
-        "title": "Guided Meditation Boston | Somerville",
-        "start_iso": "2026-12-03T18:30:00-05:00",
-        "end_iso": "2026-12-03T19:30:00-05:00",
-        "location": "The Zen Art Center 86 Joy Street, Studio 5R Somerville MA 02143",
-        "url": "https://www.meetup.com/zenartcenter/events/317046842/"
+        "title": "How to Build an eBay Reselling Side Hustle with AI in One Weekend",
+        "start_iso": "2026-12-10T18:00:00-05:00",
+        "end_iso": "2026-12-10T19:00:00-05:00",
+        "location": "Chicago Startup: Idea to IPO",
+        "url": "https://www.meetup.com/entrepreneurs-chicago/events/317638549/"
       },
       {
-        "title": "Zen Meditation Boston | Somerville",
-        "start_iso": "2026-12-17T18:30:00-05:00",
-        "end_iso": "2026-12-17T19:30:00-05:00",
-        "location": "The Zen Art Center 86 Joy Street, Studio 5R Somerville MA 02143",
-        "url": "https://www.meetup.com/zenartcenter/events/317046846/"
+        "title": "Startup Holiday Mixer: Celebrate with Chicago’s Founders and Investors",
+        "start_iso": "2026-12-16T19:00:00-05:00",
+        "end_iso": "2026-12-16T21:00:00-05:00",
+        "location": "Theory 9 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/chicago-startup-founder-101/events/317472955/"
+      },
+      {
+        "title": "Chicago Business Owners, Founders & Entrepreneurs Networking Event",
+        "start_iso": "2026-12-10T19:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317678371/"
+      },
+      {
+        "title": "Tech Startups, Investors, Innovators Networking with Elevator Pitch",
+        "start_iso": "2026-12-15T20:00:00-05:00",
+        "end_iso": "2026-12-15T23:00:00-05:00",
+        "location": "Ten Cat Tavern 3931 N Ashland Ave, Chicago, IL 60613, USA Chicago IL 60613",
+        "url": "https://www.meetup.com/chicago-startup-pitch-networking-group/events/317046422/"
+      },
+      {
+        "title": "Chicago Engineering, Energy, Transportation & Operations Networking Event",
+        "start_iso": "2026-12-10T19:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317583793/"
+      },
+      {
+        "title": "Chicago Freelancers, Consultants & Remote/Hybrid Workers Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317569411/"
+      },
+      {
+        "title": "Chicago Data, Analytics & Business Intelligence Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317557782/"
+      },
+      {
+        "title": "Chicago Marketing, Media & Creators Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317554543/"
+      },
+      {
+        "title": "Chicago Finance, Banking & Investment Networking Event",
+        "start_iso": "2026-12-10T19:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317672455/"
+      },
+      {
+        "title": "Network After Work Chicago",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317557068/"
+      },
+      {
+        "title": "Portfolio Review + Holiday Social",
+        "start_iso": "2026-12-10T18:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "IA Collaborative 218 S Wabash Ave 9th Floor, Chicago, IL 60604, USA Chicago IL 60604",
+        "url": "https://www.meetup.com/nivanlive/events/316767637/"
+      },
+      {
+        "title": "Chicago Women in Business Networking Event",
+        "start_iso": "2026-12-10T19:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317661615/"
+      },
+      {
+        "title": "Chicago Real Estate & Construction Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317555288/"
+      },
+      {
+        "title": "Chicago Hospitality, Tourism & Events Networking Event",
+        "start_iso": "2026-12-10T19:00:00-05:00",
+        "end_iso": "2026-12-10T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317672453/"
+      },
+      {
+        "title": "AI & Tech Professionals Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317557048/"
+      },
+      {
+        "title": "Chicago Healthcare, Pharma & Life Sciences Networking Event",
+        "start_iso": "2026-12-03T19:00:00-05:00",
+        "end_iso": "2026-12-03T21:00:00-05:00",
+        "location": "Hubbard Inn 110 W Hubbard St, Chicago, IL 60654, USA Chicago IL 60654",
+        "url": "https://www.meetup.com/networkingafterworkchicago/events/317570159/"
       }
     ]
   },
@@ -17811,7 +16720,7 @@
     "events": []
   },
   "https://www.scca.com/motorsports/rallycross/": {
-    "fetched_at_iso": "2026-11-26T06:29:41.108913-05:00",
+    "fetched_at_iso": "2026-12-03T06:30:21.577422-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/classic-car-show/?page=2": {
@@ -17823,94 +16732,124 @@
     "events": []
   },
   "verify::https://carsandcoffeeevents.com/events/world-of-wheels-cincinnati-cavalcade-of-customs": {
-    "checked_at_iso": "2026-11-26T06:29:55.764799-05:00",
-    "result": {
-      "title": "World of Wheels Cincinnati (Cavalcade of Customs)",
-      "start_iso": "2027-01-08T15:00:00-05:00",
-      "end_iso": "2027-01-08T21:00:00-05:00",
-      "location": "First Financial Convention Center 525 Elm St, Cincinnati, OH 45202 Cincinnati OH 45202",
-      "address": "525 Elm St, Cincinnati, OH 45202, Cincinnati, OH 45202",
-      "description": "The 66th annual World of Wheels stop in Cincinnati: an indoor custom car show with hot rods, customs, trucks and motorcycles competing for awards, plus guest appearances.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:30:55.222576-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/world-of-wheels-indianapolis": {
-    "checked_at_iso": "2026-11-26T06:29:56.197334-05:00",
-    "result": {
-      "title": "World of Wheels Indianapolis",
-      "start_iso": "2027-03-19T15:00:00-04:00",
-      "end_iso": "2027-03-19T20:00:00-04:00",
-      "location": "Indiana State Fairgrounds 1202 E 38th St Indianapolis IN 46205",
-      "address": "1202 E 38th St, Indianapolis, IN 46205",
-      "description": "The 68th annual World of Wheels stop in Indianapolis: an indoor custom car show with hot rods, customs, trucks and motorcycles competing for awards, plus guest appearances.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:31:15.309180-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/49th-cincinnati-concours-delegance": {
-    "checked_at_iso": "2026-11-26T06:29:57.683344-05:00",
-    "result": {
-      "title": "49th Cincinnati Concours d'Elegance",
-      "start_iso": "2027-06-13T10:00:00-04:00",
-      "end_iso": "2027-06-13T16:00:00-04:00",
-      "location": "Ault Park 3600 Observatory Ave. Cincinnati OH 45208",
-      "address": "3600 Observatory Ave., Cincinnati, OH 45208",
-      "description": "Cars and motorcycles displayed in the formal gardens of Ault Park, one of the longest-running concours in the US. The 2027 theme is Supercars Through the Ages, with special classes for Cadillac's 125th anniversary, JDM cars and a Harley-Davidson tribute.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:35.442805-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/goodguys-summit-racing-nationals": {
-    "checked_at_iso": "2026-11-26T06:29:57.851006-05:00",
-    "result": {
-      "title": "Goodguys Summit Racing Nationals",
-      "start_iso": "2027-07-09T08:00:00-04:00",
-      "end_iso": "2027-07-09T17:00:00-04:00",
-      "location": "Ohio Expo Center 717 E. 17th Ave. Columbus OH 43211",
-      "address": "717 E. 17th Ave., Columbus, OH 43211",
-      "description": "The 29th Summit Racing Nationals: one of Goodguys' biggest shows, filling the Ohio fairgrounds with hot rods, muscle cars and customs.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:35.844551-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/keeneland-concours-delegance": {
-    "checked_at_iso": "2026-11-26T06:29:58.025132-05:00",
-    "result": {
-      "title": "Keeneland Concours d’Elegance",
-      "start_iso": "2027-07-17T09:00:00-04:00",
-      "end_iso": "2027-07-17T16:30:00-04:00",
-      "location": "Keeneland Race Track 4201 Versailles Road Lexington KY 40510",
-      "address": "4201 Versailles Road, Lexington, KY 40510",
-      "description": "On the third weekend of July, the annual Keeneland Concours d’Elegance will again be held on the beautiful grounds of Kentucky’s renowned Keeneland Race Course in Lexington, Kentucky. We will be showcasing the finest collector vehicles in the country from antiques to future classics. Automobiles and other unique types of vehicles will be judged for their historical accuracy, presentation, and cleanliness. Each class winner and runner-up will receive an award. The 2027 Concours featured marque...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:39.511531-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/asphalt-outlaws-car-show-2027": {
-    "checked_at_iso": "2026-11-26T06:29:58.156459-05:00",
-    "result": {
-      "title": "Asphalt Outlaws Car Show 2027",
-      "start_iso": "2027-08-21T09:00:00-04:00",
-      "end_iso": "2027-08-21T17:00:00-04:00",
-      "location": "Wolf Creek Rod and Gun Club 6700 Derby Rd, Dayton, OH Miamisburg OH 45342",
-      "address": "6700 Derby Rd, Dayton, OH, Miamisburg, OH 45342",
-      "description": "Flyers are in the process of being made with this years vehicle.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:39.800746-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/dayton-concours-delegance": {
-    "checked_at_iso": "2026-11-26T06:29:58.353801-05:00",
-    "result": {
-      "title": "Dayton Concours d’Elegance",
-      "start_iso": "2027-09-19T10:30:00-04:00",
-      "end_iso": "2027-09-19T16:00:00-04:00",
-      "location": "Carillon Park 1000 Carillon Blvd Dayton OH 45409",
-      "address": "1000 Carillon Blvd, Dayton, OH 45409",
-      "description": "The Dayton Concours d’Elegance at Carillon Park presented by AAA is the Midwest’s premier classic & antique automobile and motorcycle show. AAAThe invitational event brings 200 of the finest historical cars and motorcycles together inside the grounds of the 65-acre historical park. The vehicles are either restored to original or preserved in original condition. Cars from the early 1900s are displayed along side the classics of the ‘50s and ‘60s, as well as a variety of two wheeled machines. Ent...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-03T06:32:55.466912-05:00",
+    "result": null
+  },
+  "https://www.meetup.com/en-au/gohio-adventures-around-columbus/": {
+    "fetched_at_iso": "2026-12-03T06:29:17.209571-05:00",
+    "events": [
+      {
+        "title": "Morning people unite!! 🐤 ☕ + 💬 @ Family Room Coffee & Bake Shop",
+        "start_iso": "2026-12-12T08:00:00-05:00",
+        "end_iso": "2026-12-12T09:30:00-05:00",
+        "location": "Family Room Coffee & Bake Shop 545 S Otterbein Ave, Westerville, OH Westerville OH",
+        "url": "https://www.meetup.com/en-AU/gohio-adventures-around-columbus/events/317649518/"
+      },
+      {
+        "title": "Trails & Ales! Clear Creek Metro Park / Double Edge Brewing",
+        "start_iso": "2026-12-12T14:00:00-05:00",
+        "end_iso": "2026-12-12T18:00:00-05:00",
+        "location": "Clear Creek Metro Park Parking Lot HCQC+HW, Rockbridge, OH Rockbridge OH",
+        "url": "https://www.meetup.com/en-AU/gohio-adventures-around-columbus/events/317305220/"
+      },
+      {
+        "title": "Highbanks After Dark: Christmas Lights",
+        "start_iso": "2026-12-26T17:30:00-05:00",
+        "end_iso": "2026-12-26T21:00:00-05:00",
+        "location": "Highbanks Metro Parks 9466 Columbus Pike (North High Street), Lewis Center, OH Lewis Center OH",
+        "url": "https://www.meetup.com/en-AU/gohio-adventures-around-columbus/events/317524012/"
+      },
+      {
+        "title": "A Winter Weekend at Punderson State Park",
+        "start_iso": "2027-01-15T16:00:00-05:00",
+        "end_iso": "2027-01-17T10:00:00-05:00",
+        "location": "Punderson Manor Lodge & Conference Center 11755 Kinsman Rd, Newbury, OH Newbury OH",
+        "url": "https://www.meetup.com/en-AU/gohio-adventures-around-columbus/events/315062416/"
+      }
+    ]
+  },
+  "https://www.facebook.com/RyanTuerck/videos/teamtoyota-throwback-to-the-first-trip-we-did-in-2026-went-down-to-north-carolin/1121517753819708/": {
+    "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
+    "events": []
+  },
+  "https://www.scca.com/events/2010300-western-ohio-scca-triple-nickle-trek-roadrally-prophets-park-amrou-grotto": {
+    "fetched_at_iso": "2026-12-03T06:29:43.826089-05:00",
+    "events": []
+  },
+  "https://www.americanrallyassociation.org/2027-ara-schedule": {
+    "fetched_at_iso": "2026-12-03T06:30:03.575133-05:00",
+    "events": []
+  },
+  "https://www.eventbrite.com/d/ky--louisville/free--events--this-week/car-show/": {
+    "fetched_at_iso": "2026-12-03T06:30:09.658625-05:00",
+    "events": []
+  },
+  "verify::https://carsandcoffeeevents.com/events/pri-show-2026": {
+    "checked_at_iso": "2026-12-03T06:30:35.150859-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/cincinnati-cavalcade-of-customs-2027": {
+    "checked_at_iso": "2026-12-03T06:30:35.463855-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/powerama-custom-auto-show": {
+    "checked_at_iso": "2026-12-03T06:30:55.482107-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/childhood-initiative-car-meet": {
+    "checked_at_iso": "2026-12-03T06:31:15.306605-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/mt-pleasant-auto-show": {
+    "checked_at_iso": "2026-12-03T06:31:15.723467-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/kyana-cars-coffee": {
+    "checked_at_iso": "2026-12-03T06:31:35.633532-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/model-a-swap-meet-columbus-indiana": {
+    "checked_at_iso": "2026-12-03T06:31:55.339439-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/indian-lake-mcdonalds-the-ultimate-summer-cruise-in": {
+    "checked_at_iso": "2026-12-03T06:32:15.743883-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/4th-annual-piece-n-grease-car-show-campout": {
+    "checked_at_iso": "2026-12-03T06:32:15.821277-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/5th-annual-chevy-monte-carlo-nationals": {
+    "checked_at_iso": "2026-12-03T06:32:19.554081-05:00",
+    "result": null
+  },
+  "verify::https://carsandcoffeeevents.com/events/the-5th-annual-chevy-monte-carlo-nationals": {
+    "checked_at_iso": "2026-12-03T06:32:35.442221-05:00",
+    "result": null
   }
 }
