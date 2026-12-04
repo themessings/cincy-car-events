@@ -6167,5 +6167,46 @@
   "7373 Turfway Rd, Florence, KY 41042": {
     "lat": "39.0133945",
     "lon": "-84.6331327"
-  }
+  },
+  "Waverly, IN": {
+    "lat": "39.5569917",
+    "lon": "-86.2713792"
+  },
+  "37402, USA": {
+    "lat": "35.0460275",
+    "lon": "-85.3111662"
+  },
+  "37890, USA": {
+    "lat": "36.0890284",
+    "lon": "-83.2902383"
+  },
+  "46225, USA": {
+    "lat": "39.7412853",
+    "lon": "-86.1567824"
+  },
+  "addr::230 faculty staff cir": null,
+  "addr::asheville": {
+    "formatted": "",
+    "latlon": [
+      35.595363,
+      -82.5508407
+    ]
+  },
+  "addr::los costenos mexican restaurant middletown in 47356": null,
+  "addr::waverly 8425 main street waverly in, waverly, in": {
+    "formatted": "Main Street, Waverly, IN 46151",
+    "latlon": [
+      39.5572222,
+      -86.2702778
+    ]
+  },
+  "100 South Capitol Avenue, Indianapolis, IN 46225": {
+    "lat": "39.7636517",
+    "lon": "-86.1640106"
+  },
+  "525 Elm St, Cincinnati, OH 45202": {
+    "lat": "39.1010474",
+    "lon": "-84.5163947"
+  },
+  "4114 Reas Lane 4114 Reas Lane, New Albany, IN 47150": null
 }

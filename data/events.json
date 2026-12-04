@@ -1,6 +1,6 @@
 {
-  "generated_at_iso": "2026-12-03T06:33:30.828455-05:00",
-  "count": 181,
+  "generated_at_iso": "2026-12-04T02:24:42.282808-05:00",
+  "count": 186,
   "events": [
     {
       "Event Name": "Columbus Cars n Coffee Meetup – 1st Saturdays",
@@ -161,6 +161,22 @@
       "Source": "iCloud Published Calendar (ICS)",
       "Event URL": "https://p147-caldav.icloud.com/published/2/MjAyOTg3MDYzMDYyMDI5OBf9ajX0FwLfmy7tt5VOuuB3qsUCkmTmEXtFYEkUfJhPbL01ZnaiaS-7j1aRwxpLpv3Uusg0k-ywiw3A3H9vbBk",
       "Organizer Social": "https://www.facebook.com/ElementEatery/"
+    },
+    {
+      "Event Name": "World of Wheels Cincinnati (Cavalcade of Customs)",
+      "Date": "2027-01-08",
+      "Start Time": "3:00 PM",
+      "End Time": "9:00 PM",
+      "Location": "525 Elm St, Cincinnati, OH 45202",
+      "Address": "525 Elm St, Cincinnati, OH 45202",
+      "Closest City": "Cincinnati, OH",
+      "Callout": "",
+      "Size": "Local",
+      "Popularity": "48",
+      "Attendance": "",
+      "Source": "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)",
+      "Event URL": "https://carsandcoffeeevents.com/events/world-of-wheels-cincinnati-cavalcade-of-customs",
+      "Organizer Social": ""
     },
     {
       "Event Name": "Cars at Madison Square",
@@ -560,6 +576,22 @@
       "Attendance": "",
       "Source": "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)",
       "Event URL": "https://carsandcoffeeevents.com/events/indiana-cruisers-monthly-cruise-the-square",
+      "Organizer Social": ""
+    },
+    {
+      "Event Name": "Drivers Rally Higher Ground",
+      "Date": "2027-03-20",
+      "Start Time": "1:41 PM",
+      "End Time": "1:00 PM",
+      "Location": "Asheville",
+      "Address": "Cincinnati, OH",
+      "Closest City": "Cincinnati, OH",
+      "Callout": "",
+      "Size": "Regional",
+      "Popularity": "66",
+      "Attendance": "",
+      "Source": "Regional rallies",
+      "Event URL": "https://roadnrally.com/discover/events",
       "Organizer Social": ""
     },
     {
@@ -1139,6 +1171,38 @@
       "Organizer Social": ""
     },
     {
+      "Event Name": "Tommy And Da Fam Cruise-In",
+      "Date": "2027-06-01",
+      "Start Time": "5:00 PM",
+      "End Time": "5:00 PM",
+      "Location": "200 Byrd Way, Greenwood, IN 46142",
+      "Address": "200 Byrd Way, Greenwood, IN 46142",
+      "Closest City": "Indianapolis, IN",
+      "Callout": "",
+      "Size": "Small",
+      "Popularity": "20",
+      "Attendance": "",
+      "Source": "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)",
+      "Event URL": "https://carsandcoffeeevents.com/events/tommy-and-da-fam-cruise-in",
+      "Organizer Social": ""
+    },
+    {
+      "Event Name": "Warehouse Wednesdays",
+      "Date": "2027-06-02",
+      "Start Time": "5:00 PM",
+      "End Time": "5:00 PM",
+      "Location": "4114 Reas Lane 4114 Reas Lane, New Albany, IN 47150",
+      "Address": "4114 Reas Lane 4114 Reas Lane, New Albany, IN 47150",
+      "Closest City": "Louisville, KY",
+      "Callout": "",
+      "Size": "Local",
+      "Popularity": "32",
+      "Attendance": "",
+      "Source": "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)",
+      "Event URL": "https://carsandcoffeeevents.com/events/warehouse-wednesdays",
+      "Organizer Social": ""
+    },
+    {
       "Event Name": "4th annual Piece-N-Grease Car Show & Campout",
       "Date": "2027-06-04",
       "Start Time": "12:00 AM",
@@ -1235,7 +1299,7 @@
       "Organizer Social": ""
     },
     {
-      "Event Name": "5th Annual Chevy Monte Carlo Nationals",
+      "Event Name": "The 5th Annual Chevy Monte Carlo Nationals",
       "Date": "2027-06-11",
       "Start Time": "12:00 AM",
       "End Time": "12:00 AM",
@@ -1247,7 +1311,7 @@
       "Popularity": "76",
       "Attendance": "",
       "Source": "CarsAndCoffeeEvents API (OH/KY/IN/WV/TN)",
-      "Event URL": "https://carsandcoffeeevents.com/events/5th-annual-chevy-monte-carlo-nationals",
+      "Event URL": "https://carsandcoffeeevents.com/events/the-5th-annual-chevy-monte-carlo-nationals",
       "Organizer Social": ""
     },
     {
@@ -2885,6 +2949,22 @@
     {
       "Event Name": "Cars at Madison Square",
       "Date": "2028-11-25",
+      "Start Time": "11:00 AM",
+      "End Time": "2:00 PM",
+      "Location": "5350 Medpace Way, Cincinnati, OH 45227",
+      "Address": "5350 Medpace Way, Cincinnati, OH 45227",
+      "Closest City": "Cincinnati, OH",
+      "Callout": "",
+      "Size": "Local",
+      "Popularity": "32",
+      "Attendance": "",
+      "Source": "iCloud Published Calendar (ICS)",
+      "Event URL": "https://p147-caldav.icloud.com/published/2/MjAyOTg3MDYzMDYyMDI5OBf9ajX0FwLfmy7tt5VOuuB3qsUCkmTmEXtFYEkUfJhPbL01ZnaiaS-7j1aRwxpLpv3Uusg0k-ywiw3A3H9vbBk",
+      "Organizer Social": "https://www.facebook.com/ElementEatery/"
+    },
+    {
+      "Event Name": "Cars at Madison Square",
+      "Date": "2028-12-02",
       "Start Time": "11:00 AM",
       "End Time": "2:00 PM",
       "Location": "5350 Medpace Way, Cincinnati, OH 45227",
