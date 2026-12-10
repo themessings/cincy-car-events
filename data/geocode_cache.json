@@ -6208,5 +6208,345 @@
     "lat": "39.1010474",
     "lon": "-84.5163947"
   },
-  "4114 Reas Lane 4114 Reas Lane, New Albany, IN 47150": null
+  "4114 Reas Lane 4114 Reas Lane, New Albany, IN 47150": null,
+  "Sandusky, OH": {
+    "lat": "41.2951563",
+    "lon": "-83.1555438"
+  },
+  "43082, USA": {
+    "lat": "40.1536450",
+    "lon": "-82.9122842"
+  },
+  "44221, USA": {
+    "lat": "41.1335660",
+    "lon": "-81.4783199"
+  },
+  "Cuyahoga Falls, OH": {
+    "lat": "41.1362729",
+    "lon": "-81.4828123"
+  },
+  "43302, USA": {
+    "lat": "40.5828669",
+    "lon": "-83.1166711"
+  },
+  "43301, USA": {
+    "lat": "30.6972412",
+    "lon": "-88.1892334"
+  },
+  "44708, USA": {
+    "lat": "40.8109940",
+    "lon": "-81.4224235"
+  },
+  "45804, USA": {
+    "lat": "40.7261546",
+    "lon": "-84.0773508"
+  },
+  "45052, USA": {
+    "lat": "39.1549035",
+    "lon": "-84.7469191"
+  },
+  "43944, USA": {
+    "lat": "40.4306041",
+    "lon": "-80.7731697"
+  },
+  "44408, USA": {
+    "lat": "40.9069881",
+    "lon": "-80.6834269"
+  },
+  "42103, USA": {
+    "lat": "36.9657768",
+    "lon": "-86.3969085"
+  },
+  "40741, USA": {
+    "lat": "37.1321128",
+    "lon": "-84.0727455"
+  },
+  "London, KY": {
+    "lat": "37.1283343",
+    "lon": "-84.0835576"
+  },
+  "41164, USA": {
+    "lat": "38.2975137",
+    "lon": "-83.1853856"
+  },
+  "41008, USA": {
+    "lat": "38.6693963",
+    "lon": "-85.1584490"
+  },
+  "42459, USA": {
+    "lat": "37.5633502",
+    "lon": "-88.0038456"
+  },
+  "46528, USA": {
+    "lat": "41.6094842",
+    "lon": "-85.8285852"
+  },
+  "Fort Wayne, IN": {
+    "lat": "41.0799898",
+    "lon": "-85.1386015"
+  },
+  "46120, USA": {
+    "lat": "39.5241707",
+    "lon": "-86.7985632"
+  },
+  "46750, USA": {
+    "lat": "40.8737308",
+    "lon": "-85.5200586"
+  },
+  "46321, USA": {
+    "lat": "41.5554832",
+    "lon": "-87.5057367"
+  },
+  "46124, USA": {
+    "lat": "39.3744206",
+    "lon": "-85.9482307"
+  },
+  "26187, USA": {
+    "lat": "39.3977733",
+    "lon": "-81.4494601"
+  },
+  "26542, USA": {
+    "lat": "39.5453323",
+    "lon": "-79.8006610"
+  },
+  "25434, USA": {
+    "lat": "39.4988807",
+    "lon": "-78.4473029"
+  },
+  "26294, USA": {
+    "lat": "38.5433808",
+    "lon": "-80.0350531"
+  },
+  "26209, USA": {
+    "lat": "38.4178700",
+    "lon": "-79.9942899"
+  },
+  "37043, USA": {
+    "lat": "36.5054829",
+    "lon": "-87.2447110"
+  },
+  "37080, USA": {
+    "lat": "36.3088228",
+    "lon": "-86.8997612"
+  },
+  "37027, USA": {
+    "lat": "35.9986545",
+    "lon": "-86.7741141"
+  },
+  "Madison, TN": {
+    "lat": "35.6055887",
+    "lon": "-88.8521190"
+  },
+  "37221, USA": {
+    "lat": "36.0663368",
+    "lon": "-86.9455579"
+  },
+  "37615, USA": {
+    "lat": "36.3893702",
+    "lon": "-82.4444097"
+  },
+  "37385, USA": {
+    "lat": "35.3434100",
+    "lon": "-84.2941749"
+  },
+  "38103, USA": {
+    "lat": "35.1504614",
+    "lon": "-90.0519680"
+  },
+  "38582, USA": {
+    "lat": "36.0977607",
+    "lon": "-85.7363815"
+  },
+  "38301, USA": {
+    "lat": "35.6098281",
+    "lon": "-88.8196138"
+  },
+  "38556, USA": {
+    "lat": "36.4197714",
+    "lon": "-84.9216758"
+  },
+  "37078, USA": {
+    "lat": "35.9305444",
+    "lon": "-87.7890994"
+  },
+  "37030, USA": {
+    "lat": "36.2612576",
+    "lon": "-85.9574453"
+  },
+  "37801, USA": {
+    "lat": "35.7244323",
+    "lon": "-84.0305227"
+  },
+  "Event Center of Montgomery County Dayton, OH": null,
+  "43205, USA": {
+    "lat": "39.9567356",
+    "lon": "-82.9732123"
+  },
+  "40507, USA": {
+    "lat": "38.0449561",
+    "lon": "-84.4957270"
+  },
+  "addr::cincinnati ault park cincinnati oh 45208, cincinnati, oh": null,
+  "addr::location tba 430 meijer dr, florence ky": null,
+  "addr::indianapolis indianapolis in 46201": {
+    "formatted": "",
+    "latlon": [
+      39.7751603,
+      -86.1080463
+    ]
+  },
+  "addr::cincinnati - 1799 tennessee ave, cincinnati, oh": null,
+  "addr::location tba 4860 premier way, west chester oh": null,
+  "addr::lexington lexington ky 40502": {
+    "formatted": "",
+    "latlon": [
+      38.0285257,
+      -84.4891108
+    ]
+  },
+  "addr::west chester west chester oh 45069": {
+    "formatted": "",
+    "latlon": [
+      39.3511583,
+      -84.4047636
+    ]
+  },
+  "addr::louisville louisville ky": {
+    "formatted": "2301 South 3rd Street, Louisville, KY 40292",
+    "latlon": [
+      38.2133224,
+      -85.7577075
+    ]
+  },
+  "addr::olive hill - 344 caveland dr, olive hill, ky": null,
+  "addr::north bend north bend oh 45052": {
+    "formatted": "",
+    "latlon": [
+      39.1549048,
+      -84.7469201
+    ]
+  },
+  "addr::springfield springfield oh 45501": {
+    "formatted": "",
+    "latlon": [
+      39.9371798,
+      -83.8138185
+    ]
+  },
+  "addr::tellico plains tellico plains tn 37385": {
+    "formatted": "Tellico Plains High School Drive, Tellico Plains, TN 37385",
+    "latlon": [
+      35.3687208,
+      -84.308589
+    ]
+  },
+  "addr::silver point silver point tn 38582": {
+    "formatted": "Center Hill Dam - Silver Point Road, Silver Point, TN 38582",
+    "latlon": [
+      36.0906873,
+      -85.7413636
+    ]
+  },
+  "addr::shepherdsville shepherdsville ky 40165": {
+    "formatted": "",
+    "latlon": [
+      38.0014535,
+      -85.7237248
+    ]
+  },
+  "addr::richmond richmond oh 43944": {
+    "formatted": "",
+    "latlon": [
+      40.4319534,
+      -80.7700767
+    ]
+  },
+  "addr::various various oh": null,
+  "addr::booneville booneville ky 41314": {
+    "formatted": "South Court Street, Booneville, KY 41314",
+    "latlon": [
+      37.4756522,
+      -83.6750666
+    ]
+  },
+  "addr::minford dairy bar minford oh 45653": {
+    "formatted": "10667 State Route 139, Minford, OH 45653",
+    "latlon": [
+      38.8591269,
+      -82.8622393
+    ]
+  },
+  "addr::all all ky": {
+    "formatted": "Cream Alley Road, Levee, KY 40353",
+    "latlon": [
+      37.9657018,
+      -83.9162341
+    ]
+  },
+  "addr::cookeville cookeville tn 38501": {
+    "formatted": "",
+    "latlon": [
+      36.182287,
+      -85.5169419
+    ]
+  },
+  "addr::sturgis sturgis ky 42459": {
+    "formatted": "Main Street, Sturgis, KY 42459",
+    "latlon": [
+      37.544893,
+      -87.9844019
+    ]
+  },
+  "addr::embassy suites by hilton lexington/uk coldstream 1801 newtown pike lexington ky, lexington, ky": null,
+  "addr::lexington lexington oh": {
+    "formatted": "",
+    "latlon": [
+      40.9620026,
+      -81.1045416
+    ]
+  },
+  "addr::twisted torch harley-davidson edinburgh in 46124": null,
+  "addr::location tba indianapolis in 46205": null,
+  "addr::fairgrounds &amp; event center of montgomery county dayton, oh, dayton oh": null,
+  "2812 Fishinger Rd, Upper Arlington, OH 43221": {
+    "lat": "40.0306918",
+    "lon": "-83.0910569"
+  },
+  "395 Paroquet Springs Drive, Shepherdsville, KY 40165": {
+    "lat": "37.9856924",
+    "lon": "-85.7043241"
+  },
+  "120 Fairground Rd., Xenia, OH 45385": {
+    "lat": "39.6993516",
+    "lon": "-83.9388437"
+  },
+  "1202 E 38th Street, Indianapolis, IN 46205": {
+    "lat": "39.8299866",
+    "lon": "-86.1298816"
+  },
+  "651 E 17th Ave, Columbus, OH 43085": {
+    "lat": "40.0008813",
+    "lon": "-82.9903924"
+  },
+  "964 Clermont Rd, Shepherdsville, KY 40165": null,
+  "SingerHobbies - 2076 Burton Ln, Martinsville, IN 46151": null,
+  "937 Phillips Lane, Louisville, KY 40209": {
+    "lat": "38.2008508",
+    "lon": "-85.7458805"
+  },
+  "431 E Main St, Russells Point, OH 43348": {
+    "lat": "40.4699164",
+    "lon": "-83.8896238"
+  },
+  "4051 Indian Ripple Road, Beavercreek, OH 45440": {
+    "lat": "39.6952870",
+    "lon": "-84.0872770"
+  },
+  "1608 Hwy 227, Carrollton, KY 41008": null,
+  "299 Camel Barn Rd, Springville, IN 47462": null,
+  "505 Kimberlee A Fast Dr, Bowling Green, KY 42103": null,
+  "8425 Main Street, Waverly, IN 46151": {
+    "lat": "39.5571627",
+    "lon": "-86.2707766"
+  }
 }
