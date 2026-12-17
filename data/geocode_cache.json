@@ -6560,5 +6560,24 @@
   "2301 South 3rd Street, Louisville, KY 40292": {
     "lat": "38.2047309",
     "lon": "-85.7634397"
+  },
+  "37865, USA": {
+    "lat": "35.8677077",
+    "lon": "-83.7548944"
+  },
+  "addr::general butler state resort park 1608 hwy 227 carrollton ky 41008, carrollton, ky": null,
+  "1611 Polaris Pkwy 1611 Polaris Pkwy, Columbus, OH 43085": null,
+  "2076 Burton Ln, Martinsville, IN 46151": {
+    "lat": "39.4070437",
+    "lon": "-86.4372621"
+  },
+  "7143 Southeastern Ave 7143 Southeastern Ave, Wanamaker, IN 46239": null,
+  "Carrollton, KY": {
+    "lat": "38.6808958",
+    "lon": "-85.1793979"
+  },
+  "717 E. 17th Ave, Columbus, OH 43211": {
+    "lat": "40.0029556",
+    "lon": "-82.9913182"
   }
 }

@@ -1,14 +1,10 @@
 {
   "https://www.eventbrite.com/d/oh--cincinnati/car-show/": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.eventbrite.com/e/concours-devou-classic-car-show-in-greater-cincinnati-tickets-1352192045809": {
     "fetched_at_iso": "2026-12-04T02:23:40.596517-05:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/b/oh--colerain/auto-boat-and-air/": {
-    "fetched_at_iso": "2026-06-14T09:00:00.555759-04:00",
     "events": []
   },
   "https://www.americanrallyassociation.org/2026-ara-schedule": {
@@ -16,7 +12,7 @@
     "events": []
   },
   "https://rallynorthamerica.com/drives-events/": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://www.facebook.com/groups/ncrallycross/posts/24327648043598609/": {
@@ -28,11 +24,11 @@
     "events": []
   },
   "https://www.americanrallyassociation.org/": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://www.greatrace.com/": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://www.scca.com/pages/road-rally-national-championship": {
@@ -52,7 +48,7 @@
     ]
   },
   "https://cincyscca.com/road-rally/": {
-    "fetched_at_iso": "2026-10-23T09:04:29.864304-04:00",
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
     "events": []
   },
   "https://www.scca.com/articles/2020187-rallycross-national-championship-heads-west-for-2026-divisional-challenge-brings-feisty-thrills": {
@@ -60,7 +56,7 @@
     "events": []
   },
   "https://www.americanrallyassociation.org/sofr": {
-    "fetched_at_iso": "2026-12-11T02:12:49.111952-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://www.americanrallyassociation.org/post/american-rally-association-announces-2026-schedule": {
@@ -68,15 +64,15 @@
     "events": []
   },
   "https://www.americanrallyassociation.org/live": {
-    "fetched_at_iso": "2026-12-11T02:12:49.111952-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://www.dynastyautoevents.com/": {
-    "fetched_at_iso": "2026-12-10T06:31:15.883914-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:51.640345-05:00",
     "events": []
   },
   "https://www.therechargerally.com/": {
-    "fetched_at_iso": "2026-10-29T08:30:09.160231-04:00",
+    "fetched_at_iso": "2026-12-17T07:30:51.640345-05:00",
     "events": []
   },
   "https://www.dynastyautoevents.com/event-tickets": {
@@ -101,10 +97,6 @@
   },
   "https://gravityrally.com/pages/2026-cancer-awareness-rally": {
     "fetched_at_iso": "2026-10-29T08:30:09.160231-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/car-show/?page=2": {
-    "fetched_at_iso": "2026-06-14T09:00:00.555759-04:00",
     "events": []
   },
   "https://www.meetup.com/daytonhikers/": {
@@ -169,11 +161,11 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/classic-car-show/": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ky--louisville/car-show/": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/in--indianapolis/car-shows/": {
@@ -193,7 +185,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/ohio-valley": {
-    "fetched_at_iso": "2026-12-11T02:13:09.367025-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?loc=Louisville&country=US&lat=38.20&lng=-85.74&radius=180": {
@@ -201,11 +193,11 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/indianapolis": {
-    "fetched_at_iso": "2026-12-10T06:31:19.616438-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/central-kentucky": {
-    "fetched_at_iso": "2026-12-10T06:31:19.616438-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?country=US&radius=180&lat=39.25&lng=-84.38&loc=Cincinnati&page=2": {
@@ -213,7 +205,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/northwestern-ohio": {
-    "fetched_at_iso": "2026-09-17T15:57:22.900044-04:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/western-ohio": {
@@ -221,7 +213,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/venues/mid-ohio-sports-car-course-lexington-oh": {
-    "fetched_at_iso": "2026-12-11T02:13:09.367025-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.scca.com/events/2005350-kentucky-region-autocross-test-and-tune-points-event-1-ncm-motorsports-park": {
@@ -253,7 +245,7 @@
     ]
   },
   "https://www.scca.com/events/1998559-western-ohio-region-points-event-1-autocross-event-kil-kare-raceway": {
-    "fetched_at_iso": "2026-12-04T02:23:45.187371-05:00",
+    "fetched_at_iso": "2026-12-17T07:31:15.172548-05:00",
     "events": []
   },
   "https://www.scca.com/events/1998988-ohio-valley-rallycross-points-events-4-and-5-ross-county-fairgrounds": {
@@ -272,25 +264,9 @@
     "fetched_at_iso": "2026-08-18T07:26:49.326890-04:00",
     "events": []
   },
-  "https://sneakattackrally.com/ARA/entryList.html?rally=rallycolorado": {
-    "fetched_at_iso": "2026-06-19T10:13:57.756555-04:00",
-    "events": []
-  },
   "https://www.motorsportreg.com/": {
     "fetched_at_iso": "2026-09-17T09:35:47.850789-04:00",
     "events": []
-  },
-  "https://www.scca.com/events/2008607-indianapolis-scca-rallycross-event-2-badlands-off-road-park": {
-    "fetched_at_iso": "2026-06-19T10:18:50.010345-04:00",
-    "events": [
-      {
-        "title": "CANCELED - Indianapolis, SCCA RallyCross Event #2 @ Badlands Off Road Park",
-        "start_iso": "2025-11-09T01:00:00-05:00",
-        "end_iso": "2025-11-10T00:59:59-05:00",
-        "location": "",
-        "url": "https://www.scca.com/events/2008607-indianapolis-scca-rallycross-event-2-badlands-off-road-park"
-      }
-    ]
   },
   "https://americancollectors.com/articles/classic-car-shows-in-the-u-s-for-2026/": {
     "fetched_at_iso": "2026-10-01T12:30:42.806349-04:00",
@@ -309,7 +285,7 @@
     ]
   },
   "https://www.eventbrite.com/e/2026-exp-cincinnati-regional-rally-tickets-1982206928282": {
-    "fetched_at_iso": "2026-12-11T02:12:07.167814-05:00",
+    "fetched_at_iso": "2026-12-17T07:29:57.912049-05:00",
     "events": []
   },
   "https://www.instagram.com/reel/DU_0rq_DBhC/": {
@@ -333,7 +309,7 @@
     ]
   },
   "https://www.motorsportreg.com/orgs/scca/cincinnati": {
-    "fetched_at_iso": "2026-12-11T02:13:09.367025-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/kentucky": {
@@ -458,7 +434,7 @@
     "events": []
   },
   "https://rallynorthamerica.com/": {
-    "fetched_at_iso": "2026-10-22T23:03:07.886184-04:00",
+    "fetched_at_iso": "2026-12-17T07:30:51.640345-05:00",
     "events": []
   },
   "https://www.meetup.com/cincinnatibackpackers/": {
@@ -503,10 +479,6 @@
     "fetched_at_iso": "2026-06-21T09:04:40.337262-04:00",
     "events": []
   },
-  "https://www.eventbrite.com/d/oh--batavia/car-show/": {
-    "fetched_at_iso": "2026-06-19T10:13:01.985176-04:00",
-    "events": []
-  },
   "https://www.eventbrite.com/d/in--indianapolis/car-show/": {
     "fetched_at_iso": "2026-10-01T12:31:15.500575-04:00",
     "events": []
@@ -519,58 +491,13 @@
     "fetched_at_iso": "2026-07-21T08:25:45.412419-04:00",
     "events": []
   },
-  "https://www.meetup.com/de-de/sass-serious-about-social-stuff-30s-50s-day-cin-noky/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "Red River Gorge Hiking / Camping",
-        "start_iso": "2026-06-12T15:00:00-04:00",
-        "end_iso": "2026-06-14T17:00:00-04:00",
-        "location": "Callies Lake And Campground in Red River Gorge 5515 Campton Rd, Stanton, KY Stanton KY",
-        "url": "https://www.meetup.com/de-DE/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/313946762/"
-      },
-      {
-        "title": "RECESS: Slow Pitch Coed Softball SaSS Vs. SaSS",
-        "start_iso": "2026-06-14T14:00:00-04:00",
-        "end_iso": "2026-06-14T16:00:00-04:00",
-        "location": "Owl’s Nest Park 1961 Madison Rd, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/de-DE/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314836993/"
-      },
-      {
-        "title": "Sand Volleyball at Francis Park",
-        "start_iso": "2026-06-16T18:00:00-04:00",
-        "end_iso": "2026-06-16T20:00:00-04:00",
-        "location": "Francis RecreAcres 11982 Conrey Road, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/de-DE/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314882177/"
-      },
-      {
-        "title": "RECESS: Soccer or Futbol",
-        "start_iso": "2026-06-17T18:00:00-04:00",
-        "end_iso": "2026-06-17T20:00:00-04:00",
-        "location": "Four Seasons Marina 4609 Kellogg Ave, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/de-DE/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314894114/"
-      }
-    ]
-  },
   "https://www.americanrallyassociation.org/boone-forest-rally": {
-    "fetched_at_iso": "2026-12-11T02:12:49.111952-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://www.scca.com/pages/i-want-to-rallycross": {
     "fetched_at_iso": "2026-10-23T09:05:05.785703-04:00",
     "events": []
-  },
-  "https://www.scca.com/events/2001480-ohio-valley-region-rallycross-pe-3-joe-s-speedway": {
-    "fetched_at_iso": "2026-06-19T10:18:50.010345-04:00",
-    "events": [
-      {
-        "title": "Ohio Valley Region RallyCross PE#3 @ Joe's Speedway",
-        "start_iso": "2022-07-16T01:00:00-04:00",
-        "end_iso": "2022-07-17T00:59:59-04:00",
-        "location": "",
-        "url": "https://www.scca.com/events/2001480-ohio-valley-region-rallycross-pe-3-joe-s-speedway"
-      }
-    ]
   },
   "https://www.scca.com/pages/rallycross-national-tour": {
     "fetched_at_iso": "2026-11-12T07:12:12.593215-05:00",
@@ -674,7 +601,7 @@
     "events": []
   },
   "https://www.eventbrite.com/e/concours-devou-classic-car-show-in-greater-cincinnati-tickets-1987276963895": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.meetup.com/techlife-cincinnati/events/lrjgqtyjcgblc/": {
@@ -698,11 +625,11 @@
     "events": []
   },
   "https://www.thscc.com/programs/rallycross": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?country=US&radius=180&lat=39.89&lng=-82.94&loc=Columbus&page=4": {
-    "fetched_at_iso": "2026-12-10T06:31:19.616438-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/expos/": {
@@ -730,28 +657,12 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/neohio": {
-    "fetched_at_iso": "2026-12-11T02:13:09.367025-05:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--powell/classic-car-show-this-weekend/": {
-    "fetched_at_iso": "2026-06-14T09:03:49.170765-04:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.scca.com/events": {
     "fetched_at_iso": "2026-09-17T11:14:13.548593-04:00",
     "events": []
-  },
-  "https://www.scca.com/events/1998958-ohio-valley-region-scca-autocross-2021-points-event-2-fortress": {
-    "fetched_at_iso": "2026-06-19T10:18:50.010345-04:00",
-    "events": [
-      {
-        "title": "Ohio Valley Region SCCA Autocross 2021 - Points Event 2 @ Fortress",
-        "start_iso": "2021-05-30T01:00:00-04:00",
-        "end_iso": "2021-05-31T00:59:59-04:00",
-        "location": "",
-        "url": "https://www.scca.com/events/1998958-ohio-valley-region-scca-autocross-2021-points-event-2-fortress"
-      }
-    ]
   },
   "https://en.wikipedia.org/wiki/Cincinnati": {
     "fetched_at_iso": "2026-07-02T08:59:08.537519-04:00",
@@ -921,18 +832,6 @@
     "fetched_at_iso": "2026-06-21T09:06:22.127852-04:00",
     "events": []
   },
-  "https://downtowncincinnati.com/": {
-    "fetched_at_iso": "2026-06-16T11:51:48.650078-04:00",
-    "events": [
-      {
-        "title": "Discover Downtown Cincinnati - Downtown Cincinnati",
-        "start_iso": "2025-06-28T00:00:00-04:00",
-        "end_iso": "2025-06-28T02:00:00-04:00",
-        "location": "Cincinnati",
-        "url": "https://downtowncincinnati.com/"
-      }
-    ]
-  },
   "https://realestate.usnews.com/places/ohio/cincinnati": {
     "fetched_at_iso": "2026-06-28T08:18:49.177839-04:00",
     "events": []
@@ -957,12 +856,8 @@
     "fetched_at_iso": "2026-07-02T09:00:03.883099-04:00",
     "events": []
   },
-  "https://www.autotrader.com/cars-for-sale/new-cars/cincinnati-oh": {
-    "fetched_at_iso": "2026-06-16T11:53:24.633906-04:00",
-    "events": []
-  },
   "https://www.motorsportreg.com/events/buckeye-bmw-cca-mid-ohio-hpde-2026-sports-car-course-driving-events-090599": {
-    "fetched_at_iso": "2026-12-10T06:31:19.616438-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": [
       {
         "title": "Buckeye BMW CCA Mid Ohio HPDE 2026",
@@ -1022,7 +917,7 @@
     "events": []
   },
   "https://cincyscca.com/rallycross/2026-rallycross-schedule-and-results/": {
-    "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
     "events": []
   },
   "https://www.scca.com/events/2009926-2026-appalachian-triangle-rallycross-event-2-appalachian-overland-triangle": {
@@ -1038,7 +933,7 @@
     ]
   },
   "https://sneakattackrally.com/ARA/entryList.html?ohio": {
-    "fetched_at_iso": "2026-12-10T06:31:10.875490-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://thscc.com/": {
@@ -1046,7 +941,7 @@
     "events": []
   },
   "https://www.facebook.com/groups/ncrallycross/": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://24hoursoflemons.com/lemons-rally/": {
@@ -1054,15 +949,11 @@
     "events": []
   },
   "https://www.youtube.com/watch?v=W0nh0kaDJjo": {
-    "fetched_at_iso": "2026-12-11T02:12:11.914205-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
     "events": []
   },
   "https://www.sandblastrally.com/": {
     "fetched_at_iso": "2026-09-17T15:56:50.940828-04:00",
-    "events": []
-  },
-  "https://en.wikipedia.org/wiki/Car": {
-    "fetched_at_iso": "2026-06-16T11:53:24.633906-04:00",
     "events": []
   },
   "https://www.edmunds.com/used-cars-cincinnati-oh/": {
@@ -1107,10 +998,6 @@
   },
   "https://www.facebook.com/ohiouniversitysouthern/": {
     "fetched_at_iso": "2026-06-26T09:12:15.438560-04:00",
-    "events": []
-  },
-  "https://www.thecarconnection.com/": {
-    "fetched_at_iso": "2026-06-16T11:53:24.633906-04:00",
     "events": []
   },
   "https://www.scca.com/events/1994206-central-kentucky-summer-autocross-at-the-pad-lfucg": {
@@ -1206,20 +1093,8 @@
     "fetched_at_iso": "2026-08-20T08:55:55.743007-04:00",
     "events": []
   },
-  "https://rally1.rallydev.com/": {
-    "fetched_at_iso": "2026-06-16T11:52:37.230562-04:00",
-    "events": []
-  },
-  "https://drscca.org/solo/": {
-    "fetched_at_iso": "2026-06-16T11:54:10.993745-04:00",
-    "events": []
-  },
   "https://x.com/CityOfCincy?lang=en": {
     "fetched_at_iso": "2026-06-21T09:04:44.750931-04:00",
-    "events": []
-  },
-  "https://www.grid.life/": {
-    "fetched_at_iso": "2026-06-19T10:14:10.651501-04:00",
     "events": []
   },
   "https://cincyautomall.com/": {
@@ -1235,30 +1110,6 @@
         "end_iso": "2026-07-20T21:00:00-04:00",
         "location": "",
         "url": "https://www.meetup.com/queencitysocialclub/events/315669814/"
-      }
-    ]
-  },
-  "https://www.meetup.com/writers-884/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "The Vulcanized Rubber Critique Meeting",
-        "start_iso": "2026-06-15T19:00:00-04:00",
-        "end_iso": "2026-06-15T21:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/writers-884/events/315202661/"
-      }
-    ]
-  },
-  "https://www.meetup.com/sierraoutings/events/315154547/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "Bike and Brunch",
-        "start_iso": "2026-06-13T09:00:00-04:00",
-        "end_iso": "2026-06-13T12:00:00-04:00",
-        "location": "Miami Riverview Park 587 Branch Hill-Loveland Rd, Loveland, OH Loveland OH",
-        "url": "https://www.meetup.com/sierraoutings/events/315154547/"
       }
     ]
   },
@@ -1281,158 +1132,6 @@
       }
     ]
   },
-  "https://www.meetup.com/topics/celiacdisease/us/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "Chronic Illness Board Games Meetup",
-        "start_iso": "2026-06-14T16:00:00-04:00",
-        "end_iso": "2026-06-14T17:30:00-04:00",
-        "location": "Brigadier General Charles E. McGee Library 900 Wayne Ave., Silver Spring, MD 20910 Silver Spring MD 20910",
-        "url": "https://www.meetup.com/running-on-empty-nova-chronic-illness-meetup/events/315036609/"
-      },
-      {
-        "title": "Meet us for an Egyptian lunch at Fava Pot Falls Church",
-        "start_iso": "2026-06-14T12:30:00-04:00",
-        "end_iso": "2026-06-14T15:30:00-04:00",
-        "location": "Fava Pot 7393 D Lee Highway, falls church, VA 22042 falls church VA 22042",
-        "url": "https://www.meetup.com/global-food-and-culture/events/314881227/"
-      },
-      {
-        "title": "Barcelona Grand Prix",
-        "start_iso": "2026-06-14T09:00:00-04:00",
-        "end_iso": "2026-06-14T11:00:00-04:00",
-        "location": "PJ's Coffee 6220 N. Kings Hwy, Alexandria, VA 22303 Alexandria VA 22303",
-        "url": "https://www.meetup.com/f1-pit-lane/events/313775251/"
-      },
-      {
-        "title": "ASL Brunch on Sundays in Greenbelt",
-        "start_iso": "2026-06-14T10:30:00-04:00",
-        "end_iso": "2026-06-14T12:00:00-04:00",
-        "location": "The New Deal Cafe 113 Centerway / Roosevelt Center, Greenbelt, MD Greenbelt MD",
-        "url": "https://www.meetup.com/aslbridge/events/315232844/"
-      },
-      {
-        "title": "Designer Duels at the Board Room",
-        "start_iso": "2026-06-14T12:00:00-04:00",
-        "end_iso": "2026-06-14T15:00:00-04:00",
-        "location": "Board Room 1737 Connecticut Ave NW, Washington, DC 20009, Washington, DC Washington DC",
-        "url": "https://www.meetup.com/dmv-duelist-circle/events/315063795/"
-      },
-      {
-        "title": "VSDC Restaurant Visit: Sunflower Vegetarian Restaurant, Vienna, VA",
-        "start_iso": "2026-06-14T16:30:00-04:00",
-        "end_iso": "2026-06-14T18:30:00-04:00",
-        "location": "2531 Chain Bridge Rd 2531 Chain Bridge Rd, Vienna, VA 22181 Vienna VA 22181",
-        "url": "https://www.meetup.com/vegan-dc-md-va/events/315053636/"
-      },
-      {
-        "title": "Monthly Culinary Experience. Moroccan Dinner",
-        "start_iso": "2026-06-14T17:00:00-04:00",
-        "end_iso": "2026-06-14T18:30:00-04:00",
-        "location": "Fettoosh Restaurant 5100 Wilson Blvd, Arlington, VA 22205 Arlington VA 22205",
-        "url": "https://www.meetup.com/social-sips-bites-mclean-edition/events/314500716/"
-      },
-      {
-        "title": "Social Sips & Bites | Sunday Walk Series Begins!",
-        "start_iso": "2026-06-14T10:00:00-04:00",
-        "end_iso": "2026-06-14T12:00:00-04:00",
-        "location": "In front of Ourisman Honda 4800 Bethesda Avenue, Bethesda, MD 20814 Bethesda MD 20814",
-        "url": "https://www.meetup.com/social-sips-bites-mclean-edition/events/315009692/"
-      },
-      {
-        "title": "MMOA monthly meeting",
-        "start_iso": "2026-06-14T12:00:00-04:00",
-        "end_iso": "2026-06-14T14:00:00-04:00",
-        "location": "Holy Cross Hospital 1500 Forest Glen Road, Silver Spring, MD 20910 Silver Spring MD 20910",
-        "url": "https://www.meetup.com/metro-maryland-ostomy-association-mmoa/events/314248944/"
-      },
-      {
-        "title": "Pro-Animal Meetup",
-        "start_iso": "2026-06-14T13:00:00-04:00",
-        "end_iso": "2026-06-14T15:00:00-04:00",
-        "location": "Workshop House 1717 15th st NW, Washington, DC 20009 Washington DC 20009",
-        "url": "https://www.meetup.com/pro-animal-meetup-group/events/314695845/"
-      },
-      {
-        "title": "Foam X Feathers: Sunset Rooftop Rave",
-        "start_iso": "2026-06-14T16:00:00-04:00",
-        "end_iso": "2026-06-14T20:00:00-04:00",
-        "location": "Flash Nightclub 645 Florida Avenue NW, Washington, DC Washington DC",
-        "url": "https://www.meetup.com/pro-animal-meetup-group/events/315135609/"
-      },
-      {
-        "title": "The Great Washington Loop",
-        "start_iso": "2026-06-14T09:00:00-04:00",
-        "end_iso": "2026-06-14T14:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/outriders-dc-va-md/events/314929022/"
-      },
-      {
-        "title": "Flag Day Meetup",
-        "start_iso": "2026-06-14T14:00:00-04:00",
-        "end_iso": "2026-06-14T16:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/welovedachshunds/events/314499478/"
-      },
-      {
-        "title": "Hidden Gem: Franciscan Monastery & Gardens",
-        "start_iso": "2026-06-14T12:15:00-04:00",
-        "end_iso": "2026-06-14T16:15:00-04:00",
-        "location": "Franciscan Monastery of the Holy Land in America 1400 Quincy Street Northeast, Washington, DC 20017 Washington DC 20017",
-        "url": "https://www.meetup.com/hiking-and-other-stuff-group/events/315033760/"
-      },
-      {
-        "title": "Community Picnic @ Brookfield Woods",
-        "start_iso": "2026-06-14T13:00:00-04:00",
-        "end_iso": "2026-06-14T15:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/cayr-cnsc/events/314702691/"
-      },
-      {
-        "title": "Chicago Pride Fride 2026",
-        "start_iso": "2026-06-20T12:00:00-04:00",
-        "end_iso": "2026-06-21T21:00:00-04:00",
-        "location": "Center on Halsted 3656 N Halsted St, Chicago, IL 60657 Chicago IL 60657",
-        "url": "https://www.meetup.com/chicago-bisexual-queer-meetup/events/314951207/"
-      },
-      {
-        "title": "Pre-Picnic Walk @ Brookfield Woods",
-        "start_iso": "2026-06-14T12:00:00-04:00",
-        "end_iso": "2026-06-14T13:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/cayr-cnsc/events/315127571/"
-      },
-      {
-        "title": "GETAWAY I - CELEBRATE AMERICA",
-        "start_iso": "2026-06-27T12:30:00-04:00",
-        "end_iso": "2026-06-27T18:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/chicago-fun-club-social-nudist-group/events/314298926/"
-      },
-      {
-        "title": "Japan, Part III - Okonomiyaki @ Gaijin",
-        "start_iso": "2026-06-20T20:00:00-04:00",
-        "end_iso": "2026-06-20T22:00:00-04:00",
-        "location": "Gaijin 950 West Lake St, Chicago, IL 60607 Chicago IL 60607",
-        "url": "https://www.meetup.com/the-international-supper-club-of-chicago/events/314919188/"
-      },
-      {
-        "title": "Naperville Networking Alliance \"A Referral Group'",
-        "start_iso": "2026-06-24T09:00:00-04:00",
-        "end_iso": "2026-06-24T10:30:00-04:00",
-        "location": "1600 Maple Ave, Suite B2 1600 Maple Ave, Suite B2, Lisle, IL 60532 Lisle IL 60532",
-        "url": "https://www.meetup.com/https-www-meetup-com-nna-naperville-chapter-one/events/312767835/"
-      },
-      {
-        "title": "Hawaiian Brunch 🏝 (ethnic-cheap eats)",
-        "start_iso": "2026-06-19T11:15:00-04:00",
-        "end_iso": "2026-06-19T13:15:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/chicago-dining-out/events/314998450/"
-      }
-    ]
-  },
   "https://goldrushrally.com/": {
     "fetched_at_iso": "2026-12-03T06:29:31.030484-05:00",
     "events": []
@@ -1440,111 +1139,6 @@
   "https://www.southernglazers.com/": {
     "fetched_at_iso": "2026-06-23T09:44:03.240866-04:00",
     "events": []
-  },
-  "https://www.eventbrite.com/o/28665156265": {
-    "fetched_at_iso": "2026-06-14T09:03:49.170765-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/cinco-de-mayo-party/?page=48": {
-    "fetched_at_iso": "2026-06-14T09:00:00.555759-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/community--festivals/?page=3": {
-    "fetched_at_iso": "2026-06-14T09:00:00.555759-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/spring-festival/?page=9": {
-    "fetched_at_iso": "2026-06-14T09:00:00.555759-04:00",
-    "events": []
-  },
-  "https://www.meetup.com/find/us--oh--cincinnati/social-activities/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "Wine & Convesation @ Crafts & Vines",
-        "start_iso": "2026-06-20T19:00:00-04:00",
-        "end_iso": "2026-06-20T21:00:00-04:00",
-        "location": "Craft and Vines 642 Main Street Covington, KY 41011, Covington, KY Covington KY",
-        "url": "https://www.meetup.com/wine-conversation/events/315136082/"
-      },
-      {
-        "title": "RECESS: Slow Pitch Coed Softball SaSS Vs. SaSS",
-        "start_iso": "2026-06-14T14:00:00-04:00",
-        "end_iso": "2026-06-14T16:00:00-04:00",
-        "location": "Owl’s Nest Park 1961 Madison Rd, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314836993/"
-      },
-      {
-        "title": "RECESS: Basketball, cornhole and drinks at Ziegler Park & Rosedale Bar in OTR",
-        "start_iso": "2026-06-25T18:00:00-04:00",
-        "end_iso": "2026-06-25T20:00:00-04:00",
-        "location": "Ziegler Park 1322 Sycamore Street, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314894168/"
-      },
-      {
-        "title": "Something to Wine About",
-        "start_iso": "2026-06-27T19:00:00-04:00",
-        "end_iso": "2026-06-27T21:00:00-04:00",
-        "location": "Cincinnati, OH Cincinnati, OH, Cincinnati, Oh Cincinnati Oh",
-        "url": "https://www.meetup.com/black-love-and-friends-cincinnati/events/314819753/"
-      },
-      {
-        "title": "How to erase past painful experiences and regain your happiness",
-        "start_iso": "2026-06-15T20:00:00-04:00",
-        "end_iso": "2026-06-15T22:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/freedomfromanxietyandstress/events/315090806/"
-      },
-      {
-        "title": "Things no one taught us: Financial Literacy",
-        "start_iso": "2026-07-01T18:30:00-04:00",
-        "end_iso": "2026-07-01T20:30:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/awkward-to-awesome-be-yourself-be-confident-find-love/events/315041536/"
-      },
-      {
-        "title": "Your Summer Social Life Starts Here 🍻🎳 🍻 20% Off for NEW Bowlers!",
-        "start_iso": "2026-06-19T19:00:00-04:00",
-        "end_iso": "2026-06-19T21:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/fun-cincinnati-girlfriends/events/314740874/"
-      },
-      {
-        "title": "Pickleball for Beginners at Norwood/Hyde Park!!",
-        "start_iso": "2026-06-14T10:00:00-04:00",
-        "end_iso": "2026-06-14T12:00:00-04:00",
-        "location": "Eastside Recreation Center 3950 Paxton Ave. ,, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/iwantto/events/315148348/"
-      },
-      {
-        "title": "RECESS: Soccer or Futbol",
-        "start_iso": "2026-06-17T18:00:00-04:00",
-        "end_iso": "2026-06-17T20:00:00-04:00",
-        "location": "Four Seasons Marina 4609 Kellogg Ave, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/sass-serious-about-social-stuff-30s-50s-day-cin-noky/events/314894114/"
-      },
-      {
-        "title": "Dating & Relationship Patterns Workshop for Adults",
-        "start_iso": "2026-06-15T20:00:00-04:00",
-        "end_iso": "2026-06-15T22:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/dating-and-relationships-101-meetup-group/events/315073672/"
-      },
-      {
-        "title": "BB Riverboat Brunch!",
-        "start_iso": "2026-06-28T12:00:00-04:00",
-        "end_iso": "2026-06-28T14:00:00-04:00",
-        "location": "B B Riverboats Inc 101 Riverboat Row, Newport, KY Newport KY",
-        "url": "https://www.meetup.com/55-fun-friends/events/314201142/"
-      },
-      {
-        "title": "Dating and Romance",
-        "start_iso": "2026-06-15T19:00:00-04:00",
-        "end_iso": "2026-06-15T21:00:00-04:00",
-        "location": "",
-        "url": "https://www.meetup.com/datingandromance/events/315130144/"
-      }
-    ]
   },
   "https://www.meetup.com/find/us--oh--cincinnati/": {
     "fetched_at_iso": "2026-06-23T09:43:04.950754-04:00",
@@ -1901,43 +1495,6 @@
       }
     ]
   },
-  "https://www.meetup.com/es-ES/i-d-be-game-for-that/": {
-    "fetched_at_iso": "2026-06-14T09:00:16.825734-04:00",
-    "events": [
-      {
-        "title": "Trivia & a Movie in the Park",
-        "start_iso": "2026-06-16T19:00:00-04:00",
-        "end_iso": "2026-06-16T22:30:00-04:00",
-        "location": "Washington Park race, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/es-ES/i-d-be-game-for-that/events/315206595/"
-      },
-      {
-        "title": "Euchre Wednesday ($10 Buy-in)",
-        "start_iso": "2026-06-17T18:15:00-04:00",
-        "end_iso": "2026-06-17T21:15:00-04:00",
-        "location": "Wiedemann’s Fine Beer, Brewery & Pub 4811 Vine St, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/es-ES/i-d-be-game-for-that/events/315212066/"
-      },
-      {
-        "title": "Trivia & a Movie in the Park",
-        "start_iso": "2026-06-23T19:00:00-04:00",
-        "end_iso": "2026-06-23T22:30:00-04:00",
-        "location": "Washington Park race, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/es-ES/i-d-be-game-for-that/events/hznvxtyjcjbfc/"
-      },
-      {
-        "title": "Trivia & a Movie in the Park",
-        "start_iso": "2026-06-30T19:00:00-04:00",
-        "end_iso": "2026-06-30T22:30:00-04:00",
-        "location": "Washington Park race, Cincinnati, OH Cincinnati OH",
-        "url": "https://www.meetup.com/es-ES/i-d-be-game-for-that/events/315205526/"
-      }
-    ]
-  },
-  "https://www.facebook.com/WCPO9/videos/cincinnati-drivers-face-a-summer-packed-with-road-closures-tied-to-the-brent-spe/996466083033484/": {
-    "fetched_at_iso": "2026-06-14T09:01:09.152711-04:00",
-    "events": []
-  },
   "https://www.networx.com/c.road-works-asphalt1": {
     "fetched_at_iso": "2026-06-23T09:43:46.739422-04:00",
     "events": []
@@ -1946,52 +1503,8 @@
     "fetched_at_iso": "2026-12-10T06:31:10.875490-05:00",
     "events": []
   },
-  "https://www.eventbrite.com/d/oh--cincinnati/car-show/?page=33": {
-    "fetched_at_iso": "2026-06-14T09:03:49.170765-04:00",
-    "events": []
-  },
-  "https://www.motorsportreg.com/events/northern-oh-bmw-cca-mid-ohio-hpde-club-race-sports-car-course-422332": {
-    "fetched_at_iso": "2026-06-14T09:04:09.270810-04:00",
-    "events": []
-  },
-  "https://dictionary.cambridge.org/us/dictionary/english/southern": {
-    "fetched_at_iso": "2026-06-16T11:53:02.674881-04:00",
-    "events": []
-  },
   "https://www.visitcincy.com/restaurants/by-cuisine/american/southern/": {
     "fetched_at_iso": "2026-07-02T08:59:45.289723-04:00",
-    "events": []
-  },
-  "https://www.merriam-webster.com/dictionary/southern": {
-    "fetched_at_iso": "2026-06-16T11:53:02.674881-04:00",
-    "events": []
-  },
-  "https://www.rallyhouse.com/?srsltid=AfmBOorwZ_Ly4NMATiHUZUUJmVb0zt4kFvejR-CZfZyIl-6MSvJzGU5A": {
-    "fetched_at_iso": "2026-06-16T11:53:14.605390-04:00",
-    "events": []
-  },
-  "https://rally.co/?srsltid=AfmBOoqVaoK1aXiwnM34nPQwvXW-8_W5N3DtoAFzczwN4Fovqear0TiQ": {
-    "fetched_at_iso": "2026-06-16T11:53:14.605390-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/youth-conference/?page=40": {
-    "fetched_at_iso": "2026-06-19T10:13:01.985176-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/ky--newport/labor-day-weekend/": {
-    "fetched_at_iso": "2026-06-19T10:13:01.985176-04:00",
-    "events": []
-  },
-  "https://www.eventbrite.com/d/oh--cincinnati/veterans/": {
-    "fetched_at_iso": "2026-06-19T10:13:01.985176-04:00",
-    "events": []
-  },
-  "https://www.rallyhouse.com/?srsltid=AfmBOoorHmmZcul6ysr8SFlXD3PCRp8ZW1lqVtV9K3kA0ikIGsCJYk0L": {
-    "fetched_at_iso": "2026-06-19T10:13:31.312354-04:00",
-    "events": []
-  },
-  "https://rally.co/?srsltid=AfmBOopQPqrWaYrvo5nGRh3m4sinkuuVhBq3v2sxodvEBmqCfjQn7r4P": {
-    "fetched_at_iso": "2026-06-19T10:13:31.312354-04:00",
     "events": []
   },
   "https://www.americanrallyassociation.org/post/quintero-takes-first-win-as-block-assumes-championship-lead-at-southern-ohio-forest-rally": {
@@ -3993,7 +3506,7 @@
     }
   },
   "verify::https://kingoftheroads.events/": {
-    "checked_at_iso": "2026-12-10T06:32:45.819760-05:00",
+    "checked_at_iso": "2026-12-17T07:36:02.403247-05:00",
     "result": null
   },
   "verify::https://facebook.com/events/s/renegades-up-car-truck-bike-cr/2869461123391324/": {
@@ -4120,7 +3633,7 @@
     }
   },
   "verify::https://p147-caldav.icloud.com/published/2/MjAyOTg3MDYzMDYyMDI5OBf9ajX0FwLfmy7tt5VOuuB3qsUCkmTmEXtFYEkUfJhPbL01ZnaiaS-7j1aRwxpLpv3Uusg0k-ywiw3A3H9vbBk": {
-    "checked_at_iso": "2026-12-10T06:32:37.435553-05:00",
+    "checked_at_iso": "2026-12-17T07:31:21.112970-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/cincinnati-cars-and-coffee-3/2026-07-04/": {
@@ -4572,7 +4085,7 @@
     "result": null
   },
   "verify::https://rallynorthamerica.com/rally-events/": {
-    "checked_at_iso": "2026-12-10T06:32:46.176891-05:00",
+    "checked_at_iso": "2026-12-17T07:36:22.018741-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/destination-cars-and-coffee/2026-07-11/": {
@@ -4620,7 +4133,7 @@
     "result": null
   },
   "verify::https://same as above": {
-    "checked_at_iso": "2026-12-10T06:32:45.454638-05:00",
+    "checked_at_iso": "2026-12-17T07:36:01.977059-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/acky-cars-and-coffee/2026-07-12/": {
@@ -4989,7 +4502,7 @@
     "result": null
   },
   "verify::https://—": {
-    "checked_at_iso": "2026-12-10T06:32:47.003967-05:00",
+    "checked_at_iso": "2026-12-17T07:36:42.084174-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/columbus-cars-coffee-fridays/2026-07-24/": {
@@ -5235,7 +4748,7 @@
     "result": null
   },
   "verify::https://www.therechargerally.com/": {
-    "checked_at_iso": "2026-12-10T06:32:47.044294-05:00",
+    "checked_at_iso": "2026-12-17T07:36:42.094757-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/wheels-whoppers-2/2026-07-31/": {
@@ -6743,7 +6256,7 @@
     }
   },
   "verify::https://cincyscca.com/rally-cross/": {
-    "checked_at_iso": "2026-12-10T06:32:44.042685-05:00",
+    "checked_at_iso": "2026-12-17T07:35:22.121879-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/event/tommy-and-da-fam-cruise-in/2026-09-01/": {
@@ -9589,15 +9102,15 @@
     "result": null
   },
   "verify::https://www.scca.com/pages/road-rally": {
-    "checked_at_iso": "2026-12-10T06:32:40.345197-05:00",
+    "checked_at_iso": "2026-12-17T07:33:01.478438-05:00",
     "result": null
   },
   "verify::https://corsarally.com/": {
-    "checked_at_iso": "2026-12-10T06:32:42.143825-05:00",
+    "checked_at_iso": "2026-12-17T07:34:21.514517-05:00",
     "result": null
   },
   "verify::https://www.americanrallyassociation.org/sofr": {
-    "checked_at_iso": "2026-12-10T06:32:44.751495-05:00",
+    "checked_at_iso": "2026-12-17T07:35:25.363806-05:00",
     "result": null
   },
   "https://www.subaru.com/motorsports.html": {
@@ -9621,7 +9134,7 @@
     "events": []
   },
   "https://www.therechargerally.com/rechargerallynine": {
-    "fetched_at_iso": "2026-12-10T06:31:15.883914-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:51.640345-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=18": {
@@ -10355,7 +9868,7 @@
     "events": []
   },
   "https://www.motorsportreg.com/orgs/scca/columbus-sports-car-club": {
-    "fetched_at_iso": "2026-12-10T06:31:19.616438-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:56.297541-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/rally/": {
@@ -10468,7 +9981,7 @@
     }
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=11": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/car-show-today/?page=5": {
@@ -13060,30 +12573,12 @@
     "events": []
   },
   "verify::https://carsandcoffeeevents.com/events/friday-nights-beavercreek-cruise-in-at-the-vineyard-church": {
-    "checked_at_iso": "2026-12-10T06:32:43.701742-05:00",
-    "result": {
-      "title": "Friday Nights Beavercreek Cruise-In At The Vineyard Church",
-      "start_iso": "2027-06-04T16:00:00-04:00",
-      "end_iso": "2027-06-04T20:00:00-04:00",
-      "location": "4051 Indian Ripple Road 4051 Indian Ripple Road Beavercreek OH 45440",
-      "address": "4051 Indian Ripple Road, Beavercreek, OH 45440",
-      "description": "The Vineyard Church will host the Friday Nights Beavercreek Cruise-In starting at 4 PM. The event features classic cars and hot rods, along with food and socializing opportunities.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:21.896694-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/kb-octane-presents-rip-rap-friday-night-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:43.736534-05:00",
-    "result": {
-      "title": "KB Octane Presents: Rip Rap Friday Night Cruise-In",
-      "start_iso": "2027-06-04T19:00:00-04:00",
-      "end_iso": "2027-06-04T19:00:00-04:00",
-      "location": "Rip Rap Roadhouse 6024 Rip Rap Rd Dayton OH 45401",
-      "address": "6024 Rip Rap Rd, Dayton, OH 45401",
-      "description": "KB Octane hosts Rip Rap Friday Night Cruise-In every Friday from 7 PM to 10 PM at Rip Rap Roadhouse. The event features food from Shake Shack, various vendors, and a display of cars.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:21.897075-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/wheels-whoppers": {
     "checked_at_iso": "2026-10-15T09:47:21.817583-04:00",
@@ -13094,17 +12589,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mcdonalds-sellersburg-2026-summer-car-show-schedule": {
-    "checked_at_iso": "2026-12-10T06:32:40.518712-05:00",
-    "result": {
-      "title": "McDonald’s Sellersburg 2026 Summer Car Shows",
-      "start_iso": "2027-04-02T18:00:00-04:00",
-      "end_iso": "2027-04-02T18:00:00-04:00",
-      "location": "McDonald’s Sellersburg IN 47172",
-      "address": "",
-      "description": "The McDonald’s in Sellersburg will host a summer car show on the first Friday of each month from April to October. The events will begin at 6 p.m. each evening. Attendance is free. Participants can expect music, food, door prizes, and the opportunity to connect with friends.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:21.313484-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/southern-indiana-cars-coffee": {
     "checked_at_iso": "2026-09-03T23:42:06.426700-04:00",
@@ -13293,7 +12779,7 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/tommy-and-da-fam-cruise-in": {
-    "checked_at_iso": "2026-12-04T02:24:11.045522-05:00",
+    "checked_at_iso": "2026-12-17T07:34:42.246344-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2026-09-09": {
@@ -13336,11 +12822,11 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/djs-cruise-in-night": {
-    "checked_at_iso": "2026-12-04T02:24:11.046300-05:00",
+    "checked_at_iso": "2026-12-17T07:35:01.697296-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/warehouse-wednesdays": {
-    "checked_at_iso": "2026-12-04T02:24:11.047180-05:00",
+    "checked_at_iso": "2026-12-17T07:35:01.677331-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/daredevil-brewing-co-speedway-cruise-in-2026-09-09": {
@@ -13370,34 +12856,16 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/premier-car-truck-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:43.320650-05:00",
-    "result": {
-      "title": "Premier Car & Truck Cruise-In",
-      "start_iso": "2027-06-03T16:00:00-04:00",
-      "end_iso": "2027-06-03T16:00:00-04:00",
-      "location": "PREMIER Classic Auto Restoration 251 Eastwood Road Williamsburg OH 45176",
-      "address": "251 Eastwood Road, Williamsburg, OH 45176",
-      "description": "Every Thursday starting May 7, 2026, from 4 PM, the Premier Car & Truck Cruise-In will take place at Premier Classic Auto Restoration. A food truck will be onsite.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:01.876882-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/alexandria-cruise-in-2": {
     "checked_at_iso": "2026-10-22T22:39:21.509573-04:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indiana-cruisers-monthly-cruise-the-square": {
-    "checked_at_iso": "2026-12-10T06:32:40.693832-05:00",
-    "result": {
-      "title": "Indiana Cruisers Monthly Cruise The Square",
-      "start_iso": "2027-04-09T17:00:00-04:00",
-      "end_iso": "2027-04-09T17:00:00-04:00",
-      "location": "Historical Charlestown City Square Charlestown IN 47111",
-      "address": "",
-      "description": "The Indiana Cruisers Monthly Cruise will take place on the second Friday of each month from April through October. The event is open to all vehicles and will feature food trucks and live music on July 10 and August 7. The cruise will start at 5:00 PM in Charlestown, Indiana.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:21.315211-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/jackson-county-gear-grinders-muscle-hustle": {
     "checked_at_iso": "2026-09-03T23:42:08.579888-04:00",
@@ -13426,17 +12894,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/fly-in-drive-in-breakfast": {
-    "checked_at_iso": "2026-12-10T06:32:42.218998-05:00",
-    "result": {
-      "title": "Fly-In / Drive-In Breakfast",
-      "start_iso": "2027-05-08T08:30:00-04:00",
-      "end_iso": "2027-05-08T10:30:00-04:00",
-      "location": "Bardstown Nelson County Airport Bardstown KY 40004",
-      "address": "",
-      "description": "The Fly-In / Drive-In Breakfast takes place on the second Saturday of each month from May through October at Bardstown Nelson County Airport. The event features a Spot Landing Contest, where pilots can land between designated lines. Pilots who successfully complete the landing challenge will eat for free, contingent on staffing availability. The breakfast runs from 8:30 AM to 10:30 AM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:21.774990-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/dallara-cars-coffee-2026-09-12": {
     "checked_at_iso": "2026-09-03T23:42:09.045084-04:00",
@@ -13491,30 +12950,12 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/midnight-motors-auto-club-bi-weekly-meet": {
-    "checked_at_iso": "2026-12-10T06:32:44.016600-05:00",
-    "result": {
-      "title": "Midnight Motors Auto Club Bi Weekly Meet",
-      "start_iso": "2027-06-05T18:00:00-04:00",
-      "end_iso": "2027-06-05T21:00:00-04:00",
-      "location": "Rent-A-Center 674 Eastern Bypass Richmond KY 40475",
-      "address": "674 Eastern Bypass, Richmond, KY 40475",
-      "description": "The Midnight Motors Auto Club will host its bi-weekly meet on April 11, 2026. The event will take place from 6:00 PM to 9:00 PM at Rent-A-Center. Participants are reminded to refrain from revving engines and performing burnouts. Respect for vehicles and the venue is expected.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:21.900111-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/hot-rod-car-show-cruise-in-at-one-more-lounge": {
-    "checked_at_iso": "2026-09-03T23:42:09.312598-04:00",
-    "result": {
-      "title": "Hot Rod & Car Show Cruise-In at One More Lounge",
-      "start_iso": "2026-09-13T12:00:00-04:00",
-      "end_iso": "2026-09-13T12:00:00-04:00",
-      "location": "7143 Southeastern Ave 7143 Southeastern Ave Wanamaker IN 46239",
-      "address": "7143 Southeastern Ave, Wanamaker, IN 46239",
-      "description": "The Hot Rod & Car Show Cruise-In takes place every second Sunday of the month at 12 p.m. at One More Lounge. The event continues until the good times roll.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:45.726597-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/car-cruise-in-and-kit-haymond-concert-2026-09-13": {
     "checked_at_iso": "2026-09-03T23:42:09.370565-04:00",
@@ -13538,30 +12979,12 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/shepherdsville-cruise-in-2": {
-    "checked_at_iso": "2026-12-10T06:32:42.886040-05:00",
-    "result": {
-      "title": "Shepherdsville Cruise-In",
-      "start_iso": "2027-05-21T17:00:00-04:00",
-      "end_iso": "2027-05-21T21:00:00-04:00",
-      "location": "170 W. Joe B Hall Ave 170 W. Joe B Hall Ave Shepherdsville KY 40165",
-      "address": "170 W. Joe B Hall Ave, Shepherdsville, KY 40165",
-      "description": "The Shepherdsville Cruise-In takes place on the 3rd Friday of every month from May to October. The event is scheduled from 5 PM to 9 PM at 170 W. Joe B Hall Ave.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:41.801339-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/austin-dairy-queen-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:41.051742-05:00",
-    "result": {
-      "title": "Austin Dairy Queen Cruise In",
-      "start_iso": "2027-04-16T17:00:00-04:00",
-      "end_iso": "2027-04-16T17:00:00-04:00",
-      "location": "305 N Highway 31 305 N Highway 31 Austin IN 47102",
-      "address": "305 N Highway 31, Austin, IN 47102",
-      "description": "The Austin Dairy Queen will host a Cruise In event on the 3rd Friday of every month from 5 PM until close. The event is scheduled for April to October 2026. Location: Austin Dairy Queen.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:22.046897-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/lawrenceburg-cars-coffee-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:37:54.266160-04:00",
@@ -13592,17 +13015,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/pharaohs-of-kentucky-and-hooters-hooters-car-show": {
-    "checked_at_iso": "2026-12-10T06:32:41.289561-05:00",
-    "result": {
-      "title": "Pharaohs of Kentucky Hooter’s Car Show",
-      "start_iso": "2027-04-18T16:00:00-04:00",
-      "end_iso": "2027-04-18T19:00:00-04:00",
-      "location": "3101 Richmond Road 3101 Richmond Road Lexington KY 40502",
-      "address": "3101 Richmond Road, Lexington, KY 40502",
-      "description": "The Pharaohs of Kentucky Hooter’s Car Show is a monthly event running from April to October. It takes place on the third Sunday of each month from 4:00 PM to 7:00 PM. Participants must pay a $10 entry fee per vehicle. The event features a 50/50 drawing and a variety of door prizes. Five trophies will be awarded. The car show will be held at Hooter’s.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:41.393729-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/bluegrass-outlawz-car-meet-2026-10-03": {
     "checked_at_iso": "2026-10-01T11:22:49.021302-04:00",
@@ -13704,7 +13118,7 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/ohio-river-street-rodders-cruise-in": {
-    "checked_at_iso": "2026-10-01T11:23:29.138579-04:00",
+    "checked_at_iso": "2026-12-17T07:35:41.923769-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/kettering-saturday-night-cruise-in-2026-09-12": {
@@ -13734,17 +13148,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/hillsboro-round-town-cruisers-cruise-nights-2026": {
-    "checked_at_iso": "2026-10-15T06:41:33.129875-04:00",
-    "result": {
-      "title": "Hillsboro Round Town Cruisers Cruise Nights 2026",
-      "start_iso": "2026-10-17T17:00:00-04:00",
-      "end_iso": "2026-10-17T22:00:00-04:00",
-      "location": "DOWNTOWN HILLSBORO OHIO Hillsboro OH 45133",
-      "address": "",
-      "description": "The Hillsboro Round Town Cruisers Cruise Nights will take place in downtown Hillsboro, Ohio, on July 11, 2026. The event celebrates Hillsboro’s history as the cruise capital of southwestern Ohio. Participants are encouraged to bring Classics, Modern Muscle, Hotrods, Ratrods, Lowriders, Trucks, Jeeps, or Bikes for an evening of cruising. The event will start at 5:00 PM and conclude at 10:00 PM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:42.376583-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/saturday-car-cruise-food-truck-concerts-2026-09-12": {
     "checked_at_iso": "2026-09-04T00:05:30.507462-04:00",
@@ -13786,17 +13191,8 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/four-bridges-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:41.451646-05:00",
-    "result": {
-      "title": "Four Bridges Cruise-In",
-      "start_iso": "2027-04-21T17:00:00-04:00",
-      "end_iso": "2027-04-21T19:00:00-04:00",
-      "location": "Four Bridges Country Club 8300 Four Bridges Dr. Liberty Township OH 45044",
-      "address": "8300 Four Bridges Dr., Liberty Township, OH 45044",
-      "description": "The Four Bridges Cruise-In takes place on the third Wednesday of every month from April to October. The event welcomes all cars, trucks, and motorcycles, regardless of year, make, or model. There are no fees, registration, or prizes required. Participants can simply show up. The event is held at the Four Bridges Country Club from 5:00 PM to 7:00 PM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:41.706114-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/luvd-ones-ohio-pony-wagon-day-car-show": {
     "checked_at_iso": "2026-09-04T00:05:30.930886-04:00",
@@ -13824,51 +13220,24 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cincy-cars-coffee-at-liberty-center": {
-    "checked_at_iso": "2026-12-10T06:32:42.663207-05:00",
-    "result": {
-      "title": "Cincy Cars & Coffee @ Liberty Center",
-      "start_iso": "2027-05-15T08:00:00-04:00",
-      "end_iso": "2027-05-15T12:00:00-04:00",
-      "location": "Taylor Parking Garage 7160 Taylor St Liberty Township OH 45069",
-      "address": "7160 Taylor St, Liberty Township, OH 45069",
-      "description": "Join us for our next Cincy Cars & Coffee @ Liberty Center (brought to you by Tri-State Mustang / Ford Club) from 8 am to noon. Just TWO MORE this season! Don’t miss your chance! Hope to see you there! Remaining 2026 Cars & Coffee Dates (Third Saturdays)• September 19, 2026• October 17, 2026",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:41.663442-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/liberty-center-cars-and-coffee-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:14.325666-04:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cars-coffee-in-circleville": {
-    "checked_at_iso": "2026-12-10T06:32:41.098313-05:00",
-    "result": {
-      "title": "Cars & Coffee in Circleville",
-      "start_iso": "2027-04-17T09:00:00-04:00",
-      "end_iso": "2027-04-17T11:00:00-04:00",
-      "location": "209 Lancaster Pike Lancaster Pike Circleville OH 43113",
-      "address": "Lancaster Pike, Circleville, OH 43113",
-      "description": "Cars & Coffee will return for its 2026 season, taking place every third Saturday from April to September. The event invites participants with all makes and models of vehicles. Local coffee vendors will be featured at the gatherings. The events will be held at 209 Lancaster Pike, starting on April 18, 2026. Each event will run from 9:00 AM to 11:00 AM.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:41.338470-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/9lincolns-car-show-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:14.328302-04:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/winchester-cars-coffee": {
-    "checked_at_iso": "2026-12-10T06:32:42.672426-05:00",
-    "result": {
-      "title": "Winchester Cars & Coffee",
-      "start_iso": "2027-05-15T09:00:00-04:00",
-      "end_iso": "2027-05-15T11:00:00-04:00",
-      "location": "NorthBlock Coffee Co 225 W North St Winchester IN 47394",
-      "address": "225 W North St, Winchester, IN 47394",
-      "description": "Join us on the West side of NorthBlock Coffee Co for awesome rides and delicious coffee. Do you have a sweet ride, do you love coffee? Even if you don't, join us anyway!3rd Sat 9 to 11 May through October",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:41.679494-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/caesar-ford-ranger-classic-2026-09-19": {
     "checked_at_iso": "2026-09-17T09:38:34.423196-04:00",
@@ -13879,17 +13248,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mid-ohio-cruisers-2026-car-show": {
-    "checked_at_iso": "2026-12-10T06:32:38.908201-05:00",
-    "result": {
-      "title": "Mid Ohio Cruisers 2026 Car Show",
-      "start_iso": "2027-01-16T17:00:00-05:00",
-      "end_iso": "2027-01-16T19:30:00-05:00",
-      "location": "1575 Cobblestone Way Cobblestone Way Marysville OH 43040",
-      "address": "Cobblestone Way, Marysville, OH 43040",
-      "description": "The MID OHIO CRUISERS will host a car show on the third Saturday of each month from April through October in 2026. Events will take place from 5:00 PM to 7:30 PM, with free registration available from 5:00 PM to 7:30 PM. Awards will be presented after 8:30 PM. Top 15 awards will be given each month, along with a 50/50 raffle, door prizes, dash plaques, and oldies music. The event is located at 1575 Cobblestone Way. The specific dates for the car show are April 18, May 16, June 20, July 18, Aug...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.250469-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/fifth-speak-for-the-unspoken-car-show-2026-09-20": {
     "checked_at_iso": "2026-09-17T09:38:54.517299-04:00",
@@ -13908,17 +13268,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/roundtown-cruisers-free-for-cruisers-and-spectators": {
-    "checked_at_iso": "2026-12-10T06:32:41.786334-05:00",
-    "result": {
-      "title": "Roundtown Cruisers Free For Cruisers And Spectators!",
-      "start_iso": "2027-04-30T17:00:00-04:00",
-      "end_iso": "2027-04-30T20:00:00-04:00",
-      "location": "9511 Tarlton Road Tarlton Road Circleville OH 43113",
-      "address": "Tarlton Road, Circleville, OH 43113",
-      "description": "Roundtown Cruisers will hold a series of events from April to September, running every last Friday of the month. The events take place from 5:00 PM to 8:00 PM at 818 Tarlton Road. Activities include a 50/50 raffle, dash plaques for the first 50 cars at each event, along with food and entertainment.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:01.454277-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/historic-cammack-station-charity-cruise-in-2026-09-25": {
     "checked_at_iso": "2026-09-24T10:22:59.389170-04:00",
@@ -14045,17 +13396,8 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/rpm-performance-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:42.186626-05:00",
-    "result": {
-      "title": "RPM Performance Cruise-In",
-      "start_iso": "2027-05-05T18:00:00-04:00",
-      "end_iso": "2027-05-05T18:00:00-04:00",
-      "location": "RPM Performance 3202 S East Street Indianapolis IN 46201",
-      "address": "3202 S East Street, Indianapolis, IN 46201",
-      "description": "The RPM Performance Cruise-In takes place on the first Wednesday of each month from May to October. Events begin at 6:00 PM. Upcoming dates include June 3rd, July 1st, August 5th, September 2nd, and October 7th. The location for the event is 3202 S East Street.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:21.595460-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/richmond-ky-cars-coffee-2026-10-10": {
     "checked_at_iso": "2026-10-01T11:23:28.842652-04:00",
@@ -14433,8 +13775,17 @@
     "events": []
   },
   "verify::https://www.kyanaswapmeet.com/": {
-    "checked_at_iso": "2026-12-10T06:32:41.053821-05:00",
-    "result": null
+    "checked_at_iso": "2026-12-17T07:33:41.338071-05:00",
+    "result": {
+      "title": "KYANA Swap Meet",
+      "start_iso": "2027-04-17T08:00:00-04:00",
+      "end_iso": "2027-04-18T16:00:00-04:00",
+      "location": "Kentucky Exposition Center 937 Phillips Ln. Louisville KY 40209",
+      "address": "937 Phillips Ln., Louisville, KY 40209",
+      "description": "KYANA Swap Meet April 17-18, 2027 at the Kentucky Exposition Center in Louisville, Kentucky. Shop thousands of antique automobile parts, memorabilia, tools, collectibles, and vendors at the largest indoor auto swap meet in the U.S.",
+      "provider": "schema_org",
+      "confident": true
+    }
   },
   "verify::https://allevents.in/louisville/car-shows": {
     "checked_at_iso": "2026-10-15T09:47:21.820286-04:00",
@@ -14582,7 +13933,7 @@
     ]
   },
   "https://www.meetup.com/vegas-f1-fans/": {
-    "fetched_at_iso": "2026-12-11T02:12:09.827383-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:00.670740-05:00",
     "events": []
   },
   "https://www.meetup.com/nl/topics/whiskey/": {
@@ -14695,7 +14046,7 @@
     ]
   },
   "https://www.eventbrite.com/e/corsaview-car-show-tickets-1998445064986": {
-    "fetched_at_iso": "2026-12-11T02:13:06.994531-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ga--columbus/car-shows/": {
@@ -15488,7 +14839,7 @@
     "events": []
   },
   "https://www.meetup.com/sierraoutings/events/316518800/": {
-    "fetched_at_iso": "2026-12-10T06:30:41.177943-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:00.670740-05:00",
     "events": [
       {
         "title": "Intermediate Backpacking at Cumberland Gap - Pinnacle to White Rocks",
@@ -15620,7 +14971,7 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--columbus/car-show-columbus-ohio/?page=49": {
-    "fetched_at_iso": "2026-12-04T02:23:40.596517-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/events/arpca-mid-ohio-fall-2026-sports-car-course-pca-allegheny-588581": {
@@ -16142,11 +15493,11 @@
     "events": []
   },
   "https://www.scca.com/event/kentucky-region-autocross-2026-fun-event-2/": {
-    "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
+    "fetched_at_iso": "2026-12-17T07:31:15.172548-05:00",
     "events": []
   },
   "https://www.scca.com/motorsports/roadrally/": {
-    "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
     "events": []
   },
   "https://www.scca.com/events/2010733-southern-indiana-region-roadrally-6-the-world-famous-ice-cream-rally-lic-s-deli-ice-cream": {
@@ -16344,11 +15695,11 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/events-in-cincinnati-ohio/": {
-    "fetched_at_iso": "2026-12-11T02:12:07.167814-05:00",
+    "fetched_at_iso": "2026-12-17T07:29:57.912049-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/speed-dating-black-people/?page=3": {
-    "fetched_at_iso": "2026-12-11T02:12:07.167814-05:00",
+    "fetched_at_iso": "2026-12-17T07:29:57.912049-05:00",
     "events": []
   },
   "https://www.meetup.com/sierraoutings/events/317197451/": {
@@ -16675,7 +16026,7 @@
     "events": []
   },
   "https://www.scca.com/motorsports/rallycross/": {
-    "fetched_at_iso": "2026-12-11T02:13:16.390347-05:00",
+    "fetched_at_iso": "2026-12-17T07:31:15.172548-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/classic-car-show/?page=2": {
@@ -16687,64 +16038,28 @@
     "events": []
   },
   "verify::https://carsandcoffeeevents.com/events/world-of-wheels-cincinnati-cavalcade-of-customs": {
-    "checked_at_iso": "2026-12-10T06:32:38.415856-05:00",
-    "result": {
-      "title": "World of Wheels Cincinnati (Cavalcade of Customs)",
-      "start_iso": "2027-01-08T15:00:00-05:00",
-      "end_iso": "2027-01-08T21:00:00-05:00",
-      "location": "First Financial Convention Center 525 Elm St, Cincinnati, OH 45202 Cincinnati OH 45202",
-      "address": "525 Elm St, Cincinnati, OH 45202, Cincinnati, OH 45202",
-      "description": "The 66th annual World of Wheels stop in Cincinnati: an indoor custom car show with hot rods, customs, trucks and motorcycles competing for awards, plus guest appearances.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.326775-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/world-of-wheels-indianapolis": {
-    "checked_at_iso": "2026-12-10T06:32:39.937453-05:00",
-    "result": {
-      "title": "World of Wheels Indianapolis",
-      "start_iso": "2027-03-19T15:00:00-04:00",
-      "end_iso": "2027-03-19T20:00:00-04:00",
-      "location": "Indiana State Fairgrounds 1202 E 38th St Indianapolis IN 46205",
-      "address": "1202 E 38th St, Indianapolis, IN 46205",
-      "description": "The 68th annual World of Wheels stop in Indianapolis: an indoor custom car show with hot rods, customs, trucks and motorcycles competing for awards, plus guest appearances.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.329069-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/49th-cincinnati-concours-delegance": {
-    "checked_at_iso": "2026-12-10T06:32:45.385586-05:00",
+    "checked_at_iso": "2026-12-17T07:35:45.387600-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/goodguys-summit-racing-nationals": {
-    "checked_at_iso": "2026-12-10T06:32:45.845547-05:00",
-    "result": {
-      "title": "Goodguys Summit Racing Nationals",
-      "start_iso": "2027-07-09T08:00:00-04:00",
-      "end_iso": "2027-07-09T17:00:00-04:00",
-      "location": "Ohio Expo Center 717 E. 17th Ave. Columbus OH 43211",
-      "address": "717 E. 17th Ave., Columbus, OH 43211",
-      "description": "The 29th Summit Racing Nationals: one of Goodguys' biggest shows, filling the Ohio fairgrounds with hot rods, muscle cars and customs.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:02.578501-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/keeneland-concours-delegance": {
-    "checked_at_iso": "2026-12-10T06:32:46.491425-05:00",
+    "checked_at_iso": "2026-12-17T07:36:22.208604-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/asphalt-outlaws-car-show-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.155052-05:00",
-    "result": {
-      "title": "Asphalt Outlaws Car Show 2027",
-      "start_iso": "2027-08-21T09:00:00-04:00",
-      "end_iso": "2027-08-21T17:00:00-04:00",
-      "location": "Wolf Creek Rod and Gun Club 6700 Derby Rd, Dayton, OH Miamisburg OH 45342",
-      "address": "6700 Derby Rd, Dayton, OH, Miamisburg, OH 45342",
-      "description": "Flyers are in the process of being made with this years vehicle.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:42.263084-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/dayton-concours-delegance": {
     "checked_at_iso": "2026-12-11T02:13:20.988610-05:00",
@@ -16788,15 +16103,15 @@
     "events": []
   },
   "https://www.scca.com/events/2010300-western-ohio-scca-triple-nickle-trek-roadrally-prophets-park-amrou-grotto": {
-    "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
     "events": []
   },
   "https://www.americanrallyassociation.org/2027-ara-schedule": {
-    "fetched_at_iso": "2026-12-11T02:12:49.111952-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ky--louisville/free--events--this-week/car-show/": {
-    "fetched_at_iso": "2026-12-10T06:31:18.061882-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "verify::https://carsandcoffeeevents.com/events/pri-show-2026": {
@@ -16804,134 +16119,44 @@
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cincinnati-cavalcade-of-customs-2027": {
-    "checked_at_iso": "2026-12-10T06:32:38.355497-05:00",
-    "result": {
-      "title": "Cincinnati Cavalcade of Customs 2027",
-      "start_iso": "2027-01-08T10:00:00-05:00",
-      "end_iso": "2027-01-08T00:00:00-05:00",
-      "location": "First Financial Convention Center 525 Elm St, Cincinnati, OH 45202 Cincinnati OH 45202",
-      "address": "525 Elm St, Cincinnati, OH 45202, Cincinnati, OH 45202",
-      "description": "The Cavalcade of Customs is one of the longest-running stops on the Autorama indoor custom car circuit. Hot rods, customs, muscle cars, trucks and motorcycles fill the convention center, competing for show awards, with vendors and celebrity guests.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.174064-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/powerama-custom-auto-show": {
-    "checked_at_iso": "2026-12-10T06:32:39.359928-05:00",
-    "result": {
-      "title": "Powerama Custom Auto Show",
-      "start_iso": "2027-02-19T10:00:00-05:00",
-      "end_iso": "2027-02-19T00:00:00-05:00",
-      "location": "Greene County Fairgrounds and Expo Center 120 Fairground Rd. Xenia OH 45385",
-      "address": "120 Fairground Rd., Xenia, OH 45385",
-      "description": "Powerama Customs is back at it again! This year we are turning up the heat with even more of the live music, celebrity guests, and cool custom rides you love! Follow us on Facebook for updates and registration info. Make your plans to join us February 19-21.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.266640-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/childhood-initiative-car-meet": {
-    "checked_at_iso": "2026-12-10T06:32:39.899978-05:00",
-    "result": {
-      "title": "Childhood Initiative Car Meet",
-      "start_iso": "2027-03-14T14:00:00-04:00",
-      "end_iso": "2027-03-14T16:00:00-04:00",
-      "location": "Juju Sullivan Park 112 Main Street Glencoe KY 41046",
-      "address": "112 Main Street, Glencoe, KY 41046",
-      "description": "Supporting children and families impacted by abuse, exploitation, and trafficking. All proceeds support our mission.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.292310-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mt-pleasant-auto-show": {
-    "checked_at_iso": "2026-12-10T06:32:40.722827-05:00",
-    "result": {
-      "title": "Mt Pleasant Auto Show",
-      "start_iso": "2027-04-10T17:00:00-04:00",
-      "end_iso": "2027-04-10T20:00:00-04:00",
-      "location": "Downtown Runnaz 6749 Gilmore Rd Fairfield Township OH 45011",
-      "address": "6749 Gilmore Rd, Fairfield Township, OH 45011",
-      "description": "Bring your sickest or loudest ride. Music, Food Trucks, VIP Cars (Sponsored & Featured), and More.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:21.360861-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/kyana-cars-coffee": {
-    "checked_at_iso": "2026-12-10T06:32:41.239397-05:00",
-    "result": {
-      "title": "KYANA Cars & Coffee",
-      "start_iso": "2027-04-17T09:00:00-04:00",
-      "end_iso": "2027-04-17T12:00:00-04:00",
-      "location": "KYANA Region AACA 3821 Hunsinger Ln Louisville KY",
-      "address": "3821 Hunsinger Ln, Louisville, KY",
-      "description": "The KYANA Region of the Antique Automobile Club of America hosts Cars & Coffee on the third Saturday of the month through the driving season. Everything from pre-war antiques to modern performance cars turns up, and the $5 entry is donated to charity.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:41.392435-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/model-a-swap-meet-columbus-indiana": {
-    "checked_at_iso": "2026-12-10T06:32:41.589603-05:00",
-    "result": {
-      "title": "Model A Swap Meet Columbus Indiana",
-      "start_iso": "2027-04-25T08:00:00-04:00",
-      "end_iso": "2027-04-25T17:00:00-04:00",
-      "location": "Columbus 11 and road Columbus IN 47201",
-      "address": "11 and road, Columbus, IN 47201",
-      "description": "Model A Swap Meet Columbus Indiana",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:01.381986-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indian-lake-mcdonalds-the-ultimate-summer-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:43.294791-05:00",
-    "result": {
-      "title": "Indian Lake Mcdonald’s the Ultimate Summer Cruise-In",
-      "start_iso": "2027-06-01T17:00:00-04:00",
-      "end_iso": "2027-06-01T19:00:00-04:00",
-      "location": "431 E Main St 431 E Main St Russells Point OH 43348",
-      "address": "431 E Main St, Russells Point, OH 43348",
-      "description": "Open to all vehicles. Tuesdays from May 26th through September 1st, from 5 PM to 7 PM. All vehicles welcome, classic, custom, and modern. At Indian Lake McDonald’s.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:42.015069-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/4th-annual-piece-n-grease-car-show-campout": {
-    "checked_at_iso": "2026-12-10T06:32:43.681019-05:00",
-    "result": {
-      "title": "4th annual Piece-N-Grease Car Show & Campout",
-      "start_iso": "2027-06-04T10:00:00-04:00",
-      "end_iso": "2027-06-04T00:00:00-04:00",
-      "location": "Waynesville 6964 Township Line Rd Waynesville OH 45068",
-      "address": "6964 Township Line Rd, Waynesville, OH 45068",
-      "description": "Trophies, Door Prizes, 50/50, Pin Up Contest and so much more!",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:02.308495-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/5th-annual-chevy-monte-carlo-nationals": {
-    "checked_at_iso": "2026-12-10T06:32:45.076998-05:00",
-    "result": {
-      "title": "5th Annual Chevy Monte Carlo Nationals",
-      "start_iso": "2027-06-11T10:00:00-04:00",
-      "end_iso": "2027-06-11T00:00:00-04:00",
-      "location": "Hilton Cincinnati Airport 7373 Turfway Rd Florence KY 41042",
-      "address": "7373 Turfway Rd, Florence, KY 41042",
-      "description": "Exclusively ALL Generations Monte Carlo. Awards, Cruise-In, DJ, Contests, Vendors & More!",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:41.921353-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/the-5th-annual-chevy-monte-carlo-nationals": {
-    "checked_at_iso": "2026-12-10T06:32:45.122149-05:00",
-    "result": {
-      "title": "The 5th Annual Chevy Monte Carlo Nationals",
-      "start_iso": "2027-06-11T10:00:00-04:00",
-      "end_iso": "2027-06-11T00:00:00-04:00",
-      "location": "Hilton Cincinnati Airport 7373 Turfway Rd Florence KY 41042",
-      "address": "7373 Turfway Rd, Florence, KY 41042",
-      "description": "Exclusively ALL Generations Monte Carlo. Awards, Cruise-In, DJ, Contests, Vendors & More!",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:41.922419-05:00",
+    "result": null
   },
   "https://www.facebook.com/explorekentuckyhub/posts/world-rally-cars-are-coming-to-kentuckys-gravel-roads-next-summer-for-the-first/122109951140580522/": {
     "fetched_at_iso": "2026-12-04T02:23:20.742998-05:00",
@@ -16977,11 +16202,11 @@
     ]
   },
   "https://www.americanrallyassociation.org/post/ara-unveils-2027-national-championship-schedule": {
-    "fetched_at_iso": "2026-12-04T02:23:35.915067-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:46.941265-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/united-states--ohio/car-show-today/?page=2": {
-    "fetched_at_iso": "2026-12-11T02:12:07.167814-05:00",
+    "fetched_at_iso": "2026-12-17T07:29:57.912049-05:00",
     "events": []
   },
   "https://www.motorsportreg.com/calendar/?country=US&radius=180&lat=39.15&lng=-85.92&loc=Columbus&page=2": {
@@ -16989,12 +16214,12 @@
     "events": []
   },
   "verify::https://roadnrally.com/discover/events": {
-    "checked_at_iso": "2026-12-04T02:24:11.042860-05:00",
+    "checked_at_iso": "2026-12-17T07:33:01.345624-05:00",
     "result": {
-      "title": "Spring Car Show & Pre Meet",
-      "start_iso": "2027-03-20T13:41:00-04:00",
-      "end_iso": "2027-03-20T13:41:00-04:00",
-      "location": "230 Faculty Staff Cir",
+      "title": "Charity Laps (Racing For Heroes)",
+      "start_iso": "2026-12-19T09:00:00-05:00",
+      "end_iso": "2026-12-19T09:00:00-05:00",
+      "location": "Virginia International Raceway",
       "address": "",
       "description": "",
       "provider": "schema_org",
@@ -17002,11 +16227,11 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/los-costenos-cruise-in": {
-    "checked_at_iso": "2026-12-04T02:24:11.048045-05:00",
+    "checked_at_iso": "2026-12-17T07:35:01.706956-05:00",
     "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/old-town-waverly-car-show": {
-    "checked_at_iso": "2026-12-04T02:24:11.538910-05:00",
+    "checked_at_iso": "2026-12-17T07:37:02.116198-05:00",
     "result": null
   },
   "https://www.eventbrite.com/d/oh--forestville/events--today/cincinnati-ohio/": {
@@ -17014,11 +16239,11 @@
     "events": []
   },
   "https://www.eventbrite.com/d/oh--cincinnati/bingo-at-story-point-kentucky/?page=3": {
-    "fetched_at_iso": "2026-12-11T02:12:07.167814-05:00",
+    "fetched_at_iso": "2026-12-17T07:29:57.912049-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/ky--florence/food-truck-festival/": {
-    "fetched_at_iso": "2026-12-10T06:30:39.049783-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
     "events": []
   },
   "https://www.facebook.com/expressrally/videos/time-for-a-rewindeastern-express-returns-for-2026-with-a-few-new-twists-expressr/745903874691454/": {
@@ -17042,7 +16267,7 @@
     "events": []
   },
   "https://www.scca.com/appalachian-roads-to-take-center-stage-at-2027-united-states-roadrally-challenge/": {
-    "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
     "events": []
   },
   "https://www.eventbrite.com/d/united-states--ohio/cars-and-coffee/?page=3": {
@@ -17128,30 +16353,12 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-coffee-colins-coffee-december-18-2026": {
-    "checked_at_iso": "2026-12-10T06:32:37.489618-05:00",
-    "result": {
-      "title": "Columbus Cars & Coffee - Colin's Coffee - December 18, 2026",
-      "start_iso": "2026-12-18T08:00:00-05:00",
-      "end_iso": "2026-12-18T00:00:00-05:00",
-      "location": "2812 Fishinger Rd 2812 Fishinger Rd Upper Arlington OH 43221",
-      "address": "2812 Fishinger Rd, Upper Arlington, OH 43221",
-      "description": "Columbus Cars & Coffee - Colin's Coffee - December 18, 2026 takes place on Friday, December 18, 2026 at 2812 Fishinger Rd in Upper Arlington, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.108974-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mens-night-at-cincity-harley-davidson": {
-    "checked_at_iso": "2026-12-10T06:32:37.497216-05:00",
-    "result": {
-      "title": "Men's Night at CinCity Harley-Davidson",
-      "start_iso": "2026-12-18T17:00:00-05:00",
-      "end_iso": "2026-12-18T19:00:00-05:00",
-      "location": "Cincinnati Ault Park Cincinnati OH 45208",
-      "address": "Ault Park, Cincinnati, OH 45208",
-      "description": "Men's Night at CinCity Harley-Davidson",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.109885-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/photos-with-santa-at-southside-harley": {
     "checked_at_iso": "2026-12-10T06:32:37.473340-05:00",
@@ -17167,576 +16374,180 @@
     }
   },
   "verify::https://carsandcoffeeevents.com/events/bad-santa-bike-night-2": {
-    "checked_at_iso": "2026-12-10T06:32:37.538472-05:00",
-    "result": {
-      "title": "Bad Santa Bike Night",
-      "start_iso": "2026-12-18T18:00:00-05:00",
-      "end_iso": "2026-12-18T20:00:00-05:00",
-      "location": "Location TBA 4860 Premier Way, West Chester OH",
-      "address": "",
-      "description": "The last Garage Party of the year! Come close out the season with an amazing night at Queen City HD! Ugly sweater contest with prizes for the winners- Ugliest sweater- Funniest sweater- Best couples sweaters Appearances from Bad Santa and The Grinch Sp...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.110694-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-coffee-olentangy-river-rd-december-19-2026": {
-    "checked_at_iso": "2026-12-10T06:32:37.857066-05:00",
-    "result": {
-      "title": "Columbus Cars & Coffee - Olentangy River Rd - December 19, 2026",
-      "start_iso": "2026-12-19T08:00:00-05:00",
-      "end_iso": "2026-12-19T00:00:00-05:00",
-      "location": "3650 Olentangy River Rd 3650 Olentangy River Rd Columbus OH 43085",
-      "address": "3650 Olentangy River Rd, Columbus, OH 43085",
-      "description": "Columbus Cars & Coffee - Olentangy River Rd - December 19, 2026 takes place on Saturday, December 19, 2026 at 3650 Olentangy River Rd in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.111425-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/free-pictures-with-biker-santa-the-grinch": {
-    "checked_at_iso": "2026-12-10T06:32:37.865363-05:00",
-    "result": {
-      "title": "Free Pictures with Biker Santa & The Grinch",
-      "start_iso": "2026-12-19T10:00:00-05:00",
-      "end_iso": "2026-12-19T12:00:00-05:00",
-      "location": "Lexington Lexington KY 40502",
-      "address": "",
-      "description": "Free Pictures with Biker Santa & The Grinch",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.112324-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/breakfast-hot-chocolate-at-queen-city-harley-davidson": {
-    "checked_at_iso": "2026-12-10T06:32:37.944101-05:00",
-    "result": {
-      "title": "Breakfast & Hot Chocolate at Queen City Harley-Davidson",
-      "start_iso": "2026-12-19T11:00:00-05:00",
-      "end_iso": "2026-12-19T13:00:00-05:00",
-      "location": "West Chester West Chester OH 45069",
-      "address": "",
-      "description": "Breakfast & Hot Chocolate at Queen City Harley-Davidson",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:21.294743-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/louisville-cars-coffee": {
-    "checked_at_iso": "2026-12-10T06:32:37.963713-05:00",
-    "result": {
-      "title": "Louisville Cars & Coffee",
-      "start_iso": "2026-12-26T09:00:00-05:00",
-      "end_iso": "2026-12-26T12:00:00-05:00",
-      "location": "Louisville Louisville KY",
-      "address": "",
-      "description": "Louisville largest recurring Cars & Coffee gathering. All makes and models welcome at scenic Cox Park along the Ohio River. Free to attend.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.167132-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-coffee-colins-coffee-december-25-2026": {
-    "checked_at_iso": "2026-12-10T06:32:37.952637-05:00",
-    "result": {
-      "title": "Columbus Cars & Coffee - Colin's Coffee - December 25, 2026",
-      "start_iso": "2026-12-25T08:00:00-05:00",
-      "end_iso": "2026-12-25T00:00:00-05:00",
-      "location": "2812 Fishinger Rd 2812 Fishinger Rd Upper Arlington OH 43221",
-      "address": "2812 Fishinger Rd, Upper Arlington, OH 43221",
-      "description": "Columbus Cars & Coffee - Colin's Coffee - December 25, 2026 takes place on Friday, December 25, 2026 at 2812 Fishinger Rd in Upper Arlington, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.157461-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-coffee-olentangy-river-rd-december-26-2026": {
-    "checked_at_iso": "2026-12-10T06:32:37.963487-05:00",
-    "result": {
-      "title": "Columbus Cars & Coffee - Olentangy River Rd - December 26, 2026",
-      "start_iso": "2026-12-26T08:00:00-05:00",
-      "end_iso": "2026-12-26T00:00:00-05:00",
-      "location": "3650 Olentangy River Rd 3650 Olentangy River Rd Columbus OH 43085",
-      "address": "3650 Olentangy River Rd, Columbus, OH 43085",
-      "description": "Columbus Cars & Coffee - Olentangy River Rd - December 26, 2026 takes place on Saturday, December 26, 2026 at 3650 Olentangy River Rd in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.157801-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cars-n-coffee-meetup-saturdays-2026-07-04": {
-    "checked_at_iso": "2026-12-10T06:32:38.264160-05:00",
-    "result": {
-      "title": "Columbus Cars n Coffee Meetup – 1st Saturdays",
-      "start_iso": "2027-01-02T08:30:00-05:00",
-      "end_iso": "2027-01-02T12:00:00-05:00",
-      "location": "3650 Olentangy River Rd 3650 Olentangy River Rd Columbus OH 43085",
-      "address": "3650 Olentangy River Rd, Columbus, OH 43085",
-      "description": "The Buckeye Lambda Cars & Coffee Meetup will take place on the first Saturday of each month alongside the established Columbus Cars & Coffee event. Participants will gather on the northwest side of the parking area in Columbus, Ohio, with Buckeye Lambda members using this as their regular meeting spot. The event runs from 8:30 AM to 12:00 PM. Scott Harris will serve as the point person for this ongoing meetup.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:31:41.169695-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cincinnati-autorama-world-of-wheels-championship-auto-shows": {
-    "checked_at_iso": "2026-12-10T06:32:38.452347-05:00",
-    "result": {
-      "title": "Cincinnati Autorama / World of Wheels (Championship Auto Shows)",
-      "start_iso": "2027-01-08T15:00:00-05:00",
-      "end_iso": "2027-01-08T17:00:00-05:00",
-      "location": "First Financial Convention Center 525 Elm St, Cincinnati, OH 45202 Cincinnati OH 45202",
-      "address": "525 Elm St, Cincinnati, OH 45202, Cincinnati, OH 45202",
-      "description": "Cincinnati Autorama / World of Wheels (Championship Auto Shows) takes place from Friday, January 8, 2027 to Sunday, January 10, 2027 at First Financial Convention Center in Cincinnati, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.207227-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/66th-annual-oreilly-auto-parts-cavalcade-of-customs": {
-    "checked_at_iso": "2026-12-10T06:32:38.435046-05:00",
-    "result": {
-      "title": "66th Annual O'Reilly Auto Parts Cavalcade of Customs",
-      "start_iso": "2027-01-08T15:00:00-05:00",
-      "end_iso": "2027-01-08T17:00:00-05:00",
-      "location": "Cincinnati Ault Park Cincinnati OH 45208",
-      "address": "Ault Park, Cincinnati, OH 45208",
-      "description": "The 66th annual O'Reilly Auto Parts Cavalcade of Customs, January 8-10, 2027 at the First Financial Convention Center in Cincinnati. Hours: Friday 3-9 PM, Saturday 10 AM-9 PM, Sunday 10 AM-5 PM. General admission $29…",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.205386-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/42nd-annual-winter-model-a-swap-meet": {
-    "checked_at_iso": "2026-12-10T06:32:38.487299-05:00",
-    "result": {
-      "title": "42nd Annual Winter Model A Swap Meet",
-      "start_iso": "2027-01-09T08:00:00-05:00",
-      "end_iso": "2027-01-09T00:00:00-05:00",
-      "location": "395 Paroquet Springs Drive 395 Paroquet Springs Drive Shepherdsville KY 40165",
-      "address": "395 Paroquet Springs Drive, Shepherdsville, KY 40165",
-      "description": "42nd Annual Winter Model A Swap Meet takes place on Saturday, January 9, 2027 at 395 Paroquet Springs Drive in Shepherdsville, KY.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.219123-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monthly-car-bike-lunch-cruise-in-2026-07-08": {
-    "checked_at_iso": "2026-12-10T06:32:38.610241-05:00",
-    "result": {
-      "title": "Monthly Car & Bike Lunch Cruise In",
-      "start_iso": "2027-01-13T11:00:00-05:00",
-      "end_iso": "2027-01-13T13:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Join fellow motor enthusiasts for the Monthly Car & Bike Lunch Cruise In, happening every second Wednesday of the month in Columbus, Ohio. This event provides a relaxed atmosphere where car, bike, SUV, and truck lovers can enjoy a meal and good company. = No purchases, dues, or fees are required. Attendees are encouraged to be safe and responsible. Whether you stay for the entire two hours or just drop by for a bit, it’s an opportunity to connect with like-minded individuals and enjoy a casual...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.225259-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cafe-racers-monthly-car-bike-lunch-cruise-in-january": {
-    "checked_at_iso": "2026-12-10T06:32:38.778348-05:00",
-    "result": {
-      "title": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - January",
-      "start_iso": "2027-01-13T17:00:00-05:00",
-      "end_iso": "2027-01-13T00:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - January takes place on Wednesday, January 13, 2027 at 1611 Polaris Pkwy in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.225569-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/freedom-fighters-forum-2": {
-    "checked_at_iso": "2026-12-10T06:32:38.881655-05:00",
-    "result": {
-      "title": "Freedom Fighters Forum",
-      "start_iso": "2027-01-16T00:00:00-05:00",
-      "end_iso": "2027-01-16T02:00:00-05:00",
-      "location": "Olive Hill 344 Caveland Dr, Olive Hill, KY, 41164 KY",
-      "address": "",
-      "description": "Freedom Fighters Forum is hosted by the Kentucky Motorcycle Association to bring motorcyclists together with state and federal lawmakers to discuss motorcyclist concerns in Kentucky. Your Voice • Your Rights • Your Freedom",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:32:01.364008-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/freedom-fighters-forum": {
-    "checked_at_iso": "2026-12-10T06:32:38.896655-05:00",
-    "result": {
-      "title": "Freedom Fighters Forum",
-      "start_iso": "2027-01-16T10:00:00-05:00",
-      "end_iso": "2027-01-16T12:00:00-05:00",
-      "location": "Olive Hill Olive Hill KY 41164",
-      "address": "",
-      "description": "Freedom Fighters Forum",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.246431-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/2027-firemans-ball-hosted-by-fire-iron-station-133": {
-    "checked_at_iso": "2026-12-10T06:32:38.927453-05:00",
-    "result": {
-      "title": "2027 Fireman's Ball Hosted By Fire & Iron Station 133",
-      "start_iso": "2027-02-06T18:00:00-05:00",
-      "end_iso": "2027-02-06T20:00:00-05:00",
-      "location": "North Bend North Bend OH 45052",
-      "address": "",
-      "description": "2027 Fireman's Ball Hosted By Fire & Iron Station 133",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.251175-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cafe-racers-monthly-car-bike-lunch-cruise-in-february": {
-    "checked_at_iso": "2026-12-10T06:32:39.070590-05:00",
-    "result": {
-      "title": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - February",
-      "start_iso": "2027-02-10T17:00:00-05:00",
-      "end_iso": "2027-02-10T00:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - February takes place on Wednesday, February 10, 2027 at 1611 Polaris Pkwy in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.266042-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indiana-motorcycle-powersports-expo-2027": {
-    "checked_at_iso": "2026-12-10T06:32:39.373021-05:00",
-    "result": {
-      "title": "Indiana Motorcycle & Powersports Expo 2027",
-      "start_iso": "2027-02-19T13:00:00-05:00",
-      "end_iso": "2027-02-19T00:00:00-05:00",
-      "location": "Indianapolis Indianapolis IN 46201",
-      "address": "",
-      "description": "The 32nd Annual Indiana Motorcycle & Powersports Expo at the Indiana State Fairgrounds, run by Renfro Productions, showcases motorcycles, ATVs, side-by-sides and the latest powersports equipment from major manufacturers and dealers.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:21.389444-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/muncie-cars-coffee-season-10-2026-07-04": {
-    "checked_at_iso": "2026-12-10T06:32:39.427687-05:00",
-    "result": {
-      "title": "Muncie Cars & Coffee 2026 – Season 10",
-      "start_iso": "2027-03-06T09:00:00-05:00",
-      "end_iso": "2027-03-06T12:00:00-05:00",
-      "location": "100 E Charles St 100 E Charles St Muncie IN 47302",
-      "address": "100 E Charles St, Muncie, IN 47302",
-      "description": "The 10th Anniversary of Muncie Cars & Coffee will be held, celebrating a gathering of octane and caffeine enthusiasts. The event welcomes all makes, models, and years of vehicles. Participants do not need to bring a vehicle to attend and enjoy the cars on display. The event occurs on the first Saturday of every month.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.266220-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-motorcycle-swap-meet-springfield-march-2027": {
-    "checked_at_iso": "2026-12-10T06:32:39.448415-05:00",
-    "result": {
-      "title": "Walneck's Motorcycle Swap Meet - Springfield - March 2027",
-      "start_iso": "2027-03-07T08:00:00-05:00",
-      "end_iso": "2027-03-07T10:00:00-05:00",
-      "location": "Springfield Springfield OH 45501",
-      "address": "",
-      "description": "Walneck's Motorcycle Swap Meet - Springfield - March 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.272614-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cincinnati-auto-expo-2027-first-financial-center": {
-    "checked_at_iso": "2026-12-10T06:32:39.871279-05:00",
-    "result": {
-      "title": "Cincinnati Auto Expo 2027, First Financial Center",
-      "start_iso": "2027-03-11T17:00:00-05:00",
-      "end_iso": "2027-03-11T18:00:00-05:00",
-      "location": "First Financial Convention Center 525 Elm St, Cincinnati, OH 45202 Cincinnati OH 45202",
-      "address": "525 Elm St, Cincinnati, OH 45202, Cincinnati, OH 45202",
-      "description": "The Cincinnati Auto Expo 2027 runs Thursday 11 to Sunday 14 March at the First Financial Center, the former Duke Energy Convention Center, in downtown Cincinnati. The daily hours, ticket costs with the $1 night and the half-price matinee, garages, rules and what changed from 2026.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.291880-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/columbus-cafe-racers-monthly-car-bike-lunch-cruise-in-march": {
-    "checked_at_iso": "2026-12-10T06:32:39.849613-05:00",
-    "result": {
-      "title": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - March",
-      "start_iso": "2027-03-10T17:00:00-05:00",
-      "end_iso": "2027-03-10T00:00:00-05:00",
-      "location": "1611 Polaris Pkwy 1611 Polaris Pkwy Columbus OH 43085",
-      "address": "1611 Polaris Pkwy, Columbus, OH 43085",
-      "description": "Columbus Cafe Racers Monthly Car & Bike Lunch Cruise-In - March takes place on Wednesday, March 10, 2027 at 1611 Polaris Pkwy in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.272987-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/march-moto-madness-2027-mother-rally": {
-    "checked_at_iso": "2026-12-10T06:32:39.911221-05:00",
-    "result": {
-      "title": "March Moto Madness 2027 Mother Rally",
-      "start_iso": "2027-03-18T01:00:00-04:00",
-      "end_iso": "2027-03-18T01:00:00-04:00",
-      "location": "Tellico Plains Tellico Plains TN 37385",
-      "address": "",
-      "description": "March Moto Madness Mother Rally is an old-school, rider-run gathering for all types of motorcycles, with group rides, camping (including a tents-only \"nylon only\" south field with hammock trees, picnic tables and a fire pit), food, and live music near Tellico Plains, TN.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:32:41.428795-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/68th-annual-indianapolis-world-of-wheels": {
-    "checked_at_iso": "2026-12-10T06:32:40.217785-05:00",
-    "result": {
-      "title": "68th Annual Indianapolis World of Wheels",
-      "start_iso": "2027-03-19T15:00:00-04:00",
-      "end_iso": "2027-03-19T00:00:00-04:00",
-      "location": "1202 E 38th Street 1202 E 38th Street Indianapolis IN 46205",
-      "address": "1202 E 38th Street, Indianapolis, IN 46205",
-      "description": "68th Annual Indianapolis World of Wheels takes place on Friday, March 19, 2027 at 1202 E 38th Street in Indianapolis, IN.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.300253-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indianapolis-autorama-world-of-wheels-championship-auto-shows": {
-    "checked_at_iso": "2026-12-10T06:32:40.228107-05:00",
-    "result": {
-      "title": "Indianapolis Autorama / World of Wheels (Championship Auto Shows)",
-      "start_iso": "2027-03-19T15:00:00-04:00",
-      "end_iso": "2027-03-19T17:00:00-04:00",
-      "location": "Indiana State Fairgrounds 1202 E 38th St Indianapolis IN 46205",
-      "address": "1202 E 38th St, Indianapolis, IN 46205",
-      "description": "Indianapolis Autorama / World of Wheels (Championship Auto Shows) takes place from Friday, March 19, 2027 to Sunday, March 21, 2027 at Indiana State Fairgrounds in Indianapolis, IN.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.295024-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indianapolis-world-of-wheels-2027-indiana-state-fairgrounds": {
-    "checked_at_iso": "2026-12-10T06:32:40.301752-05:00",
-    "result": {
-      "title": "Indianapolis World of Wheels 2027, Indiana State Fairgrounds",
-      "start_iso": "2027-03-19T15:00:00-04:00",
-      "end_iso": "2027-03-19T17:00:00-04:00",
-      "location": "Indiana State Fairgrounds 1202 E 38th St Indianapolis IN 46205",
-      "address": "1202 E 38th St, Indianapolis, IN 46205",
-      "description": "The 68th Indianapolis World of Wheels runs Friday 19 to Sunday 21 March 2027 at the Indiana State Fairgrounds. The hours, the gate against O'Reilly and online prices, a family of four costed, the $10 parking, entering a car and what changed from 2026.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.302260-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/ohio-swap-meet-car-corral-march-2027": {
-    "checked_at_iso": "2026-12-10T06:32:40.336155-05:00",
-    "result": {
-      "title": "Ohio Swap Meet & Car Corral - March 2027",
-      "start_iso": "2027-03-28T08:00:00-04:00",
-      "end_iso": "2027-03-28T00:00:00-04:00",
-      "location": "651 E 17Th Ave 651 E 17th Ave Columbus OH 43085",
-      "address": "651 E 17th Ave, Columbus, OH 43085",
-      "description": "Ohio Swap Meet & Car Corral - March 2027 takes place on Sunday, March 28, 2027 at 717 E. 17th Ave. in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.706858-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/silver-point-bike-rally": {
-    "checked_at_iso": "2026-12-10T06:32:40.506559-05:00",
-    "result": {
-      "title": "Silver Point Bike Rally",
-      "start_iso": "2027-04-01T01:00:00-04:00",
-      "end_iso": "2027-04-01T01:00:00-04:00",
-      "location": "Silver Point Silver Point TN 38582",
-      "address": "",
-      "description": "Silver Point Bike Rally spans 330 acres in Tennessee with three nights of live music, bike games, stage contests, glamping, vendors, an onsite bar, a poker run, a scavenger hunt, a bike show, and a Saturday military tribute.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:01.994233-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-shepherdsville-swap-meets": {
-    "checked_at_iso": "2026-12-10T06:32:40.939583-05:00",
-    "result": {
-      "title": "Walneck’s Shepherdsville Swap Meets",
-      "start_iso": "2027-04-11T08:00:00-04:00",
-      "end_iso": "2027-04-11T23:59:59-04:00",
-      "location": "Bullitt County Fairgrounds 964 Clermont Rd Shepherdsville KY 40165",
-      "address": "964 Clermont Rd, Shepherdsville, KY 40165",
-      "description": "Again, in 2027, the Bullitt County Fairgrounds is where you can buy, sell, and trade at Walneck’s Shepherdsville Swap Meets. Next, you’ll find new and used motorcycle parts, accessories, leather, apparel, and more. Walneck’s Swaps in Shepherdsville are open to all motorcycle manufacturers, models, and riders. Here are the 2027 Walnecks Shepherdsville dates: April 11 August 15 November 14 Next, admission to the Swap is $10 per adult. Kids under 15 get in free. Parking is also free. The Swaps are...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:21.363843-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-motorcycle-swap-meet-shepherdsville-april-2027": {
-    "checked_at_iso": "2026-12-10T06:32:40.926151-05:00",
-    "result": {
-      "title": "Walneck's Motorcycle Swap Meet - Shepherdsville - April 2027",
-      "start_iso": "2027-04-11T08:00:00-04:00",
-      "end_iso": "2027-04-11T10:00:00-04:00",
-      "location": "Shepherdsville Shepherdsville KY 40165",
-      "address": "",
-      "description": "Walneck's Motorcycle Swap Meet - Shepherdsville - April 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:21.747995-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/the-fools-ride-adv-dual-sport-rally": {
-    "checked_at_iso": "2026-12-10T06:32:41.485248-05:00",
-    "result": {
-      "title": "The Fools Ride - ADV & Dual Sport Rally",
-      "start_iso": "2027-04-22T08:00:00-04:00",
-      "end_iso": "2027-04-22T00:00:00-04:00",
-      "location": "Richmond Richmond OH 43944",
-      "address": "",
-      "description": "The 7th Annual Fools Ride is an ADV and dual-sport motorcycle rally through the Ohio River Valley and Northeast Ohio countryside near Richmond, OH, featuring twisty paved roads, gravel routes, and off-road trails for adventure riders of varying skill levels.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:41.778943-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/the-fools-ride-on-april-fools-ride-adv-dual-sport-rally": {
-    "checked_at_iso": "2026-12-10T06:32:41.548425-05:00",
-    "result": {
-      "title": "The Fools Ride on April Fools Ride ADV & Dual Sport Rally",
-      "start_iso": "2027-04-22T08:00:00-04:00",
-      "end_iso": "2027-04-22T00:00:00-04:00",
-      "location": "Richmond Richmond OH 43944",
-      "address": "",
-      "description": "The Fools Ride is an ADV and dual-sport rally based at a 90-acre camp near Richmond, OH, offering multiple skill-level loops through the Ohio River Valley, home-cooked meals, a first aid clinic, and the Monkey Boys Trophy Series time trials.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:33:42.082464-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/street-car-takeover-indianapolis-2027-lucas-oil-indianapolis-raceway-park": {
-    "checked_at_iso": "2026-12-10T06:32:41.624742-05:00",
-    "result": {
-      "title": "Street Car Takeover Indianapolis 2027, Lucas Oil Indianapolis Raceway Park",
-      "start_iso": "2027-04-30T00:00:00-04:00",
-      "end_iso": "2027-04-30T00:00:00-04:00",
-      "location": "Indianapolis Indianapolis IN 46201",
-      "address": "",
-      "description": "Street Car Takeover's Indianapolis weekend runs Friday 30 April and Saturday 1 May 2027 at Lucas Oil Indianapolis Raceway Park. The ticket prices and the sale, the Saturday car show, the racing buy-ins, what to leave at home and drive times. The 2027 hours are not posted yet.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:34:01.453235-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/international-female-ride-day-2027-ohio": {
-    "checked_at_iso": "2026-12-10T06:32:41.834654-05:00",
-    "result": {
-      "title": "International Female Ride Day 2027 - Ohio",
-      "start_iso": "2027-05-01T10:00:00-04:00",
-      "end_iso": "2027-05-01T12:00:00-04:00",
-      "location": "Various Various OH",
-      "address": "",
-      "description": "International Female Ride Day 2027 - Ohio",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:01.717524-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/international-female-ride-day-2027-kentucky": {
-    "checked_at_iso": "2026-12-10T06:32:41.912561-05:00",
-    "result": {
-      "title": "International Female Ride Day 2027 - Kentucky",
-      "start_iso": "2027-05-01T10:00:00-04:00",
-      "end_iso": "2027-05-01T12:00:00-04:00",
-      "location": "Various Various KY",
-      "address": "",
-      "description": "International Female Ride Day 2027 - Kentucky",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:01.827554-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/international-female-ride-day-2027-indiana": {
-    "checked_at_iso": "2026-12-10T06:32:41.945285-05:00",
-    "result": {
-      "title": "International Female Ride Day 2027 - Indiana",
-      "start_iso": "2027-05-01T10:00:00-04:00",
-      "end_iso": "2027-05-01T12:00:00-04:00",
-      "location": "Various Various IN",
-      "address": "",
-      "description": "International Female Ride Day 2027 - Indiana",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:02.143876-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/villain-arts-tattoo-festival-cincinnati-2027": {
-    "checked_at_iso": "2026-12-10T06:32:42.218006-05:00",
-    "result": {
-      "title": "Villain Arts Tattoo Festival - Cincinnati 2027",
-      "start_iso": "2027-05-07T10:00:00-04:00",
-      "end_iso": "2027-05-07T00:00:00-04:00",
-      "location": "Cincinnati Ault Park Cincinnati OH 45208",
-      "address": "Ault Park, Cincinnati, OH 45208",
-      "description": "Villain Arts Tattoo Festival - Cincinnati 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:21.649549-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/alexandria-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:42.207897-05:00",
-    "result": {
-      "title": "Alexandria Cruise-In",
-      "start_iso": "2027-05-06T17:00:00-04:00",
-      "end_iso": "2027-05-06T20:00:00-04:00",
-      "location": "Alexandria Village Green Shopping Center Alexandria KY 41001",
-      "address": "",
-      "description": "The Alexandria Cruise-In will take place every Thursday from 5 p.m. to 8 p.m., starting May 7, 2026. The event will be held at the Alexandria Village Green Shopping Center. All vehicles are welcome to participate.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:21.648199-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/7th-annual-singerhobbies-edwin-singer-memorial-carmotorcycle-show": {
-    "checked_at_iso": "2026-12-10T06:32:42.296998-05:00",
-    "result": {
-      "title": "7th Annual SingerHobbies Edwin Singer Memorial Car/Motorcycle Show",
-      "start_iso": "2027-05-08T08:30:00-04:00",
-      "end_iso": "2027-05-08T10:30:00-04:00",
-      "location": "Martinsville SingerHobbies - 2076 Burton Ln Martinsville IN 46151",
-      "address": "SingerHobbies - 2076 Burton Ln, Martinsville, IN 46151",
-      "description": "SingerHobbies 7th Annual Edwin Singer Memorial Car and Motorcycle Show. Check-in starts at 8:00, awards at about 1:45 pm. Many award categories, dash plaques for the first 250 entries, over 75 trophies (Top 40 and Best…",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:21.845818-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mecum-indy-2027-indianapolis": {
-    "checked_at_iso": "2026-12-10T06:32:42.586681-05:00",
-    "result": {
-      "title": "Mecum Indy 2027, Indianapolis",
-      "start_iso": "2027-05-11T10:00:00-04:00",
-      "end_iso": "2027-05-11T00:00:00-04:00",
-      "location": "Indiana State Fairgrounds 1202 E 38th St Indianapolis IN 46205",
-      "address": "1202 E 38th St, Indianapolis, IN 46205",
-      "description": "Mecum Indy runs Tuesday 11 to Sunday 16 May 2027 at the Indiana State Fairgrounds, with 2,500 vehicles listed. Gate times, the daily schedule, ticket prices, camping, rideshare, golf cart rules and consignor deadlines, from Mecum's 2027 page.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:34:22.187869-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/monkey-business-small-bore-offroad-rally": {
-    "checked_at_iso": "2026-12-10T06:32:42.802095-05:00",
-    "result": {
-      "title": "Monkey Business - Small Bore Offroad Rally",
-      "start_iso": "2027-05-21T00:00:00-04:00",
-      "end_iso": "2027-05-21T00:00:00-04:00",
-      "location": "Booneville Booneville KY 41314",
-      "address": "",
-      "description": "Monkey Business is a three-day small-bore off-road rally in Booneville, KY built around small-displacement bikes like Monkeys, Groms, Trail 125s, and CT70s, with guided rides, GPS tracks, camping, and a Saturday dinner.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:34:41.682399-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/minford-dairy-bar-cruise-in": {
-    "checked_at_iso": "2026-12-10T06:32:43.349401-05:00",
-    "result": {
-      "title": "Minford Dairy Bar Cruise In",
-      "start_iso": "2027-06-03T17:00:00-04:00",
-      "end_iso": "2027-06-03T20:00:00-04:00",
-      "location": "Minford Dairy Bar Minford OH 45653",
-      "address": "",
-      "description": "Minford Dairy Bar hosts a weekly Cruise-In event every Thursday, featuring classic cars, muscle cars, trucks, and bikes. Attendees are encouraged to bring their rides and hang out, enjoying food, ice cream, music, and a family-friendly atmosphere.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:02.061373-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/kentucky-ride-your-motorcycle-to-work-day-2027": {
-    "checked_at_iso": "2026-12-10T06:32:44.051254-05:00",
-    "result": {
-      "title": "Kentucky Ride Your Motorcycle to Work Day 2027",
-      "start_iso": "2027-06-08T00:00:00-04:00",
-      "end_iso": "2027-06-08T02:00:00-04:00",
-      "location": "ALL ALL KY",
-      "address": "",
-      "description": "Kentucky Ride Your Motorcycle to Work Day is part of a national awareness campaign held the second Tuesday of June each year. Organized by the nonprofit Ride to Work, it encourages motorcyclists and scooter riders to use their bikes for commuting, errands, or everyday riding, promoting motorcycles and scooters as practical, congestion-reducing transportation rather than just recreational vehicles.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:35:22.348983-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/indiana-ride-your-motorcycle-to-work-day-2027": {
-    "checked_at_iso": "2026-12-10T06:32:44.360144-05:00",
-    "result": {
-      "title": "Indiana Ride Your Motorcycle to Work Day 2027",
-      "start_iso": "2027-06-08T00:00:00-04:00",
-      "end_iso": "2027-06-08T02:00:00-04:00",
-      "location": "ALL ALL IN",
-      "address": "",
-      "description": "Indiana Ride Your Motorcycle to Work Day is part of a national awareness campaign held the second Tuesday of June each year. Organized by the nonprofit Ride to Work, it encourages motorcyclists and scooter riders to use their bikes for commuting, errands, or everyday riding, promoting motorcycles and scooters as practical, congestion-reducing transportation rather than just recreational vehicles.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:35:25.361886-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/tennessee-ride-your-motorcycle-to-work-day-2027": {
     "checked_at_iso": "2026-12-10T06:32:44.415475-05:00",
@@ -17752,238 +16563,76 @@
     }
   },
   "verify::https://www.eventbrite.com/d/ky--louisville/car-show/": {
-    "checked_at_iso": "2026-12-10T06:32:43.219632-05:00",
-    "result": {
-      "title": "Louisville Supershow- A Lowriding Car Show, Hop & Concert featuring Mack 10",
-      "start_iso": "2027-05-22T00:00:00-04:00",
-      "end_iso": "2027-05-22T00:00:00-04:00",
-      "location": "Kentucky Exposition Center 937 Phillips Lane Louisville KY 40209",
-      "address": "937 Phillips Lane, Louisville, KY 40209",
-      "description": "A one-of-a-kind Event that brings together the best in culture, lowriders, and entertainment for the whole family",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:34:41.873682-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/bikes-bourbon-bluegrass-rally-2027": {
-    "checked_at_iso": "2026-12-10T06:32:44.857015-05:00",
-    "result": {
-      "title": "Bikes, Bourbon & Bluegrass Rally 2027",
-      "start_iso": "2027-06-10T17:00:00-04:00",
-      "end_iso": "2027-06-10T00:00:00-04:00",
-      "location": "Lexington Lexington KY 40502",
-      "address": "",
-      "description": "A multi-day motorcycle rally at Man O' War Harley-Davidson in Lexington, KY, featuring guided scenic rides through Central Kentucky bourbon country and the Red River Gorge 'Eye of the Dragon' route, live music, a bikini contest, vendors, and an awards ceremony.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:35:25.693679-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/june-bug-boogie-spring-2027-motorcycle-rally": {
-    "checked_at_iso": "2026-12-10T06:32:45.443498-05:00",
-    "result": {
-      "title": "June Bug Boogie - Spring 2027 Motorcycle Rally",
-      "start_iso": "2027-06-17T01:00:00-04:00",
-      "end_iso": "2027-06-17T01:00:00-04:00",
-      "location": "Cookeville Cookeville TN 38501",
-      "address": "",
-      "description": "\"The Wildest Motorcycle Rally & Biker Party in Tennessee,\" running since 2001, at JuneBug Ranch in Cookeville, with field events, bike shows, games, live entertainment, food, on-site bars, and free camping (21+ only).",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:01.969901-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/vjmc-50th-anniversary-celebration-and-rally": {
-    "checked_at_iso": "2026-12-10T06:32:45.454985-05:00",
-    "result": {
-      "title": "VJMC 50th Anniversary Celebration and Rally",
-      "start_iso": "2027-07-01T00:00:00-04:00",
-      "end_iso": "2027-07-01T00:00:00-04:00",
-      "location": "Carrollton Carrollton KY 41008",
-      "address": "",
-      "description": "The Vintage Japanese Motorcycle Club's 50th Anniversary Celebration, a 4-day gathering at General Butler State Resort Park in Carrollton, KY marking five decades of vintage Japanese motorcycle camaraderie.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:36:01.977343-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/vjmc-50th-anniversary-rally": {
-    "checked_at_iso": "2026-12-10T06:32:45.811665-05:00",
-    "result": {
-      "title": "VJMC 50th Anniversary Rally",
-      "start_iso": "2027-07-01T10:00:00-04:00",
-      "end_iso": "2027-07-01T23:59:59-04:00",
-      "location": "General Butler State Resort Park 1608 Hwy 227 Carrollton KY 41008",
-      "address": "1608 Hwy 227, Carrollton, KY 41008",
-      "description": "In 2027, the Vintage Japanese Motorcycle Club (VJMC) will host their 50th Anniversary Rally. The location for the Motorcycle Rally is at General Butler Resort State Park in Carrollton. All members, friends, and motorcycle enthusiasts are welcome to enjoy four days of events at the VJMC 50th Anniversary Celebration & Rally. ** Finally, check out motorcycle events happening near you or across the country this weekend or down the road on our calendar.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:01.983058-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/goodguys-summit-racing-nationals-2027-columbus": {
-    "checked_at_iso": "2026-12-10T06:32:45.847782-05:00",
-    "result": {
-      "title": "Goodguys Summit Racing Nationals 2027, Columbus",
-      "start_iso": "2027-07-09T08:00:00-04:00",
-      "end_iso": "2027-07-09T15:00:00-04:00",
-      "location": "Ohio Expo Center 717 E. 17th Ave. Columbus OH 43211",
-      "address": "717 E. 17th Ave., Columbus, OH 43211",
-      "description": "The Goodguys Summit Racing Nationals run Friday 9 to Sunday 11 July 2027 at the Ohio Expo Center in Columbus, with more than 6,000 cars expected. Hours, tickets, the $10 parking, the Street Rod and Street Machine of the Year, and car registration.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:05.412147-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/29th-summit-racing-nationals-presented-by-grundy-insurance": {
-    "checked_at_iso": "2026-12-10T06:32:46.149779-05:00",
-    "result": {
-      "title": "29th Summit Racing Nationals presented by Grundy Insurance",
-      "start_iso": "2027-07-09T10:00:00-04:00",
-      "end_iso": "2027-07-09T00:00:00-04:00",
-      "location": "Ohio Expo Center 717 E. 17th Ave. Columbus OH 43211",
-      "address": "717 E. 17th Ave., Columbus, OH 43211",
-      "description": "29th Summit Racing Nationals presented by Grundy Insurance takes place from Friday, July 9, 2027 to Sunday, July 11, 2027 at Ohio Expo Center in Columbus, OH.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:05.755116-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/sturgis-kentucky-bike-rally-2027": {
-    "checked_at_iso": "2026-12-10T06:32:46.196046-05:00",
-    "result": {
-      "title": "Sturgis Kentucky Bike Rally 2027",
-      "start_iso": "2027-07-14T00:00:00-04:00",
-      "end_iso": "2027-07-14T00:00:00-04:00",
-      "location": "Sturgis Sturgis KY 42459",
-      "address": "",
-      "description": "An old-school, 21+ motorcycle rally at Union County Fairgrounds in Sturgis, KY with live music, bike games, a 20+ class bike show, charity poker runs benefiting the Happy Feet foundation, and on-site camping.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:36:22.033266-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/abate-boogie-rally": {
-    "checked_at_iso": "2026-12-10T06:32:46.455253-05:00",
-    "result": {
-      "title": "ABATE Boogie Rally",
-      "start_iso": "2027-07-15T10:00:00-04:00",
-      "end_iso": "2027-07-15T23:59:59-04:00",
-      "location": "Lawrence County Recreational Park 299 Camel Barn Rd Springville IN 47462",
-      "address": "299 Camel Barn Rd, Springville, IN 47462",
-      "description": "Join us to celebrate America at the ABATE Boogie Rally. This year marks the 47th time this event has been held. And the Boogie is on the LightningCustoms.com 2027 Major Motorcycle Rallies list. The ABATE (American Bikers Aimed Toward Education) of Indiana will host our annual state fundraiser, the ABATE Boogie, which is a 501(c)(3) non-profit organization. The 2027 ABATE Boogie events have not been announced, but here are some of the Boogie Bike Rally’s attractions that traditionally happen: -Li...",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:22.033806-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/mtfci-2027-annual-tour-75th-anniversary": {
-    "checked_at_iso": "2026-12-10T06:32:46.527259-05:00",
-    "result": {
-      "title": "MTFCI 2027 Annual Tour (75th Anniversary)",
-      "start_iso": "2027-07-18T10:00:00-04:00",
-      "end_iso": "2027-07-18T00:00:00-04:00",
-      "location": "Embassy Suites by Hilton Lexington/UK Coldstream 1801 Newtown Pike Lexington KY",
-      "address": "1801 Newtown Pike, Lexington, KY",
-      "description": "MTFCI 2027 Annual Tour (75th Anniversary) takes place from Sunday, July 18, 2027 to Friday, July 23, 2027 at Embassy Suites by Hilton Lexington/UK Coldstream in Lexington, KY.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:22.606683-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/ama-vintage-motorcycle-days-2027": {
-    "checked_at_iso": "2026-12-10T06:32:46.939021-05:00",
-    "result": {
-      "title": "AMA Vintage Motorcycle Days 2027",
-      "start_iso": "2027-07-23T07:00:00-04:00",
-      "end_iso": "2027-07-23T00:00:00-04:00",
-      "location": "Lexington Lexington OH",
-      "address": "",
-      "description": "AMA Vintage Motorcycle Days at Mid-Ohio Sports Car Course, billed as America's largest motorcycle swap meet with national championship vintage racing (road race, motocross, hare scrambles, trials, flat track), bike shows, and an 80-acre swap meet benefiting the American Motorcycle Heritage Foundation.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:25.461357-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walneck-motorcycle-swap-meet-martinsville-july-2027": {
-    "checked_at_iso": "2026-12-10T06:32:46.940127-05:00",
-    "result": {
-      "title": "Walneck Motorcycle Swap Meet - Martinsville - July 2027",
-      "start_iso": "2027-07-25T08:00:00-04:00",
-      "end_iso": "2027-07-25T10:00:00-04:00",
-      "location": "Martinsville SingerHobbies - 2076 Burton Ln Martinsville IN 46151",
-      "address": "SingerHobbies - 2076 Burton Ln, Martinsville, IN 46151",
-      "description": "The Walneck Motorcycle Swap Meet returns to Martinsville, Indiana, for buying, selling, and trading new and used motorcycle parts, accessories, gear, collectibles, and tools across American, Japanese, British, Euro, and dirt bike categories. Indoor and outdoor, rain or shine, with a free corral to sell your bike. Admission $10 (under 14 free), free parking.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:25.778773-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/spirit-of-76-bikefest-at-twisted-torch-harley": {
-    "checked_at_iso": "2026-12-10T06:32:47.004263-05:00",
-    "result": {
-      "title": "Spirit of 76 BikeFest at Twisted Torch Harley",
-      "start_iso": "2027-07-29T00:00:00-04:00",
-      "end_iso": "2027-07-29T23:59:59-04:00",
-      "location": "Twisted Torch Harley-Davidson Edinburgh IN 46124",
-      "address": "",
-      "description": "The 2027 Spirit of 76 BikeFest will be held at Twisted Torch HD in Edinburgh. Details are TBA on this four-day motorcycle rally. The 76 BikeFest is open to everyone. ** Finally, check out other motorcycle events on our calendar.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:36:42.084631-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-motorcycle-swap-meet-shepherdsville-august-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.072728-05:00",
-    "result": {
-      "title": "Walneck's Motorcycle Swap Meet - Shepherdsville - August 2027",
-      "start_iso": "2027-08-15T08:00:00-04:00",
-      "end_iso": "2027-08-15T10:00:00-04:00",
-      "location": "Shepherdsville Shepherdsville KY 40165",
-      "address": "",
-      "description": "The Walneck Motorcycle Swap Meet returns to Shepherdsville, Kentucky, for buying/selling new and used motorcycle parts, gear, and collectibles across American, Japanese, British, Euro, and dirt-bike categories. Indoor/outdoor, rain or shine, with a free bike-selling corral. Admission $10 (under 14 free), free parking.",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:42.217593-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/the-harley-drags-bike-rally-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.283751-05:00",
-    "result": {
-      "title": "The Harley Drags & Bike Rally 2027",
-      "start_iso": "2027-09-16T00:00:00-04:00",
-      "end_iso": "2027-09-16T00:00:00-04:00",
-      "location": "NCM Motorsports Park 505 Kimberlee A Fast Dr Bowling Green KY 42103",
-      "address": "505 Kimberlee A Fast Dr, Bowling Green, KY 42103",
-      "description": "The Harley Drags & Bike Rally, billed as \"the fastest rally in Kentucky,\" at Beech Bend Raceway in Bowling Green, KY, featuring 200mph nitro Harley drag racing, live music Friday and Saturday nights, biker games, a bike show, and karaoke.",
-      "provider": "schema_org",
-      "confident": false
-    }
+    "checked_at_iso": "2026-12-17T07:36:45.475567-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/cornwell-quality-tools-nhra-us-nationals-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.275738-05:00",
-    "result": {
-      "title": "Cornwell Quality Tools NHRA U.S. Nationals 2027",
-      "start_iso": "2027-09-01T10:00:00-04:00",
-      "end_iso": "2027-09-01T00:00:00-04:00",
-      "location": "Location TBA Indianapolis IN 46205",
-      "address": "",
-      "description": "Cornwell Quality Tools NHRA U.S. Nationals 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:42.635530-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-motorcycle-swap-meet-martinsville-sept-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.351089-05:00",
-    "result": {
-      "title": "Walneck's Motorcycle Swap Meet - Martinsville - Sept 2027",
-      "start_iso": "2027-09-19T08:00:00-04:00",
-      "end_iso": "2027-09-19T10:00:00-04:00",
-      "location": "Martinsville SingerHobbies - 2076 Burton Ln Martinsville IN 46151",
-      "address": "SingerHobbies - 2076 Burton Ln, Martinsville, IN 46151",
-      "description": "Walneck's Motorcycle Swap Meet - Martinsville - Sept 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:36:45.790560-05:00",
+    "result": null
   },
   "verify::https://carsandcoffeeevents.com/events/walnecks-motorcycle-swap-meet-shepherdsville-nov-2027": {
-    "checked_at_iso": "2026-12-10T06:32:47.447207-05:00",
-    "result": {
-      "title": "Walneck's Motorcycle Swap Meet - Shepherdsville - Nov 2027",
-      "start_iso": "2027-11-14T08:00:00-05:00",
-      "end_iso": "2027-11-14T10:00:00-05:00",
-      "location": "Shepherdsville Shepherdsville KY 40165",
-      "address": "",
-      "description": "Walneck's Motorcycle Swap Meet - Shepherdsville - Nov 2027",
-      "provider": "schema_org",
-      "confident": true
-    }
+    "checked_at_iso": "2026-12-17T07:37:02.233030-05:00",
+    "result": null
   },
   "https://cincyscca.com/category/road-rally/": {
     "fetched_at_iso": "2026-12-11T02:12:31.374415-05:00",
@@ -18000,5 +16649,29 @@
         "url": "https://www.motorsportreg.com/events/2026-wor-scca-autocross-school-annual-tech-day-kil-kare-raceway-western-ohio-808187"
       }
     ]
+  },
+  "https://www.eventbrite.com/d/united-states--ohio/car-show-october-5/": {
+    "fetched_at_iso": "2026-12-17T07:30:54.482391-05:00",
+    "events": []
+  },
+  "https://gravityrally.com/": {
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
+    "events": []
+  },
+  "https://www.rennsportdragonrally.com/": {
+    "fetched_at_iso": "2026-12-17T07:30:03.812513-05:00",
+    "events": []
+  },
+  "https://www.scca.com/event/ohio-region-2026-winter-roadrally/": {
+    "fetched_at_iso": "2026-12-17T07:30:21.955305-05:00",
+    "events": []
+  },
+  "https://www.scca.com/events/2000156-cincinnati-region-trace-event-time-trial-mid-ohio-sports-car-course": {
+    "fetched_at_iso": "2026-12-17T07:31:15.172548-05:00",
+    "events": []
+  },
+  "https://www.scca.com/events/1999810-central-kentucky-region-fun-autocross-event-blue-grass-stockyards-regional-market-place": {
+    "fetched_at_iso": "2026-12-17T07:31:15.172548-05:00",
+    "events": []
   }
 }
